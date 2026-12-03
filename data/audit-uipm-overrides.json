@@ -1,0 +1,305 @@
+{
+  "events": [
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "patch": {
+        "start": "2026-05-13",
+        "end": "2026-05-17",
+        "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      },
+      "sources": [
+        "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-cup-pazardzhik-all-you-need-know",
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "patch": {
+        "start": "2026-06-09",
+        "end": "2026-06-13",
+        "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      },
+      "sources": [
+        "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-cup-budapest-all-you-need-know",
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "patch": {
+        "start": "2026-06-26",
+        "end": "2026-06-28",
+        "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      },
+      "sources": [
+        "https://www.uipmworld.org/node/201182",
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "patch": {
+        "start": "2026-08-24",
+        "end": "2026-08-30",
+        "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      },
+      "sources": [
+        "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-all-you-need-know",
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+    },
+    {
+      "id": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "patch": {
+        "start": "2026-09-16",
+        "end": "2026-09-20",
+        "resultUrl": "https://www.uipmworld.org/event/asian-games-1"
+      },
+      "sources": [
+        "https://www.aichi-nagoya2026.org/wp-content/uploads/2026/10/Asian-Games-Official-Guidebook_web_en.pdf#page=14",
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "playerId": "shin-sumin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1433
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "playerId": "jun-woongtae",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 559
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "playerId": "seong-seungmin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1387
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "playerId": "seong-seungmin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1470
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "playerId": "jun-woongtae",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "playerId": "shin-sumin",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "playerId": "seong-seungmin",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "playerId": "jun-woongtae",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "playerId": "shin-sumin",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "playerId": "seong-seungmin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1434
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "playerId": "jun-woongtae",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "playerId": "shin-sumin",
+      "patch": {
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "seong-seungmin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1492
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "jun-woongtae",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1595
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "shin-sumin",
+      "patch": {
+        "earnings": null,
+        "currency": null,
+        "competitionScore": 1380
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    },
+    {
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "playerId": "seong-seungmin",
+      "discipline": "mixed-relay",
+      "patch": {
+        "name": "성승민",
+        "pos": "1",
+        "disciplineLabel": "혼성계주",
+        "medal": "gold",
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-seong-seo-deliver-mixed-relay-gold-korea",
+        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "jun-woongtae",
+      "discipline": "team",
+      "patch": {
+        "name": "전웅태",
+        "pos": "1",
+        "disciplineLabel": "남자 단체전",
+        "medal": "gold",
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "seong-seungmin",
+      "discipline": "team",
+      "patch": {
+        "name": "성승민",
+        "pos": "2",
+        "disciplineLabel": "여자 단체전",
+        "medal": "silver",
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    },
+    {
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "playerId": "shin-sumin",
+      "discipline": "team",
+      "patch": {
+        "name": "신수민",
+        "pos": "2",
+        "disciplineLabel": "여자 단체전",
+        "medal": "silver",
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.uipmworld.org/event/asian-games-1"
+      ]
+    }
+  ],
+  "year": 2026
+}

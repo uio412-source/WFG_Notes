@@ -9,14 +9,17 @@
     "name": "The Sentry",
     "start": "2026-01-08",
     "end": "2026-01-11",
-    "state": "post",
+    "state": "cancelled",
     "winner": null,
     "results": [],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811927",
     "noPrize": false,
     "venue": null,
-    "purse": null
+    "purse": null,
+    "auditSources": [
+     "https://www.pgatour.com/article/news/latest/2025/10/22/pga-tour-announces-the-sentry-will-not-be-contested-in-2026-kapalua-hawaii"
+    ]
    },
    {
     "id": "pga-401811928",
@@ -310,13 +313,17 @@
     "start": "2026-04-23",
     "end": "2026-04-26",
     "state": "post",
-    "winner": null,
+    "winner": "Matt Fitzpatrick / Alex Fitzpatrick",
     "results": [],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811943",
     "noPrize": false,
     "venue": "TPC Louisiana",
-    "purse": 9500000
+    "purse": 9500000,
+    "eventType": "team",
+    "auditSources": [
+     "https://www.pgatour.com/tournaments/2026/zurich-classic-of-new-orleans/R2026018"
+    ]
    },
    {
     "id": "pga-401811944",
@@ -399,7 +406,17 @@
       "toPar": "+5",
       "strokes": 145,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "bonusEarnings": 4300,
+      "bonusEarningsClass": "cutStipend",
+      "earningsClass": "cutStipend",
+      "earningsStatus": "official",
+      "officialEarnings": 0,
+      "bonusLabel": "컷 탈락 지급금",
+      "auditSources": [
+       "https://www.pgachampionship.com/news-media/articles/2026-pga-championship-prize-money-full-payout-breakdown",
+       "https://www.pgatour.com/tournaments/2026/pga-championship/R2026033/leaderboard"
+      ]
      }
     ],
     "source": "ESPN",
@@ -605,7 +622,14 @@
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811955",
     "noPrize": false,
     "venue": "The Renaissance Club",
-    "purse": 9000000
+    "purse": 9000000,
+    "canonicalEventId": "2026-genesis-scottish-open",
+    "coSanctionedTours": [
+     "DP World Tour"
+    ],
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/news/articles/detail/dp-world-tour-announces-its-2026-global-tournament-schedule/"
+    ]
    },
    {
     "id": "pga-401811956",
@@ -824,13 +848,32 @@
     "start": "2026-09-24",
     "end": "2026-09-27",
     "state": "post",
-    "winner": null,
-    "results": [],
+    "winner": "United States (17–13)",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "출전",
+      "toPar": null,
+      "strokes": null,
+      "earnings": null,
+      "currency": "USD",
+      "earningsClass": "notApplicable",
+      "matchResult": "싱글: 샘 번스에 3&1 승",
+      "team": "International",
+      "sourceUrl": "https://www.pgatour.com/article/news/latest/2026/09/27/session-5-recap-presidents-cup-2026"
+     }
+    ],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401824815",
-    "noPrize": false,
+    "noPrize": true,
     "venue": "Medinah CC (No. 3)",
-    "purse": null
+    "purse": null,
+    "eventType": "teamMatchPlay",
+    "auditSources": [
+     "https://www.pgatour.com/article/news/latest/2026/09/27/session-5-recap-presidents-cup-2026",
+     "https://www.presidentscup.com/history"
+    ]
    },
    {
     "id": "pga-401850915",
@@ -980,6 +1023,41 @@
   ],
   "LIV Golf": [
    {
+    "id": "liv-promotions-2026",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Promotions",
+    "start": "2026-01-08",
+    "end": "2026-01-11",
+    "state": "post",
+    "winner": "Richard T. Lee",
+    "source": "LIV Golf",
+    "resultUrl": "https://www.livgolf.com/news/liv-golf-promotions-lee-hellgren-kim-earn-wild-card-spots-for-2026?appview=true",
+    "venue": "Black Diamond Ranch",
+    "purse": "USD 1,500,000",
+    "eventType": "qualifier",
+    "noPrize": false,
+    "excludeFromOfficialMoney": true,
+    "sources": [
+     "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions",
+     "https://www.livgolf.com/news/liv-golf-promotions-lee-hellgren-kim-earn-wild-card-spots-for-2026?appview=true"
+    ],
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "1",
+      "toPar": "-11",
+      "strokes": null,
+      "scoreScope": "final36HolesAfterReset",
+      "earnings": 200000,
+      "currency": "USD",
+      "earningsClass": "qualifier",
+      "earningsStatus": "official",
+      "sourceUrl": "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions"
+     }
+    ]
+   },
+   {
     "id": "liv-401807532",
     "tour": "LIV Golf",
     "name": "LIV Golf Riyadh",
@@ -994,8 +1072,12 @@
       "pos": "T13",
       "toPar": "-15",
       "strokes": 273,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1019,8 +1101,12 @@
       "pos": "T37",
       "toPar": "-6",
       "strokes": 282,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1044,8 +1130,12 @@
       "pos": "T18",
       "toPar": "-11",
       "strokes": 269,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1069,8 +1159,17 @@
       "pos": "2",
       "toPar": "-14",
       "strokes": 270,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 2250000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
+      "auditSources": [
+       "https://www.livgolf.com/news/bryson-dechambeau-wins-playoff-aramco-liv-golf-singapore-4aces-gc-top-team-2026",
+       "https://www.si.com/golf/liv-golf-singapore-final-payouts-prize-money-results",
+       "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1094,8 +1193,12 @@
       "pos": "T31",
       "toPar": "-12",
       "strokes": 272,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1119,8 +1222,12 @@
       "pos": "T15",
       "toPar": "-8",
       "strokes": 276,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1144,8 +1251,12 @@
       "pos": "T30",
       "toPar": "-6",
       "strokes": 282,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1169,8 +1280,12 @@
       "pos": "T41",
       "toPar": "+2",
       "strokes": 282,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1194,8 +1309,12 @@
       "pos": "T27",
       "toPar": "+4",
       "strokes": 288,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1210,14 +1329,18 @@
     "name": "LIV Golf Louisiana",
     "start": "2026-06-25",
     "end": "2026-06-28",
-    "state": "post",
+    "state": "postponed",
     "winner": null,
     "results": [],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401817380",
     "noPrize": true,
     "venue": "Bayou Oaks at City Park",
-    "purse": 30000000
+    "purse": 30000000,
+    "dateStatus": "original",
+    "auditSources": [
+     "https://www.livgolf.com/news/statement-from-liv-golf-on-liv-golf-louisiana-2026"
+    ]
    },
    {
     "id": "liv-401804745",
@@ -1232,10 +1355,18 @@
       "playerId": "lee-taehoon",
       "name": "이태훈",
       "pos": "WD",
-      "toPar": "-2",
-      "strokes": 214,
-      "earnings": 0,
-      "currency": "USD"
+      "toPar": null,
+      "strokes": null,
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "completedRoundStrokes": 214,
+      "completedRoundToPar": "-2",
+      "partialRoundStrokes": 40,
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.livgolf.com/leaderboard/2026/uk/player/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1259,8 +1390,12 @@
       "pos": "T11",
       "toPar": "-3",
       "strokes": 281,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "unverified",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1284,8 +1419,17 @@
       "pos": "T5",
       "toPar": "-15",
       "strokes": 265,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": null,
+      "currency": "USD",
+      "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 353500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
+      "auditSources": [
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-indianapolis",
+       "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1300,14 +1444,17 @@
     "name": "LIV Golf Michigan - Match Play",
     "start": "2026-08-27",
     "end": "2026-08-29",
-    "state": "post",
+    "state": "cancelled",
     "winner": null,
     "results": [],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401843581",
     "noPrize": true,
     "venue": "The Cardinal at Saint John’s",
-    "purse": null
+    "purse": null,
+    "auditSources": [
+     "https://www.livgolf.com/news/liv-golf-individual-and-team-winners-to-be-crowned-in-indianapolis"
+    ]
    },
    {
     "id": "liv-401843582",
@@ -1315,14 +1462,17 @@
     "name": "LIV Golf Michigan - Stroke Play",
     "start": "2026-08-30",
     "end": "2026-08-30",
-    "state": "post",
+    "state": "cancelled",
     "winner": null,
     "results": [],
     "source": "ESPN",
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401843582",
     "noPrize": true,
     "venue": "The Cardinal at Saint John’s",
-    "purse": 50000000
+    "purse": 50000000,
+    "auditSources": [
+     "https://www.livgolf.com/news/liv-golf-individual-and-team-winners-to-be-crowned-in-indianapolis"
+    ]
    }
   ],
   "DP World Tour": [
@@ -1341,8 +1491,11 @@
       "pos": "T33",
       "toPar": "+4",
       "strokes": 288,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 18562.05,
+      "currency": "EUR",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-dubai-invitational/"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1391,8 +1544,11 @@
       "pos": "T61",
       "toPar": "-1",
       "strokes": 287,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 6345.74,
+      "currency": "EUR",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-bapco-energies-bahrain-championship/"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1416,8 +1572,11 @@
       "pos": "T48",
       "toPar": "-2",
       "strokes": 286,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 10256.43,
+      "currency": "EUR",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-2026-qatar-masters/"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1511,8 +1670,11 @@
       "pos": "T24",
       "toPar": "+4",
       "strokes": 292,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 22327.63,
+      "currency": "EUR",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-2026-hero-indian-open/"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1721,7 +1883,7 @@
       "pos": "67",
       "toPar": "+12",
       "strokes": 300,
-      "earnings": 0,
+      "earnings": null,
       "currency": "USD"
      }
     ],
@@ -1821,7 +1983,7 @@
       "pos": "T68",
       "toPar": "-3",
       "strokes": 285,
-      "earnings": 0,
+      "earnings": null,
       "currency": "USD"
      }
     ],
@@ -1846,7 +2008,7 @@
       "pos": "T56",
       "toPar": "-2",
       "strokes": 282,
-      "earnings": 0,
+      "earnings": null,
       "currency": "USD"
      }
     ],
@@ -1926,8 +2088,12 @@
       "pos": "T54",
       "toPar": "E",
       "strokes": 284,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 11774.16,
+      "currency": "EUR",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
      },
      {
       "playerId": "cho-wooyoung",
@@ -1935,8 +2101,12 @@
       "pos": "T59",
       "toPar": "+1",
       "strokes": 285,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 10168.59,
+      "currency": "EUR",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
      },
      {
       "playerId": "lee-soomin",
@@ -1944,8 +2114,12 @@
       "pos": "69",
       "toPar": "+8",
       "strokes": 292,
-      "earnings": 0,
-      "currency": "USD"
+      "earnings": 7135.86,
+      "currency": "EUR",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
      },
      {
       "playerId": "lee-junghwan",
@@ -1970,7 +2144,11 @@
     "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822707",
     "noPrize": true,
     "venue": "Woo Jeong Hills Country Club",
-    "purse": 4000000
+    "purse": 4000000,
+    "canonicalEventId": "2026-genesis-championship",
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+    ]
    },
    {
     "id": "eur-401822708",
@@ -2209,7 +2387,11 @@
     ],
     "state": "post",
     "id": "kpga-202611000006M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000006M&type=result"
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000006M&type=result",
+    "canonicalEventId": "2026-maekyung-open",
+    "auditSources": [
+     "https://www.asiantour.com/tournament/MK26/2026"
+    ]
    },
    {
     "source": "KPGA 공식",
@@ -2353,7 +2535,11 @@
     ],
     "state": "post",
     "id": "kpga-202611000011M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000011M&type=result"
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000011M&type=result",
+    "canonicalEventId": "2026-korea-open",
+    "auditSources": [
+     "https://www.asiantour.com/tournament/KK26/2026"
+    ]
    },
    {
     "source": "KPGA 공식",
@@ -2449,7 +2635,7 @@
       "pos": "T102",
       "toPar": "스테이블포드",
       "strokes": null,
-      "earnings": 0,
+      "earnings": null,
       "currency": "KRW"
      }
     ],
@@ -2677,7 +2863,11 @@
     ],
     "state": "post",
     "id": "kpga-202611000018M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000018M&type=result"
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000018M&type=result",
+    "canonicalEventId": "2026-shinhan-donghae-open",
+    "auditSources": [
+     "https://www.jgto.org/tournament/3037/leaderboard"
+    ]
    },
    {
     "source": "KPGA 공식",
@@ -2941,7 +3131,11 @@
     ],
     "state": "post",
     "id": "kpga-202611000005M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000005M&type=result"
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000005M&type=result",
+    "canonicalEventId": "2026-genesis-championship",
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+    ]
    },
    {
     "source": "KPGA 공식",
@@ -3038,7 +3232,14 @@
       "toPar": "-11",
       "strokes": 277,
       "earnings": 90000,
-      "currency": "USD"
+      "currency": "USD",
+      "bonusEarnings": 10000,
+      "bonusEarningsClass": "clubLowRoundBonus",
+      "earningsStatus": "official",
+      "bonusLabel": "최저타 보너스",
+      "auditSources": [
+       "https://asiantour.com/blog/cho-shows-his-quality-with-breakthrough-victory-on-asian-tour"
+      ]
      },
      {
       "playerId": "lee-soomin",
@@ -3146,29 +3347,41 @@
      {
       "playerId": "lee-junghwan",
       "name": "이정환",
-      "pos": "14",
+      "pos": "T14",
       "toPar": "-4",
       "strokes": 280,
       "earnings": 13046.55,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.asiantour.com/tournament/MK26/2026"
+      ]
      },
      {
       "playerId": "hwang-junggon",
       "name": "황중곤",
-      "pos": "31",
+      "pos": "T31",
       "toPar": "E",
       "strokes": 284,
       "earnings": 7616.36,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.asiantour.com/tournament/MK26/2026"
+      ]
      },
      {
       "playerId": "lee-soomin",
       "name": "이수민",
-      "pos": "44",
+      "pos": "T44",
       "toPar": "+2",
       "strokes": 286,
       "earnings": 5077.57,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.asiantour.com/tournament/MK26/2026"
+      ]
      },
      {
       "playerId": "cho-wooyoung",
@@ -3190,7 +3403,11 @@
      }
     ],
     "resultUrl": "https://www.asiantour.com/tournament/MK26/2026",
-    "state": "post"
+    "state": "post",
+    "canonicalEventId": "2026-maekyung-open",
+    "auditSources": [
+     "https://www.asiantour.com/tournament/MK26/2026"
+    ]
    },
    {
     "source": "Asian Tour 공식",
@@ -3224,16 +3441,24 @@
       "toPar": "-2",
       "strokes": 282,
       "earnings": 23977.43,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.asiantour.com/tournament/KK26/2026"
+      ]
      },
      {
       "playerId": "lee-junghwan",
       "name": "이정환",
-      "pos": "10",
+      "pos": "T10",
       "toPar": "+1",
       "strokes": 285,
       "earnings": 16934.65,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.asiantour.com/tournament/KK26/2026"
+      ]
      },
      {
       "playerId": "ahn-haecheon",
@@ -3264,7 +3489,11 @@
      }
     ],
     "resultUrl": "https://www.asiantour.com/tournament/KK26/2026",
-    "state": "post"
+    "state": "post",
+    "canonicalEventId": "2026-korea-open",
+    "auditSources": [
+     "https://www.asiantour.com/tournament/KK26/2026"
+    ]
    },
    {
     "source": "Asian Tour 공식",
@@ -3446,20 +3675,6 @@
   "JGTO": [
    {
     "source": "JGTO 공식",
-    "id": "jgto-3035",
-    "tour": "JGTO",
-    "name": "ゴルフ日本シリーズJTカップ",
-    "venue": "東京よみうりカントリークラブ （東京都）",
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "winner": null,
-    "purse": "¥130,000,000",
-    "state": "pre",
-    "results": [],
-    "resultUrl": "https://www.jgto.org/tournament/3035/leaderboard"
-   },
-   {
-    "source": "JGTO 공식",
     "id": "jgto-3068",
     "tour": "JGTO",
     "name": "ISPS HANDA Japan-Australasia Championship",
@@ -3630,12 +3845,43 @@
       "pos": "T40",
       "toPar": "-4",
       "strokes": 284,
-      "earnings": 7680000,
+      "earnings": null,
       "points": "15.750",
-      "currency": "KRW"
+      "currency": null,
+      "auditSources": [
+       "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T12",
+      "toPar": "-10",
+      "strokes": 278,
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T17",
+      "toPar": "-9",
+      "strokes": 279,
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
      }
     ],
-    "resultUrl": "https://www.jgto.org/tournament/3037/leaderboard"
+    "resultUrl": "https://www.jgto.org/tournament/3037/leaderboard",
+    "canonicalEventId": "2026-shinhan-donghae-open",
+    "auditSources": [
+     "https://www.jgto.org/tournament/3037/leaderboard"
+    ]
    },
    {
     "source": "JGTO 공식",
@@ -3776,6 +4022,24 @@
     "state": "post",
     "results": [],
     "resultUrl": "https://www.jgto.org/tournament/3030/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3035",
+    "tour": "JGTO",
+    "name": "ゴルフ日本シリーズJTカップ",
+    "venue": "東京よみうりカントリークラブ （東京都）",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "winner": null,
+    "purse": "¥130,000,000",
+    "state": "in",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3035/leaderboard",
+    "knownLiveOn": "2026-12-03",
+    "auditSources": [
+     "https://www.jgto.org/tournament/3035/leaderboard"
+    ]
    }
   ],
   "근대5종": [
@@ -3785,7 +4049,7 @@
     "tour": "근대5종",
     "name": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
     "category": "SENIOR",
-    "start": "2026-05-17",
+    "start": "2026-05-13",
     "end": "2026-05-17",
     "state": "post",
     "results": [
@@ -3795,9 +4059,13 @@
       "pos": "8",
       "toPar": "40pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1433,
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
      },
      {
       "playerId": "jun-woongtae",
@@ -3805,9 +4073,13 @@
       "pos": "18",
       "toPar": "30pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 559,
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
      },
      {
       "playerId": "seong-seungmin",
@@ -3815,12 +4087,20 @@
       "pos": "28 (semi-final b)",
       "toPar": "16pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "SEMI-FINAL B"
+      "earnings": null,
+      "currency": null,
+      "phase": "SEMI-FINAL B",
+      "competitionScore": 1387,
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+      ]
      }
     ],
-    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+    "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0",
+    "auditSources": [
+     "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-cup-pazardzhik-all-you-need-know",
+     "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-0"
+    ]
    },
    {
     "source": "공식 사이트",
@@ -3828,7 +4108,7 @@
     "tour": "근대5종",
     "name": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
     "category": "SENIOR",
-    "start": "2026-06-13",
+    "start": "2026-06-09",
     "end": "2026-06-13",
     "state": "post",
     "results": [
@@ -3838,9 +4118,13 @@
       "pos": "5",
       "toPar": "46pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1470,
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
      },
      {
       "playerId": "jun-woongtae",
@@ -3848,9 +4132,12 @@
       "pos": "17",
       "toPar": "31pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
      },
      {
       "playerId": "shin-sumin",
@@ -3858,12 +4145,19 @@
       "pos": "28 (semi-final a)",
       "toPar": "16pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "SEMI-FINAL A"
+      "earnings": null,
+      "currency": null,
+      "phase": "SEMI-FINAL A",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+      ]
      }
     ],
-    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+    "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup",
+    "auditSources": [
+     "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-cup-budapest-all-you-need-know",
+     "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup"
+    ]
    },
    {
     "source": "공식 사이트",
@@ -3871,7 +4165,7 @@
     "tour": "근대5종",
     "name": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
     "category": "SENIOR",
-    "start": "2026-06-28",
+    "start": "2026-06-26",
     "end": "2026-06-28",
     "state": "post",
     "results": [
@@ -3881,9 +4175,12 @@
       "pos": "6",
       "toPar": "60pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
      },
      {
       "playerId": "jun-woongtae",
@@ -3891,9 +4188,12 @@
       "pos": "24 (semi-final b)",
       "toPar": "28pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "SEMI-FINAL B"
+      "earnings": null,
+      "currency": null,
+      "phase": "SEMI-FINAL B",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
      },
      {
       "playerId": "shin-sumin",
@@ -3901,12 +4201,19 @@
       "pos": "26 (semi-final b)",
       "toPar": "26pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "SEMI-FINAL B"
+      "earnings": null,
+      "currency": null,
+      "phase": "SEMI-FINAL B",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+      ]
      }
     ],
-    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+    "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final",
+    "auditSources": [
+     "https://www.uipmworld.org/node/201182",
+     "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-cup-final"
+    ]
    },
    {
     "source": "공식 사이트",
@@ -3914,7 +4221,7 @@
     "tour": "근대5종",
     "name": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
     "category": "SENIOR",
-    "start": "2026-08-30",
+    "start": "2026-08-24",
     "end": "2026-08-30",
     "state": "post",
     "results": [
@@ -3924,9 +4231,13 @@
       "pos": "13",
       "toPar": "46pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1434,
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
      },
      {
       "playerId": "jun-woongtae",
@@ -3934,9 +4245,12 @@
       "pos": "28 (semi-final a)",
       "toPar": "24pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "SEMI-FINAL A"
+      "earnings": null,
+      "currency": null,
+      "phase": "SEMI-FINAL A",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
      },
      {
       "playerId": "shin-sumin",
@@ -3944,12 +4258,33 @@
       "pos": "45 (qualifications b)",
       "toPar": "7pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": "QUALIFICATIONS B"
+      "earnings": null,
+      "currency": null,
+      "phase": "QUALIFICATIONS B",
+      "auditSources": [
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+     },
+     {
+      "playerId": "seong-seungmin",
+      "discipline": "mixed-relay",
+      "name": "성승민",
+      "pos": "1",
+      "disciplineLabel": "혼성계주",
+      "medal": "gold",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-seong-seo-deliver-mixed-relay-gold-korea",
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
      }
     ],
-    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+    "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships",
+    "auditSources": [
+     "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-all-you-need-know",
+     "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+    ]
    },
    {
     "source": "공식 사이트",
@@ -3957,7 +4292,7 @@
     "tour": "근대5종",
     "name": "Asian Games, Aichi-Nagoya, Japan",
     "category": "SENIOR",
-    "start": "2026-09-20",
+    "start": "2026-09-16",
     "end": "2026-09-20",
     "state": "post",
     "results": [
@@ -3967,9 +4302,13 @@
       "pos": "1",
       "toPar": "60pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1492,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
      },
      {
       "playerId": "jun-woongtae",
@@ -3977,9 +4316,13 @@
       "pos": "2",
       "toPar": "55pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1595,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
      },
      {
       "playerId": "shin-sumin",
@@ -3987,12 +4330,92 @@
       "pos": "12",
       "toPar": "36pt",
       "strokes": null,
-      "earnings": 0,
-      "currency": "",
-      "phase": ""
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1380,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
+     },
+     {
+      "playerId": "jun-woongtae",
+      "discipline": "team",
+      "name": "전웅태",
+      "pos": "1",
+      "disciplineLabel": "남자 단체전",
+      "medal": "gold",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
+     },
+     {
+      "playerId": "seong-seungmin",
+      "discipline": "team",
+      "name": "성승민",
+      "pos": "2",
+      "disciplineLabel": "여자 단체전",
+      "medal": "silver",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
+     },
+     {
+      "playerId": "shin-sumin",
+      "discipline": "team",
+      "name": "신수민",
+      "pos": "2",
+      "disciplineLabel": "여자 단체전",
+      "medal": "silver",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
      }
     ],
-    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+    "resultUrl": "https://www.uipmworld.org/event/asian-games-1",
+    "auditSources": [
+     "https://www.aichi-nagoya2026.org/wp-content/uploads/2026/10/Asian-Games-Official-Guidebook_web_en.pdf#page=14",
+     "https://www.uipmworld.org/event/asian-games-1"
+    ]
+   }
+  ],
+  "KGA (아마추어)": [
+   {
+    "id": "kga-2026-korean-amateur",
+    "tour": "KGA (아마추어)",
+    "eventType": "amateur",
+    "name": "허정구배 제72회 한국아마추어골프선수권대회",
+    "start": "2026-09-08",
+    "end": "2026-09-11",
+    "state": "post",
+    "winner": "손제이",
+    "venue": "남서울 컨트리클럽",
+    "resultUrl": "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585",
+    "auditSources": [
+     "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585",
+     "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7064&partCode=1585"
+    ],
+    "results": [
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "1",
+      "toPar": "-12",
+      "strokes": 272,
+      "earnings": null,
+      "currency": null,
+      "earningsClass": "amateurNotApplicable",
+      "auditSources": [
+       "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585"
+      ]
+     }
+    ]
    }
   ]
  }

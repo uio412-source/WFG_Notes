@@ -6,6 +6,7 @@
 // KPGA / Asian Tour / JGTO / KGA / 근대5종은 사이트의 '일정 직접 등록'으로 관리합니다.
 
 import fs from 'node:fs/promises';
+import { applyLiveAudit, applyScheduleAudit, loadAudit } from './audit-overrides.mjs';
 
 const MODE = process.argv[2] || 'daily';
 // 점검용: node scripts/update.mjs test 20260409  → 해당 주 대회를 분석해 출력만 함(파일 저장 없음)
@@ -303,6 +304,7 @@ if (TEST_DATE) {
 }
 
 // 결과: 우리 선수가 출전한 대회만 보관 (이전 기록 유지, 같은 대회는 갱신)
+const auditSpecs = await loadAudit();
 const withOurs = fetched.filter((e) => e.players.length);
 // KPGA·JGTO 실시간 리더보드 (scripts/live.mjs 결과, 6시간 이내 데이터만)
 const extra = await readJson('live_extra.json', { events: [] });
@@ -310,11 +312,12 @@ for (const e of extra.events || []) if (Date.now() - new Date(e.updated) < 6 * 3
 const byId = new Map(results.events.map((e) => [e.id, e]));
 for (const e of withOurs) byId.set(e.id, e);
 results.events = [...byId.values()].sort((a, b) => (b.start || '').localeCompare(a.start || '')).slice(0, 80);
+applyLiveAudit(results, auditSpecs);
 results.updated = nowIso();
 await writeJson('results.json', results);
 
 // Top10 알림
-const fresh = detectAlerts(withOurs, alertsDb);
+const fresh = detectAlerts(applyLiveAudit({ events: withOurs }, auditSpecs).events, alertsDb);
 alertsDb.updated = nowIso();
 await writeJson('alerts.json', alertsDb);
 await sendAlerts(fresh);
@@ -333,6 +336,7 @@ if (MODE === 'daily') {
     }
   }
   schedule.entries = [...entries.values()].sort((a, b) => (a.start || '').localeCompare(b.start || ''));
+  applyScheduleAudit(schedule, await readJson('season.json', { tours: {} }), auditSpecs);
   schedule.updated = nowIso();
   await writeJson('schedule.json', schedule);
 

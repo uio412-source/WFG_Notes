@@ -5,6 +5,7 @@
 // 결과: data/season.json
 
 import fs from 'node:fs/promises';
+import { applySeasonAudit, loadAudit } from './audit-overrides.mjs';
 
 const YEAR = Number(process.argv[2]) || 2026;
 const DATA = new URL('../data/', import.meta.url);
@@ -62,7 +63,7 @@ async function espnSeason(lg) {
           pos: cut ? st.toUpperCase().replace('STATUS_', '') : (pos && pos !== '-' ? pos : '-'),
           toPar: x.score?.displayValue ?? '-',
           strokes: x.score?.value || null,
-          earnings: x.earnings || 0,
+          earnings: Number.isFinite(x.earnings) && (x.earnings > 0 || lg.key === 'pga') ? x.earnings : null,
           currency: lg.currency,
         });
       }
@@ -88,15 +89,8 @@ const SRC = { KPGA: 'KPGA 공식', 'Asian Tour': 'Asian Tour 공식', JGTO: 'JGT
 for (const [tour, events] of Object.entries(scraped.tours || {})) {
   if (events?.length) season.tours[tour] = events.map((e) => ({ source: SRC[tour] || '공식 사이트', ...e, tour }));
 }
-// JGTO 공동주관 대회(신한동해오픈 등)는 KPGA 상금으로 보완
-for (const ev of season.tours.JGTO || []) {
-  for (const r of ev.results) {
-    if (r.earnings) continue;
-    const k = (season.tours.KPGA || []).find((x) => x.start === ev.start);
-    const kr = k?.results.find((x) => x.playerId === r.playerId);
-    if (kr?.earnings) { r.earnings = kr.earnings; r.currency = 'KRW'; }
-  }
-}
+// 검증된 일정·상금·종목별 성적은 매번 공식 정정 기록을 병합한다.
+applySeasonAudit(season, await loadAudit());
 // 출전 정보가 있으면 대회 상태 보정
 for (const evs of Object.values(season.tours)) for (const e of evs) e.results.sort((a, b) => (parseInt(String(a.pos).replace(/\D/g, '')) || 999) - (parseInt(String(b.pos).replace(/\D/g, '')) || 999));
 await fs.writeFile(new URL('season.json', DATA), JSON.stringify(season, null, 1) + '\n', 'utf8');
