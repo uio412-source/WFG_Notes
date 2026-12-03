@@ -81,7 +81,7 @@
   const prizeNA = (r) => ['notApplicable', 'amateurNotApplicable'].includes(r?.earningsClass);
   const prizeReference = (r) => r?.earningsClass === 'tourEquivalent';
   function hasPrize(r, ev) {
-    if (!r || prizeNA(r) || prizeReference(r) || ['unknown', 'unverified', 'pending', 'missing'].includes(r.earningsStatus) || !Number.isFinite(r.earnings) || r.earnings < 0 || !isCurrency(r.currency)) return false;
+    if (!r || prizeNA(r) || prizeReference(r) || [r.earningsStatus, r.earningsSourceStatus].some((status) => /^(?:unknown|unverified|pending|missing|estimated|media(?:corroborated|reported)?)$/i.test(status || '')) || !Number.isFinite(r.earnings) || r.earnings < 0 || !isCurrency(r.currency)) return false;
     if (r.earnings > 0) return true;
     return r.earningsStatus === 'verified' || r.earningsStatus === 'confirmed' || r.earningsStatus === 'official' ||
       r.earningsVerified === true || noPayout(r) || /\(아마\)|\(A\)/i.test(r.name || '');
@@ -719,6 +719,27 @@
     return out;
   }
   function formatPayout(map) { return [...map.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([c, n]) => formatMoney(n, c)).join(' + ') || '-'; }
+  function summarizePlacements(rows) {
+    const placements = { n: 0, first: 0, secondFifth: 0, sixthTenth: 0 };
+    for (const { ev, r } of rows) {
+      if (!isDone(ev) || !resultDiscipline(ev, r).individual || /^(?:DNS|DNP)$/i.test(String(r.pos).trim())) continue;
+      placements.n++;
+      const place = rank(r.pos);
+      if (place === 1) placements.first++;
+      else if (place >= 2 && place <= 5) placements.secondFifth++;
+      else if (place >= 6 && place <= 10) placements.sixthTenth++;
+    }
+    return placements;
+  }
+  const summaryPrizeCurrencies = ['KRW', 'USD', 'EUR'];
+  function summaryMoneyCells(payout, extraPrizes, extraBonuses) {
+    const native = (map, c) => map.has(c) ? formatMoney(map.get(c), c) : '—';
+    const extra = (map, primary) => formatPayout(new Map([...map].filter(([c]) => !primary.includes(c))));
+    return `${summaryPrizeCurrencies.map((c) => `<td class="num mn">${native(payout.prizes, c)}</td>`).join('')}`
+      + (extraPrizes ? `<td class="num mn">${extra(payout.prizes, summaryPrizeCurrencies)}</td>` : '')
+      + `<td class="num mn bonus-money">${native(payout.bonus, 'USD')}</td>`
+      + (extraBonuses ? `<td class="num mn">${extra(payout.bonus, ['USD'])}</td>` : '');
+  }
   function renderPlayers() {
     const el = $('#view-players');
     const tab = S.playerTab;
@@ -750,41 +771,32 @@
   }
   function seasonView() {
     const all = seasonRows();
-    // 선수별 요약
+    // 선수별 요약. 대회별 보기에는 원천 통화를 그대로 표시한다.
     const sum = S.players.map((p) => {
       const mine = all.filter((x) => x.r.playerId === p.id);
-      const played = mine.filter(({ ev, r }) => isDone(ev) && resultDiscipline(ev, r).individual);
-      const best = played.map(({ r }) => rank(r.pos)).filter((n) => n !== null);
-      return { p, n: played.length, win: played.filter((x) => isWin(x.r.pos)).length, top10: played.filter((x) => isTop10(x.r.pos)).length, cut: played.filter((x) => /CUT/.test(x.r.pos)).length, payout: aggregatePayout(mine), best: best.length ? Math.min(...best) : null };
+      return { p, ...summarizePlacements(mine), payout: aggregatePayout(mine) };
     });
-    // 레이어: 골프 / 근대5종
     const sport = S.sport;
     const golf = sport === 'golf';
     const cnt = (sp) => S.players.filter((p) => p.sport === sp).length;
     const mineSum = sum.filter((s) => s.p.sport === sport);
     const posNum = (pos) => rank(pos) ?? 999;
-    const recent = (pid) => all.filter((x) => x.r.playerId === pid && (isDone(x.ev) || x.ev.state === 'in')).sort((a, b) => (b.ev.start || '').localeCompare(a.ev.start || ''))[0];
-    const payout = (v) => `${formatPayout(v.prizes)}${v.unknown ? ` <span class="sub">미확인 ${v.unknown}건</span>` : ''}`;
-    const sumRows = mineSum.map((s) => {
-      const rc = recent(s.p.id);
-      const rcTxt = rc ? `${esc(rc.ev.name)} <b>${esc(String(rc.r.pos).replace(/\s*\(.*\)/, ''))}</b>${rc.r.toPar && rc.r.toPar !== '-' ? ` <span class="sub">${esc(rc.r.toPar)}</span>` : ''}` : '<span class="sub">-</span>';
-      return golf ? `
-        <tr class="click" data-pc="${s.p.id}">
-          <td class="nm"><b>${esc(s.p.name)}</b></td><td class="sub">${esc(s.p.tours.join(' · '))}</td>
-          <td class="num">${s.n}</td><td class="num">${s.win || '-'}</td><td class="num">${s.top10 || '-'}</td><td class="num">${s.cut || '-'}</td>
-          <td class="num">${s.best ?? '-'}</td><td class="num mn">${payout(s.payout)}</td><td class="num mn">${formatPayout(s.payout.bonus)}</td>
-          <td class="rc-cell">${rcTxt}</td><td class="go">›</td>
-        </tr>` : `
-        <tr class="click" data-pc="${s.p.id}">
-          <td class="nm"><b>${esc(s.p.name)}</b></td><td class="num">${s.n}</td><td class="num">${s.win || '-'}</td><td class="num">${s.top10 || '-'}</td>
-          <td class="num">${s.best ?? '-'}</td><td class="rc-cell">${rcTxt}</td><td class="go">›</td>
-        </tr>`;
-    }).join('');
-    const sumHead = golf
-      ? '<th>선수</th><th>투어</th><th class="num">출전</th><th class="num">우승</th><th class="num">Top10</th><th class="num">컷탈락</th><th class="num">최고순위</th><th class="num">확인 상금(통화별)</th><th class="num">별도 보너스</th><th>최근 대회</th><th></th>'
-      : '<th>선수</th><th class="num">출전</th><th class="num">1위</th><th class="num">Top10</th><th class="num">최고순위</th><th>최근 대회</th><th></th>';
     const payoutTotal = combinePayout(mineSum.map((s) => s.payout));
-    const sumFoot = golf ? `<tr class="total"><td class="nm"><b>합계</b></td><td></td><td class="num">${mineSum.reduce((a, s) => a + s.n, 0)}</td><td class="num">${mineSum.reduce((a, s) => a + s.win, 0)}</td><td class="num">${mineSum.reduce((a, s) => a + s.top10, 0)}</td><td class="num">${mineSum.reduce((a, s) => a + s.cut, 0)}</td><td></td><td class="num mn">${payout(payoutTotal)}</td><td class="num mn">${formatPayout(payoutTotal.bonus)}</td><td></td><td></td></tr>` : '';
+    const extraPrizes = [...payoutTotal.prizes.keys()].some((c) => !summaryPrizeCurrencies.includes(c));
+    const extraBonuses = [...payoutTotal.bonus.keys()].some((c) => c !== 'USD');
+    const unknownNote = (payout) => payout.unknown ? `<small class="sum-note">상금 미확인 ${payout.unknown}건</small>` : '';
+    const places = (s) => `<td class="num">${s.n}</td><td class="num">${s.first}</td><td class="num">${s.secondFifth}</td><td class="num">${s.sixthTenth}</td>`;
+    const sumRows = mineSum.map((s) => `
+      <tr class="click" data-pc="${esc(s.p.id)}">
+        <td class="nm"><b>${esc(s.p.name)}</b>${golf ? unknownNote(s.payout) : ''}</td>${golf ? `<td class="sub sum-tours">${esc(s.p.tours.join(' · '))}</td>` : ''}
+        ${places(s)}
+        ${golf ? summaryMoneyCells(s.payout, extraPrizes, extraBonuses) : ''}<td class="go">›</td>
+      </tr>`).join('');
+    const sumHead = `<th scope="col">선수</th>${golf ? '<th scope="col">투어</th>' : ''}
+      <th scope="col" class="num">출전횟수</th><th scope="col" class="num">1위</th><th scope="col" class="num">2–5위</th><th scope="col" class="num">6–10위</th>
+      ${golf ? `<th scope="col" class="num money-head">KRW(국내)</th><th scope="col" class="num money-head">USD(해외)</th><th scope="col" class="num money-head">EUR(유럽)</th>${extraPrizes ? '<th scope="col" class="num money-head">기타 상금</th>' : ''}<th scope="col" class="num money-head bonus-money">보너스(USD)</th>${extraBonuses ? '<th scope="col" class="num money-head">기타 보너스</th>' : ''}` : ''}<th scope="col" aria-label="상세"></th>`;
+    const placementsTotal = Object.fromEntries(['n', 'first', 'secondFifth', 'sixthTenth'].map((k) => [k, mineSum.reduce((a, s) => a + s[k], 0)]));
+    const sumFoot = golf ? `<tr class="total"><td class="nm"><b>합계</b>${unknownNote(payoutTotal)}</td><td></td>${places(placementsTotal)}${summaryMoneyCells(payoutTotal, extraPrizes, extraBonuses)}<td></td></tr>` : '';
 
     const listed = golf && S.seasonTour !== 'all' ? seasonRows(S.seasonTour) : all;
     const rows = listed.filter((x) => (isDone(x.ev) || isLive(x.ev)) && (golf ? x.ev.tour !== '근대5종' : x.ev.tour === '근대5종'));
@@ -796,8 +808,9 @@
         <button data-sport="pentathlon" class="${golf ? '' : 'on'}">🤺 근대5종 <span>${cnt('pentathlon')}명</span></button>
       </div>
       <h3 class="sec">선수별 시즌 요약 <span class="sub">· 행을 누르면 출전 대회별 성적·상금</span></h3>
-      <div class="card tbl-wrap sum-wrap" style="padding:0"><table class="sumtable">
-        <thead><tr>${sumHead}</tr></thead><tbody>${sumRows}${sumFoot}</tbody></table></div>
+      <div class="card tbl-wrap sum-wrap" tabindex="0" role="region" aria-label="선수별 시즌 요약 표" style="padding:0"><table class="sumtable${golf ? ' golf-summary' : ''}">
+        <thead><tr>${sumHead}</tr></thead><tbody>${sumRows}</tbody>${sumFoot ? `<tfoot>${sumFoot}</tfoot>` : ''}</table></div>
+      ${golf ? '<p class="sub sum-payout-note">상금은 지급 통화별로 표시합니다. 보너스는 별도이며, 미확인 상금·투어 환산액·예선 상금은 시즌 합계에서 제외합니다.</p>' : ''}
       <div class="row between" style="margin:18px 0 8px">
         <h3 class="sec" style="margin:0">대회별 성적 <span class="sub">${rows.length}건 · 행을 누르면 공식 결과 ↗</span></h3>
         ${golf ? `<div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>` : ''}
