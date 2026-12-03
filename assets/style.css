@@ -199,6 +199,19 @@ tr.win td { background: #fff3c4; }
 .pcard .stats b { display: block; font-size: 17px; color: var(--ink); }
 .modal-card.wide { width: min(760px, 100%); }
 
+/* 후원선수: 골프/근대5종 레이어 + 요약표 */
+.seg.layer button { padding: 9px 22px; font-size: 14px; font-weight: 700; }
+.seg.layer button span { font-weight: 500; font-size: 12px; opacity: .75; }
+h3.sec { font-size: 15px; margin: 0 0 8px; }
+.sumtable th, .sumtable td { white-space: nowrap; }
+.sumtable .num { text-align: right; font-variant-numeric: tabular-nums; }
+.sumtable td.num { font-weight: 600; }
+.sumtable td.mn { color: var(--green); }
+.sumtable td.rc-cell { max-width: 300px; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; }
+.sumtable td.go { color: var(--muted); font-size: 18px; width: 20px; }
+.sumtable tr.click:hover td { background: var(--sky); }
+.sumtable tr.total td { background: #fafbfc; border-top: 2px solid var(--line); }
+
 /* 게시판 */
 .board td { font-size: 13.5px; }
 .board tr.notice td { background: #f7fbff; }
@@ -352,6 +365,15 @@ nav button .sm { display: none; }
   .board td:nth-child(4) { grid-area: a; font-size: 12px; color: var(--muted); }
   .board td:nth-child(5) { grid-area: w; text-align: right; }
   .board tr.notice td:nth-child(1) { display: none; }
+
+  /* 선수 요약표: 가로 스크롤 + 이름 고정 */
+  .seg.layer { display: flex; width: 100%; }
+  .seg.layer button { flex: 1; padding: 10px 0; }
+  .sumtable th, .sumtable td { padding: 9px 8px; font-size: 13px; }
+  .sumtable th:first-child, .sumtable td:first-child { position: sticky; left: 0; z-index: 1; background: #fff; box-shadow: 1px 0 0 var(--line); }
+  .sumtable th:first-child { background: #fafbfc; }
+  .sumtable tr.total td:first-child { background: #fafbfc; }
+  .sumtable td.rc-cell { max-width: 200px; }
 
   /* 선수 카드 2열 */
   .pgrid { grid-template-columns: 1fr 1fr; gap: 8px; }
