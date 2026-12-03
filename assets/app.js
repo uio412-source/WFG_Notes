@@ -250,16 +250,14 @@
   function calToolbar() {
     return `
       <div class="cal-head">
-        <div class="row">
-          <div class="seg"><button data-m="month" class="${S.calMode === 'month' ? 'on' : ''}">📅 달력형</button><button data-m="list" class="${S.calMode === 'list' ? 'on' : ''}">☰ 리스트형</button></div>
-          <button class="btn sm" id="calPrev">◀</button>
+        <div class="seg"><button data-m="month" class="${S.calMode === 'month' ? 'on' : ''}">📅 달력형</button><button data-m="list" class="${S.calMode === 'list' ? 'on' : ''}">☰ 리스트형</button></div>
+        <div class="mnav">
+          <button class="btn sm" id="calPrev" aria-label="이전 달">◀</button>
           <h2>${S.month.getFullYear()}년 ${S.month.getMonth() + 1}월</h2>
-          <button class="btn sm" id="calNext">▶</button>
+          <button class="btn sm" id="calNext" aria-label="다음 달">▶</button>
           <button class="btn sm" id="calToday">오늘</button>
         </div>
-        <div class="row">
-          <button class="btn primary round" id="calAdd" title="일정 등록">+</button>
-        </div>
+        <button class="btn primary round fab" id="calAdd" title="일정 등록" aria-label="일정 등록">+</button>
       </div>
       <div class="row filters">
         ${TOUR_LIST.map((t) => `<button class="chip tchip ${S.toursOn.has(t) ? 'on' : ''}" data-t="${esc(t)}" style="--tc:${TOUR_META[t].c}">${esc(t)}</button>`).join('')}
@@ -348,7 +346,7 @@
         <div class="seg sm">${[['month', '이번 달'], ['upcoming', '오늘 이후'], ['year', `${m.getFullYear()}년 전체`]].map(([k, l]) => `<button data-r="${k}" class="${S.listRange === k ? 'on' : ''}">${l}</button>`).join('')}</div>
         <span class="sub">${items.length}건 · 종료된 대회 행을 누르면 공식 결과 페이지로 이동</span>
       </div>
-      <div class="card tbl-wrap" style="padding:0"><table class="ltable">
+      <div class="card tbl-wrap" style="padding:0"><table class="ltable m-cards">
         <thead><tr><th>기간</th><th>구분</th><th>대회 / 일정</th><th>후원선수 성적 (순위 · 타수 · 상금)</th><th>상태</th></tr></thead>
         <tbody>${rows || '<tr><td colspan="5" class="empty">해당 기간에 일정이 없습니다.</td></tr>'}</tbody></table></div>`;
     bindToolbar(el);
@@ -445,7 +443,7 @@
         </div>
       </div>
       <div class="card tbl-wrap" style="padding:0">
-        <table>
+        <table class="ttable m-cards">
           <thead><tr><th style="width:44px">완료</th><th>등록일시</th><th>기간</th><th>D-day</th><th>담당자</th><th>업무내용</th><th></th></tr></thead>
           <tbody>${list.length ? list.map((t) => `
             <tr class="${t.done ? 'done' : ''}" data-id="${t.id}">
@@ -569,7 +567,7 @@
         <div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>
         <span class="sub">${rows.length}경기 · 행을 누르면 공식 결과 페이지 ↗ · 선수 카드를 누르면 출전 대회별 성적</span>
       </div>
-      <div class="card tbl-wrap" style="padding:0"><table class="stable">
+      <div class="card tbl-wrap" style="padding:0"><table class="stable m-cards">
         <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>선수</th><th>순위</th><th>최종타수</th><th>획득상금</th><th></th></tr></thead>
         <tbody>${rows.map(({ ev, r }) => `
           <tr class="${isWin(r.pos) ? 'win' : isTop10(r.pos) ? 'top10' : ''} ${ev.resultUrl ? 'click' : ''}" ${ev.resultUrl ? `data-url="${esc(ev.resultUrl)}"` : ''} ${ev.manual ? `data-ps="${ev.id}"` : ''}>
@@ -618,7 +616,7 @@
     for (const x of S.notes.playerSchedules) if ((x.end || x.start) >= t) list.push({ start: x.start, end: x.end, name: playerName(x.playerId), tour: x.tour, event: x.event, src: '직접등록', id: x.id });
     list.sort((a, b) => a.start.localeCompare(b.start));
     return `<p class="sub">KPGA·PGA·LIV·DP월드·아시안투어·JGTO·근대5종 일정과 출전명단을 매일 07:00 자동 확인해 반영합니다.</p>
-      <div class="card tbl-wrap" style="padding:0"><table>
+      <div class="card tbl-wrap" style="padding:0"><table class="utable m-cards">
       <thead><tr><th>기간</th><th>선수</th><th>투어</th><th>대회</th><th>구분</th></tr></thead>
       <tbody>${list.map((x) => `<tr ${x.id ? `data-ps="${x.id}" class="click"` : ''}><td class="nowrap">${fmtRange(x.start, x.end)}</td><td><b>${esc(x.name)}</b></td><td>${tourBadge(x.tour)}</td><td>${esc(x.event)}</td><td><span class="tag ${x.src === '자동' ? 'auto' : 'manual'}">${x.src}</span></td></tr>`).join('') || '<tr><td colspan="5" class="empty">예정된 출전 일정이 없습니다.</td></tr>'}</tbody></table></div>`;
   }
@@ -643,7 +641,7 @@
     openModal(`
       <h3>${p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(p.name)} <span class="sub">${esc(p.tours.join(' · '))}</span></h3>
       <p class="sub">${S.season.year || ''} 시즌 ${rows.length}개 대회 · 획득상금 합계 <b>${totTxt}</b>${upcoming.length ? ` · 예정 ${upcoming.map((x) => esc(x.ev.name)).join(', ')}` : ''}</p>
-      <div class="tbl-wrap"><table>
+      <div class="tbl-wrap"><table class="ptable m-cards">
         <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>순위</th><th>${p.sport === 'pentathlon' ? '점수' : '최종타수'}</th><th>상금</th></tr></thead>
         <tbody>${body || '<tr><td colspan="6" class="empty">출전 기록이 없습니다.</td></tr>'}</tbody>
       </table></div>
@@ -731,7 +729,7 @@
         <div class="row"><input id="bQ" placeholder="제목·내용·작성자 검색" value="${esc(S.boardQ)}" style="width:240px"><button class="btn sm" id="bSearch">검색</button>${q ? '<button class="btn sm ghost" id="bReset">초기화</button>' : ''}</div>
         <button class="btn primary" id="bWrite">✏️ 글쓰기</button>
       </div>
-      <div class="card tbl-wrap" style="padding:0"><table class="board">
+      <div class="card tbl-wrap" style="padding:0"><table class="board m-cards">
         <thead><tr><th style="width:60px">번호</th><th style="width:70px">분류</th><th>제목</th><th style="width:90px">작성자</th><th style="width:100px">작성일</th></tr></thead>
         <tbody>${list.map((p) => {
           const no = S.notes.infos.findIndex((x) => x.id === p.id) + 1;

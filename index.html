@@ -2,7 +2,10 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0067ac">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="WFG_Notes">
   <meta name="robots" content="noindex, nofollow">
   <title>WFG_Notes</title>
   <link rel="stylesheet" href="assets/style.css">
@@ -23,11 +26,11 @@
     <header class="top">
       <div class="brand">WFG<span>_Notes</span></div>
       <nav id="nav">
-        <button data-view="cal" class="active">캘린더</button>
-        <button data-view="todo">To-Do-List</button>
-        <button data-view="players">후원선수 성적</button>
-        <button data-view="news">관련뉴스</button>
-        <button data-view="info">기타정보</button>
+        <button data-view="cal" class="active"><i>📅</i><span class="lg">캘린더</span><span class="sm">캘린더</span></button>
+        <button data-view="todo"><i>✅</i><span class="lg">To-Do-List</span><span class="sm">To-Do</span></button>
+        <button data-view="players"><i>⛳</i><span class="lg">후원선수 성적</span><span class="sm">선수성적</span></button>
+        <button data-view="news"><i>📰</i><span class="lg">관련뉴스</span><span class="sm">뉴스</span></button>
+        <button data-view="info"><i>📋</i><span class="lg">기타정보</span><span class="sm">기타정보</span></button>
       </nav>
       <div class="top-right">
         <span id="syncBadge" class="badge"></span>

@@ -214,14 +214,176 @@ tr.win td { background: #fff3c4; }
 .cmt { border-bottom: 1px solid var(--line); padding: 8px 0; }
 .cmt div { margin-top: 3px; white-space: pre-wrap; }
 
+/* 공통 다듬기 */
+body { -webkit-tap-highlight-color: transparent; }
+.top { box-shadow: 0 1px 6px rgba(20,40,70,.05); }
+.card, .pcard, .ev-card { box-shadow: 0 1px 3px rgba(20,40,70,.04); }
+.pcard { transition: border-color .15s, box-shadow .15s, transform .15s; }
+.pcard:hover { border-color: var(--blue); box-shadow: 0 4px 14px rgba(0,103,172,.12); transform: translateY(-1px); }
+nav button i { display: none; font-style: normal; }
+nav button .sm { display: none; }
+.mnav { display: flex; align-items: center; gap: 8px; }
+.cal-head { justify-content: flex-start; }
+.cal-head .fab { margin-left: auto; }
+
 @media (max-width: 820px) {
-  .top { flex-wrap: wrap; padding: 8px 12px; gap: 8px; }
-  nav { order: 3; width: 100%; }
+  body { font-size: 14px; }
+  input, select, textarea { font-size: 16px; } /* iOS 자동 확대 방지 */
+
+  /* 헤더 + 하단 탭바 */
+  .top { padding: 10px 14px; padding-top: calc(10px + env(safe-area-inset-top)); gap: 8px; }
+  .brand { font-size: 19px; }
   .top-right { margin-left: auto; }
-  main { padding: 12px; }
-  .cal-cell { min-height: 76px; padding: 2px; }
-  .ev { font-size: 10px; padding: 0 3px; }
+  nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+    background: rgba(255,255,255,.97); backdrop-filter: blur(8px); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); overflow: visible; }
+  nav button { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 7px 0 6px; border-radius: 0; font-size: 11px; font-weight: 600; }
+  nav button i { display: block; font-size: 20px; line-height: 1.1; filter: grayscale(1); opacity: .55; }
+  nav button .lg { display: none; }
+  nav button .sm { display: block; }
+  nav button:hover { background: none; }
+  nav button.active { background: none; color: var(--blue); }
+  nav button.active i { filter: none; opacity: 1; }
+  main { padding: 12px 12px calc(84px + env(safe-area-inset-bottom)); }
+  .alert-bar { padding: 8px 14px; }
+  h2 { font-size: 18px; }
+  .card { padding: 12px; border-radius: 12px; }
+
+  /* 가로 스크롤 칩/탭 */
+  .tabs, .chips, .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tabs::-webkit-scrollbar, .chips::-webkit-scrollbar, .filters::-webkit-scrollbar { display: none; }
+  .tabs button, .chip, .filters label { flex: none; white-space: nowrap; }
+  .tabs { margin-left: -12px; margin-right: -12px; padding: 0 12px; }
+
+  /* 캘린더 툴바 */
+  .cal-head { gap: 8px; margin-bottom: 10px; }
+  .cal-head .seg { width: 100%; }
+  .cal-head .seg button { flex: 1; padding: 8px 0; font-size: 14px; }
+  .mnav { width: 100%; justify-content: space-between; }
+  .mnav h2 { flex: 1; text-align: center; min-width: 0; }
+  .mnav .btn { min-width: 40px; height: 36px; }
+  .fab { position: fixed; right: 16px; bottom: calc(78px + env(safe-area-inset-bottom)); z-index: 25; width: 54px !important; height: 54px !important; font-size: 28px !important;
+    box-shadow: 0 6px 18px rgba(0,103,172,.35); }
+  .filters { margin: 0 -12px 10px; padding: 0 12px 2px; }
+
+  /* 달력: 일정은 색 막대로, 날짜를 누르면 상세 */
+  .cal-grid { border-radius: 12px; }
+  .cal-dow { padding: 6px 0; }
+  .cal-cell { min-height: 62px; padding: 3px 3px 4px; }
+  .dnum { font-size: 12px; min-width: 22px; }
+  .cal-cell .ev { height: 0; padding: 0; margin: 3px 1px 0; font-size: 0; border-left: 0; border-top: 4px solid; border-radius: 2px; background: none !important; }
+  .cal-cell .ev.event { border-color: var(--blue); }
+  .cal-cell .ev.tour { border-color: #c9ced5; }
+  .cal-cell .ev .dot { display: none; }
+  .cal-cell .more { font-size: 10px; padding: 1px 0 0 1px; }
+  .legend { gap: 8px 12px; }
+  .legend > .sub { width: 100%; }
+
+  /* 표 → 카드 */
+  .m-cards thead { display: none; }
+  .m-cards, .m-cards tbody { display: block; }
+  .m-cards tr { display: grid; gap: 4px 8px; padding: 11px 12px; border-bottom: 1px solid var(--line); align-items: center; }
+  .m-cards td { display: block; padding: 0; border: 0; min-width: 0; }
+  .m-cards td:empty { display: none; }
+  .m-cards td.empty { display: block !important; padding: 26px 0; text-align: center; }
+  .m-cards tr:has(td.empty) { display: block; }
+  .m-cards tr.mhead { display: block; padding: 0; border: 0; }
+  .m-cards tr.mhead td { padding: 7px 12px; position: sticky; top: 0; }
+  .m-cards .pos { font-size: 17px; text-align: right; }
+  .m-cards tr.top10 { background: var(--gold-bg); }
+  .m-cards tr.win { background: #fff3c4; }
+  .m-cards tr.top10 td, .m-cards tr.win td { background: none; }
+
+  /* 리스트형: [투어|기간|상태] / 대회 / 성적 */
+  .ltable tr.lrow { grid-template-columns: auto 1fr auto; grid-template-areas: "k d s" "t t t" "r r r"; }
+  .ltable td:nth-child(1) { grid-area: d; color: var(--muted); font-size: 12px; }
+  .ltable td:nth-child(2) { grid-area: k; }
+  .ltable td:nth-child(3) { grid-area: t; font-size: 14.5px; }
+  .ltable td:nth-child(4) { grid-area: r; }
+  .ltable td:nth-child(5) { grid-area: s; text-align: right; font-size: 12px; }
+  .ltable td.ttl { min-width: 0; }
+
+  /* 시즌 성적: [투어|기간|순위] / 대회 / [선수|타수|상금] */
+  .stable tr { grid-template-columns: auto 1fr auto; grid-template-areas: "b d p" "e e e" "n s m"; }
+  .stable td:nth-child(1) { grid-area: d; color: var(--muted); font-size: 12px; }
+  .stable td:nth-child(2) { grid-area: b; }
+  .stable td:nth-child(3) { grid-area: e; font-weight: 600; }
+  .stable td:nth-child(4) { grid-area: n; }
+  .stable td:nth-child(5) { grid-area: p; }
+  .stable td:nth-child(6) { grid-area: s; }
+  .stable td:nth-child(7) { grid-area: m; text-align: right; font-weight: 600; color: var(--green); }
+  .stable td:nth-child(8) { display: none; }
+
+  /* 선수별 성적(팝업): [투어|기간|순위] / 대회 / [타수|상금] */
+  .ptable tr { grid-template-columns: auto 1fr auto; grid-template-areas: "b d p" "e e e" "s s m"; }
+  .ptable td:nth-child(1) { grid-area: d; color: var(--muted); font-size: 12px; }
+  .ptable td:nth-child(2) { grid-area: b; }
+  .ptable td:nth-child(3) { grid-area: e; font-weight: 600; }
+  .ptable td:nth-child(4) { grid-area: p; }
+  .ptable td:nth-child(5) { grid-area: s; }
+  .ptable td:nth-child(6) { grid-area: m; text-align: right; font-weight: 600; color: var(--green); }
+  .modal .ptable tr { padding: 10px 2px; }
+
+  /* 다가오는 일정 */
+  .utable tr { grid-template-columns: auto 1fr auto; grid-template-areas: "b d k" "e e e" "n n n"; }
+  .utable td:nth-child(1) { grid-area: d; color: var(--muted); font-size: 12px; }
+  .utable td:nth-child(2) { grid-area: n; }
+  .utable td:nth-child(3) { grid-area: b; }
+  .utable td:nth-child(4) { grid-area: e; font-weight: 600; }
+  .utable td:nth-child(5) { grid-area: k; }
+
+  /* To-Do: [체크|내용] / [담당|기간|D-day] / 버튼 */
+  .ttable tr { grid-template-columns: 28px auto 1fr auto; grid-template-areas: "c x x x" "c o r d" "c a a a"; }
+  .ttable td:nth-child(1) { grid-area: c; align-self: start; padding-top: 2px; }
+  .ttable td:nth-child(1) input { width: 20px; height: 20px; }
+  .ttable td:nth-child(2) { display: none; }
+  .ttable td:nth-child(3) { grid-area: r; color: var(--muted); font-size: 12px; }
+  .ttable td:nth-child(4) { grid-area: d; text-align: right; }
+  .ttable td:nth-child(5) { grid-area: o; }
+  .ttable td:nth-child(6) { grid-area: x; font-size: 15px; line-height: 1.45; }
+  .ttable td:nth-child(7) { grid-area: a; justify-self: end; }
+
+  /* 게시판: 제목 / [분류|작성자|날짜] */
+  .board tr { grid-template-columns: auto auto 1fr; grid-template-areas: "t t t" "c a w"; }
+  .board td:nth-child(1) { display: none; }
+  .board td:nth-child(2) { grid-area: c; }
+  .board td:nth-child(3) { grid-area: t; font-size: 15px; }
+  .board td:nth-child(4) { grid-area: a; font-size: 12px; color: var(--muted); }
+  .board td:nth-child(5) { grid-area: w; text-align: right; }
+  .board tr.notice td:nth-child(1) { display: none; }
+
+  /* 선수 카드 2열 */
+  .pgrid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pcard { padding: 11px; }
+  .pcard .nm { font-size: 15.5px; }
+  .pcard .tr { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pcard .stats { gap: 0; justify-content: space-between; font-size: 10.5px; }
+  .pcard .stats b { font-size: 15px; }
+  .pcard .ln { font-size: 11.5px; line-height: 1.4; }
+  .pcard .go { font-size: 11.5px; }
+
+  /* To-Do 입력 */
   .todo-form { grid-template-columns: 1fr 1fr; }
+  .todo-form > div { min-width: 0; }
   .todo-form .wide { grid-column: 1 / -1; }
+  .todo-form > div:last-child { grid-column: 1 / -1; }
+  .todo-form > div:last-child .btn { width: 100%; padding: 11px; }
+  .todo-form input[type=date] { min-width: 0; }
+
+  /* 게시판/기타 */
+  #bQ { width: auto !important; flex: 1; min-width: 0; }
   .info-grid { grid-template-columns: 1fr; }
+  .ev-card .hd { padding: 10px 12px; }
+  .news-item .t { font-size: 14.5px; }
+
+  /* 모달 → 바텀시트 */
+  .modal { place-items: end center; padding: 0; }
+  .modal-card, .modal-card.wide { width: 100%; max-height: 88vh; border-radius: 18px 18px 0 0; padding: 20px 16px calc(18px + env(safe-area-inset-bottom)); animation: sheet .22s ease-out; }
+  .modal-card::before { content: ''; display: block; width: 40px; height: 4px; border-radius: 2px; background: #d5dbe2; margin: -8px auto 12px; }
+  .modal-actions { position: sticky; bottom: -18px; background: #fff; padding: 10px 0 4px; margin-top: 12px; }
+  .modal-actions .btn { flex: 1; padding: 11px; }
+  .two { grid-template-columns: 1fr 1fr; }
+  .two > div { min-width: 0; }
+  .two input { width: 100%; min-width: 0; }
+  .toast { bottom: calc(80px + env(safe-area-inset-bottom)); width: max-content; max-width: 90vw; text-align: center; }
 }
+@keyframes sheet { from { transform: translateY(40px); } to { transform: none; } }
