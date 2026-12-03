@@ -10,7 +10,7 @@ const context = vm.createContext({ window: {}, document, localStorage, sessionSt
 assert.match(source, /  \/\/ ---------- 시작 ----------/);
 vm.runInContext(source.replace('  // ---------- 시작 ----------', `  Object.assign(window, {
     S, money, payoutCell, eventKey, resultDiscipline, seasonRows, aggregatePayout, calendarItems,
-    isUpcoming, isDone, stateLabel, upcomingView, seasonView
+    isUpcoming, isDone, stateLabel, upcomingView, seasonView, summarizePlacements, summaryMoneyCells
   });
   // ---------- 시작 ----------`), context);
 const app = context.window;
@@ -55,6 +55,37 @@ assert.equal(app.isUpcoming(cancelled), false);
 assert.doesNotMatch(app.upcomingView(), /Cancelled Tournament|Postponed Tournament/);
 assert.match(app.seasonView(), /KGA|아마추어/);
 assert.equal(app.calendarItems().filter(({ref}) => app.eventKey(ref) === '2026-maekyung-open').length, 1);
+const placementRows = [
+  ...['1', 'T2', '5', '6', 'T10', '11', 'CUT', 'DNS'].map((pos) => ({ ev: kr, r: r(pos, 0, 'KRW') })),
+  { ev: qualifier, r: qualifier.results[0] },
+  { ev: pent, r: pent.results[1] },
+  { ev: cancelled, r: r('1', 0, 'KRW') },
+];
+assert.deepEqual({ ...app.summarizePlacements(placementRows) }, { n: 7, first: 1, secondFifth: 2, sixthTenth: 2 });
+const moneyCols = app.summaryMoneyCells({
+  prizes: new Map([['KRW', 18500000], ['USD', 52.23], ['EUR', 3.14], ['JPY', 25000]]),
+  bonus: new Map([['USD', 4300], ['EUR', 500]]), unknown: 1,
+}, true, true);
+const cellStrings = [...moneyCols.matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map((m) => m[1]);
+assert.deepEqual(cellStrings, ['18,500,000원', '$52.23', '€3.14', '¥25,000', '$4,300', '€500']);
+const excludedMoney = app.aggregatePayout([
+  { ev: kr, r: r('2', 100, 'USD', { earningsSourceStatus: 'mediaCorroborated' }) },
+  { ev: kr, r: r('3', 200, 'EUR', { earningsStatus: 'estimated' }) },
+  { ev: kr, r: r('4', 300, 'USD', { earningsClass: 'tourEquivalent' }) },
+]);
+assert.equal(excludedMoney.prizes.size, 0);
+assert.equal(excludedMoney.unknown, 3);
+const summaryHTML = app.seasonView().split('대회별 성적 <span')[0];
+for (const label of ['출전횟수', '1위', '2–5위', '6–10위', 'KRW(국내)', 'USD(해외)', 'EUR(유럽)', '보너스(USD)', '상금 미확인 1건']) {
+  assert.ok(summaryHTML.includes(label), `missing summary label: ${label}`);
+}
+for (const label of ['최근 대회', '컷탈락', '최고순위', 'KRW 환산', '기타 상금', '기타 보너스']) {
+  assert.ok(!summaryHTML.includes(label), `unexpected summary label: ${label}`);
+}
+app.S.sport = 'pentathlon';
+const pentSummary = app.seasonView().split('대회별 성적 <span')[0];
+assert.ok(!pentSummary.includes('보너스(USD)'));
+app.S.sport = 'golf';
 const base = JSON.parse(fs.readFileSync(new URL('../data/season.json', import.meta.url), 'utf8'));
 app.S.season = base;
 const actual = app.seasonRows();
