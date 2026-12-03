@@ -106,6 +106,7 @@ h3 { margin: 0 0 10px; font-size: 16px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
 th { font-size: 12px; color: var(--muted); font-weight: 600; background: #fafbfc; white-space: nowrap; }
+td b { white-space: nowrap; }
 tr.done td { color: #a0a8b2; }
 tr.done td.txt { text-decoration: line-through; }
 tr.top10 td { background: var(--gold-bg); }
