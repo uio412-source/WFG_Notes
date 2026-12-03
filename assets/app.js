@@ -32,7 +32,7 @@
     toursOn: new Set(savedTours ? [...savedTours, ...(localStorage.getItem('wfg_tours_v2') ? [] : ['KGA (아마추어)', 'KPGA 2부'])] : TOUR_LIST),
     oursOnly: localStorage.getItem(LS.oursOnly) === '1',
     listRange: 'month',
-    players: [], schedule: { tourEvents: [], entries: [] }, results: { events: [] }, news: { items: [] }, alerts: { alerts: [] }, season: { tours: {} },
+    players: [], schedule: { tourEvents: [], entries: [] }, results: { events: [] }, news: { items: [] }, alerts: { alerts: [] }, season: { tours: {} }, wooriFx: {},
     notes: emptyNotes(), sha: null,
     todoFilter: 'all', newsFilter: 'all', playerTab: 'season', seasonPlayer: 'all', seasonTour: 'all', sport: localStorage.getItem('wfg_sport') || 'golf',
     infoTab: 'board', boardQ: '', boardPage: 1, boardView: null,
@@ -210,14 +210,15 @@
   };
 
   async function loadAll() {
-    const [players, schedule, results, news, alerts, season] = await Promise.all(
-      ['players.json', 'schedule.json', 'results.json', 'news.json', 'alerts.json', 'season.json'].map(loadJson));
+    const [players, schedule, results, news, alerts, season, fx] = await Promise.all(
+      ['players.json', 'schedule.json', 'results.json', 'news.json', 'alerts.json', 'season.json', 'woori-fx.json'].map(loadJson));
     S.players = players?.players || [];
     S.schedule = schedule || S.schedule;
     S.results = results || S.results;
     S.news = news || S.news;
     S.alerts = alerts || S.alerts;
     S.season = season || S.season;
+    S.wooriFx = fx?.months || {};
     await Store.load();
     render();
     checkAlerts();
@@ -710,14 +711,6 @@
     }
     return out;
   }
-  function combinePayout(summaries) {
-    const out = { prizes: new Map(), bonus: new Map(), unknown: 0 };
-    for (const s of summaries) {
-      out.unknown += s.unknown;
-      for (const kind of ['prizes', 'bonus']) for (const [c, n] of s[kind]) out[kind].set(c, (out[kind].get(c) || 0) + n);
-    }
-    return out;
-  }
   function formatPayout(map) { return [...map.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([c, n]) => formatMoney(n, c)).join(' + ') || '-'; }
   function summarizePlacements(rows) {
     const placements = { n: 0, first: 0, secondFifth: 0, sixthTenth: 0 };
@@ -731,14 +724,50 @@
     }
     return placements;
   }
-  const summaryPrizeCurrencies = ['KRW', 'USD', 'EUR'];
-  function summaryMoneyCells(payout, extraPrizes, extraBonuses) {
-    const native = (map, c) => map.has(c) ? formatMoney(map.get(c), c) : '—';
-    const extra = (map, primary) => formatPayout(new Map([...map].filter(([c]) => !primary.includes(c))));
-    return `${summaryPrizeCurrencies.map((c) => `<td class="num mn">${native(payout.prizes, c)}</td>`).join('')}`
-      + (extraPrizes ? `<td class="num mn">${extra(payout.prizes, summaryPrizeCurrencies)}</td>` : '')
-      + `<td class="num mn bonus-money">${native(payout.bonus, 'USD')}</td>`
-      + (extraBonuses ? `<td class="num mn">${extra(payout.bonus, ['USD'])}</td>` : '');
+  function convertPrize(earnings, currency, ev, months) {
+    if (currency === 'KRW' || earnings === 0) return earnings;
+    // 월을 걸친 대회는 상금이 확정되는 공식 종료일 기준.
+    const month = String(ev.end || ev.start || '').slice(0, 7);
+    const quote = months[month]?.rates?.[currency];
+    if (!Number.isFinite(quote?.rate) || quote.rate <= 0 || ![1, 100].includes(quote.unit)) return null;
+    return earnings * quote.rate / quote.unit;
+  }
+  function summaryPrizeBuckets() {
+    return { total: { amount: 0, confirmed: 0, unknown: 0, pendingFx: 0 },
+      top10: { amount: 0, confirmed: 0, unknown: 0, pendingFx: 0 } };
+  }
+  function summarizeKrwPayout(rows, months = S.wooriFx) {
+    const out = summaryPrizeBuckets();
+    for (const { ev, r } of rows) {
+      if (!isDone(ev) || !resultDiscipline(ev, r).individual ||
+          ev.excludeFromOfficialMoney || ev.tour === '근대5종' || prizeNA(r)) continue;
+      const buckets = isTop10(r.pos) ? [out.total, out.top10] : [out.total];
+      if (!hasPrize(r, ev)) {
+        for (const bucket of buckets) bucket.unknown++;
+        continue;
+      }
+      const converted = convertPrize(r.earnings, r.currency, ev, months);
+      for (const bucket of buckets) {
+        if (converted === null) bucket.pendingFx++;
+        else { bucket.amount += converted; bucket.confirmed++; }
+      }
+    }
+    return out;
+  }
+  function combineKrwPayout(summaries) {
+    const out = summaryPrizeBuckets();
+    for (const s of summaries) for (const bucket of ['total', 'top10']) {
+      for (const field of Object.keys(out[bucket])) out[bucket][field] += s[bucket][field];
+    }
+    return out;
+  }
+  function summaryMoneyCells(payout) {
+    const cell = ({ amount, confirmed, unknown, pendingFx }, top10) => {
+      const missing = [unknown ? `상금 미확인 ${unknown}건` : '', pendingFx ? `환산 대기 ${pendingFx}건` : ''].filter(Boolean);
+      const value = confirmed || !missing.length ? formatMoney(amount, 'KRW') : '—';
+      return `<td class="num mn${top10 ? ' top10-money' : ''}">${value}${missing.length ? `<small class="sum-note">${missing.join(' · ')}</small>` : ''}</td>`;
+    };
+    return cell(payout.total, false) + cell(payout.top10, true);
   }
   function renderPlayers() {
     const el = $('#view-players');
@@ -774,29 +803,26 @@
     // 선수별 요약. 대회별 보기에는 원천 통화를 그대로 표시한다.
     const sum = S.players.map((p) => {
       const mine = all.filter((x) => x.r.playerId === p.id);
-      return { p, ...summarizePlacements(mine), payout: aggregatePayout(mine) };
+      return { p, ...summarizePlacements(mine), payout: summarizeKrwPayout(mine) };
     });
     const sport = S.sport;
     const golf = sport === 'golf';
     const cnt = (sp) => S.players.filter((p) => p.sport === sp).length;
     const mineSum = sum.filter((s) => s.p.sport === sport);
     const posNum = (pos) => rank(pos) ?? 999;
-    const payoutTotal = combinePayout(mineSum.map((s) => s.payout));
-    const extraPrizes = [...payoutTotal.prizes.keys()].some((c) => !summaryPrizeCurrencies.includes(c));
-    const extraBonuses = [...payoutTotal.bonus.keys()].some((c) => c !== 'USD');
-    const unknownNote = (payout) => payout.unknown ? `<small class="sum-note">상금 미확인 ${payout.unknown}건</small>` : '';
+    const payoutTotal = combineKrwPayout(mineSum.map((s) => s.payout));
     const places = (s) => `<td class="num">${s.n}</td><td class="num">${s.first}</td><td class="num">${s.secondFifth}</td><td class="num">${s.sixthTenth}</td>`;
     const sumRows = mineSum.map((s) => `
       <tr class="click" data-pc="${esc(s.p.id)}">
-        <td class="nm"><b>${esc(s.p.name)}</b>${golf ? unknownNote(s.payout) : ''}</td>${golf ? `<td class="sub sum-tours">${esc(s.p.tours.join(' · '))}</td>` : ''}
+        <td class="nm"><b>${esc(s.p.name)}</b></td>${golf ? `<td class="sub sum-tours">${esc(s.p.tours.join(' · '))}</td>` : ''}
         ${places(s)}
-        ${golf ? summaryMoneyCells(s.payout, extraPrizes, extraBonuses) : ''}<td class="go">›</td>
+        ${golf ? summaryMoneyCells(s.payout) : ''}<td class="go">›</td>
       </tr>`).join('');
     const sumHead = `<th scope="col">선수</th>${golf ? '<th scope="col">투어</th>' : ''}
       <th scope="col" class="num">출전횟수</th><th scope="col" class="num">1위</th><th scope="col" class="num">2–5위</th><th scope="col" class="num">6–10위</th>
-      ${golf ? `<th scope="col" class="num money-head">KRW(국내)</th><th scope="col" class="num money-head">USD(해외)</th><th scope="col" class="num money-head">EUR(유럽)</th>${extraPrizes ? '<th scope="col" class="num money-head">기타 상금</th>' : ''}<th scope="col" class="num money-head bonus-money">보너스(USD)</th>${extraBonuses ? '<th scope="col" class="num money-head">기타 보너스</th>' : ''}` : ''}<th scope="col" aria-label="상세"></th>`;
+      ${golf ? '<th scope="col" class="num money-head">총 상금액</th><th scope="col" class="num money-head top10-money">TOP 10 상금</th>' : ''}<th scope="col" aria-label="상세"></th>`;
     const placementsTotal = Object.fromEntries(['n', 'first', 'secondFifth', 'sixthTenth'].map((k) => [k, mineSum.reduce((a, s) => a + s[k], 0)]));
-    const sumFoot = golf ? `<tr class="total"><td class="nm"><b>합계</b>${unknownNote(payoutTotal)}</td><td></td>${places(placementsTotal)}${summaryMoneyCells(payoutTotal, extraPrizes, extraBonuses)}<td></td></tr>` : '';
+    const sumFoot = golf ? `<tr class="total"><td class="nm"><b>합계</b></td><td></td>${places(placementsTotal)}${summaryMoneyCells(payoutTotal)}<td></td></tr>` : '';
 
     const listed = golf && S.seasonTour !== 'all' ? seasonRows(S.seasonTour) : all;
     const rows = listed.filter((x) => (isDone(x.ev) || isLive(x.ev)) && (golf ? x.ev.tour !== '근대5종' : x.ev.tour === '근대5종'));
@@ -810,7 +836,7 @@
       <h3 class="sec">선수별 시즌 요약 <span class="sub">· 행을 누르면 출전 대회별 성적·상금</span></h3>
       <div class="card tbl-wrap sum-wrap" tabindex="0" role="region" aria-label="선수별 시즌 요약 표" style="padding:0"><table class="sumtable${golf ? ' golf-summary' : ''}">
         <thead><tr>${sumHead}</tr></thead><tbody>${sumRows}</tbody>${sumFoot ? `<tfoot>${sumFoot}</tfoot>` : ''}</table></div>
-      ${golf ? '<p class="sub sum-payout-note">상금은 지급 통화별로 표시합니다. 보너스는 별도이며, 미확인 상금·투어 환산액·예선 상금은 시즌 합계에서 제외합니다.</p>' : ''}
+      ${golf ? '<p class="sub sum-payout-note">외화는 대회 종료 월 마지막 영업일의 <a href="https://spot.wooribank.com/pot/Dream?withyou=FXXRT0011" target="_blank" rel="noopener noreferrer">우리은행 최초고시 매매기준율</a>로 환산합니다. TOP 10은 공동 10위까지 포함합니다. 보너스·예선·투어 환산액과 미확인분은 제외하며, 지급 통화와 보너스는 대회 상세에서 확인할 수 있습니다.</p>' : ''}
       <div class="row between" style="margin:18px 0 8px">
         <h3 class="sec" style="margin:0">대회별 성적 <span class="sub">${rows.length}건 · 행을 누르면 공식 결과 ↗</span></h3>
         ${golf ? `<div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>` : ''}

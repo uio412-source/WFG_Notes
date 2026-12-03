@@ -209,12 +209,12 @@ h3.sec { font-size: 15px; margin: 0 0 8px; }
 .sumtable td.mn { color: var(--green); }
 .sum-wrap { overflow-x: auto; }
 .sum-wrap:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.sumtable.golf-summary { min-width: 760px; }
+.sumtable.golf-summary { min-width: 650px; }
 .sumtable td.sum-tours { white-space: normal; min-width: 101px; max-width: 162px; }
 .sumtable .money-head { min-width: 95px; }
 .sumtable .sum-note { display: block; font-size: 11px; font-weight: 500; color: var(--muted); }
-.sumtable .bonus-money { border-left: 1px solid var(--line); }
-.sumtable td.bonus-money { font-weight: 750; }
+.sumtable .top10-money { border-left: 1px solid var(--line); }
+.sumtable td.top10-money { font-weight: 750; }
 .sum-payout-note { margin: 7px 3px 0; line-height: 1.45; }
 .sumtable td.go { color: var(--muted); font-size: 18px; width: 20px; }
 .sumtable tr.click:hover td { background: var(--sky); }

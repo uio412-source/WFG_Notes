@@ -58,6 +58,11 @@ jobs:
         continue-on-error: true
         run: node scripts/season.mjs
 
+      - name: 우리은행 월말 최초고시 매매기준율 (daily)
+        if: steps.mode.outputs.mode == 'daily'
+        continue-on-error: true
+        run: node scripts/woori-fx.mjs
+
       - name: KPGA · JGTO 실시간 리더보드
         continue-on-error: true
         run: node scripts/live.mjs
@@ -76,7 +81,7 @@ jobs:
         run: |
           git config user.name "wfg-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/schedule.json data/results.json data/news.json data/alerts.json data/season.json data/season_scraped.json data/live_extra.json
+          git add data/schedule.json data/results.json data/news.json data/alerts.json data/season.json data/season_scraped.json data/live_extra.json data/woori-fx.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: ${{ steps.mode.outputs.mode }} update $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
           for i in 1 2 3; do
