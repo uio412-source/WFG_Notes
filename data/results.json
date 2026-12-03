@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:49:30.996Z",
+  "updated": "2026-12-03T23:42:53.482Z",
   "events": [
     {
       "id": "eur-401921632",
@@ -8,30 +8,30 @@
       "name": "Capital.com Australian Open",
       "start": "2026-12-03",
       "end": "2026-12-06",
-      "state": "pre",
-      "detail": "Scheduled",
-      "round": 0,
+      "state": "in",
+      "detail": "In Progress",
+      "round": 1,
       "fieldSize": 156,
       "leaders": [
         {
-          "name": "Peter Lonard",
-          "total": "E"
+          "name": "Marc Leishman",
+          "total": "-5"
         },
         {
-          "name": "Marc Warren",
-          "total": "E"
+          "name": "Darius Van Driel",
+          "total": "-5"
         },
         {
-          "name": "Stephen Allan",
-          "total": "E"
+          "name": "Richard Mansell",
+          "total": "-5"
         },
         {
-          "name": "Daniel Gale",
-          "total": "E"
+          "name": "Joaquín Niemann",
+          "total": "-5"
         },
         {
-          "name": "Jannik De Bruyn",
-          "total": "E"
+          "name": "Ross Steelman",
+          "total": "-5"
         }
       ],
       "players": [
@@ -39,16 +39,18 @@
           "playerId": "lee-junghwan",
           "name": "이정환",
           "espnName": "Junghwan Lee",
-          "position": null,
-          "positionText": "-",
-          "total": "E",
+          "position": 23,
+          "positionText": "T23",
+          "total": "-2",
           "today": "-",
           "thru": "-",
-          "rounds": [],
+          "rounds": [
+            69
+          ],
           "top10": false
         }
       ],
-      "updated": "2026-12-03T06:49:30.936Z"
+      "updated": "2026-12-03T23:42:53.426Z"
     }
   ]
 }

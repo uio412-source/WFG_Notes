@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-03T06:49:08.222Z",
+ "updated": "2026-12-03T23:42:31.322Z",
  "tours": {
   "PGA TOUR": [
    {
@@ -996,7 +996,7 @@
     "name": "Hero World Challenge",
     "start": "2026-12-03",
     "end": "2026-12-06",
-    "state": "pre",
+    "state": "in",
     "winner": null,
     "results": [],
     "source": "ESPN",
@@ -1097,14 +1097,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 311250,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.golfmonthly.com/news/liv-golf-riyadh-prize-money-payout-2026",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-riyadh-saudi-arabia"
-      ],
-      "reportedEarnings": 311250,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1131,14 +1131,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 137500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.si.com/golf/liv-golf-adelaide-final-payouts-prize-money-australia",
        "https://sports.yahoo.com/articles/2026-liv-golf-adelaide-prize-064748097.html"
-      ],
-      "reportedEarnings": 137500,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1165,14 +1165,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 235000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.si.com/golf/2026-liv-golf-hong-kong-final-payouts-prize-money",
        "https://www.golfmonthly.com/news/liv-golf-hong-kong-prize-money-payout-2026"
-      ],
-      "reportedEarnings": 235000,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1204,9 +1204,9 @@
       "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/news/bryson-dechambeau-wins-playoff-aramco-liv-golf-singapore-4aces-gc-top-team-2026",
+       "https://www.golfcanada.ca/articles/richard-t-lee-falls-in-playoff-after-late-charge-at-liv-golf-singapore/",
        "https://www.si.com/golf/liv-golf-singapore-final-payouts-prize-money-results",
-       "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026",
-       "https://www.golfcanada.ca/articles/richard-t-lee-falls-in-playoff-after-late-charge-at-liv-golf-singapore/"
+       "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026"
       ]
      }
     ],
@@ -1234,14 +1234,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 153750,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.si.com/golf/liv-golf-south-africa-final-payouts-prize-money-winnings",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-south-africa"
-      ],
-      "reportedEarnings": 153750,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1268,14 +1268,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 292500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.si.com/golf/2026-liv-golf-mexico-city-final-payouts-prize-money-winnings",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-mexico-city"
-      ],
-      "reportedEarnings": 292500,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1302,14 +1302,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 160000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.si.com/golf/2026-liv-golf-virginia-final-payouts-winnings-prize-money",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-virginia"
-      ],
-      "reportedEarnings": 160000,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1336,14 +1336,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 129875,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-korea-event",
        "https://sports.yahoo.com/articles/2026-liv-golf-korea-prize-134518826.html"
-      ],
-      "reportedEarnings": 129875,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1370,14 +1370,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 177500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-2026-liv-golf-andalucia-valderrama",
        "https://sports.yahoo.com/articles/2026-liv-golf-andalucia-prize-161621279.html"
-      ],
-      "reportedEarnings": 177500,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1456,14 +1456,14 @@
       "earnings": null,
       "currency": "USD",
       "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 360000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-new-york",
        "https://www.foxsports.com/golf/richard-t-lee-player-results?category=standard&groupId=12&season=2026"
-      ],
-      "reportedEarnings": 360000,
-      "reportedCurrency": "USD",
-      "earningsSourceStatus": "mediaCorroborated"
+      ]
      }
     ],
     "source": "ESPN",
@@ -1495,9 +1495,9 @@
       "earningsSourceStatus": "mediaCorroborated",
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.livgolf.com/news/liv-golf-indianapolis-2026-results-final-recap",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-indianapolis",
-       "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html",
-       "https://www.livgolf.com/news/liv-golf-indianapolis-2026-results-final-recap"
+       "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html"
       ]
      }
     ],
@@ -3577,6 +3577,369 @@
     "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000002M&type=result"
    }
   ],
+  "KPGA 2부": [
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000023M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 챌린지투어 1회 대회",
+    "start": "2026-03-24",
+    "end": "2026-03-25",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "박정훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000023M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000024M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 챌린지투어 2회 대회",
+    "start": "2026-03-26",
+    "end": "2026-03-27",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "정재현 2575",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000024M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000025M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 챌린지투어 3회 대회",
+    "start": "2026-04-07",
+    "end": "2026-04-08",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "권성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000025M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000026M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 챌린지투어 4회 대회",
+    "start": "2026-04-09",
+    "end": "2026-04-10",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "고유승",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000026M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000027M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 챌린지투어 5회 대회",
+    "start": "2026-04-16",
+    "end": "2026-04-17",
+    "state": "post",
+    "venue": "플라밍고CC",
+    "purse": "100,000,000원",
+    "winner": "이승형",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000027M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000028M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 6회 대회",
+    "start": "2026-05-19",
+    "end": "2026-05-20",
+    "state": "post",
+    "venue": "김천포도CC",
+    "purse": "100,000,000원",
+    "winner": "안승주",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000028M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000029M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 7회 대회",
+    "start": "2026-05-21",
+    "end": "2026-05-22",
+    "state": "post",
+    "venue": "김천포도CC",
+    "purse": "100,000,000원",
+    "winner": "이민규",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000029M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000030M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 8회 대회",
+    "start": "2026-06-16",
+    "end": "2026-06-17",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000030M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000031M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 9회 대회",
+    "start": "2026-06-18",
+    "end": "2026-06-19",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "100,000,000원",
+    "winner": "허성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000031M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000032M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 10회 대회",
+    "start": "2026-06-25",
+    "end": "2026-06-26",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "정재훈",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천(아마)",
+      "pos": "T30",
+      "toPar": "-3",
+      "strokes": 139,
+      "earnings": 0,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "earningsClass": "amateurNotApplicable",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000032M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000032M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000033M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 11회 대회",
+    "start": "2026-07-13",
+    "end": "2026-07-14",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "이승찬",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000033M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000034M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 12회 대회",
+    "start": "2026-07-15",
+    "end": "2026-07-16",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000034M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000035M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 13회 대회",
+    "start": "2026-07-28",
+    "end": "2026-07-29",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "변진재",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000035M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000036M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 14회 대회",
+    "start": "2026-07-30",
+    "end": "2026-07-31",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "Kevin CHUN",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000036M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000037M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 15회 대회",
+    "start": "2026-08-06",
+    "end": "2026-08-07",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "이민규",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T2",
+      "toPar": "-13",
+      "strokes": 129,
+      "earnings": 8000000,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000037M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000037M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000038M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 16회 대회",
+    "start": "2026-09-01",
+    "end": "2026-09-02",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T24",
+      "toPar": "-5",
+      "strokes": 137,
+      "earnings": 806666,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000038M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000038M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000039M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 17회 대회",
+    "start": "2026-09-03",
+    "end": "2026-09-04",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "김연섭",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T7",
+      "toPar": "-7",
+      "strokes": 135,
+      "earnings": 2892728,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000039M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000039M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000040M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 18회 대회",
+    "start": "2026-09-14",
+    "end": "2026-09-15",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "이승찬",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000040M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000041M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 19회 대회",
+    "start": "2026-09-16",
+    "end": "2026-09-17",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "권성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000041M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "source": "KPGA 공식",
+    "id": "kpga-202612000042M",
+    "tour": "KPGA 2부",
+    "name": "2026 KPGA 데이비드골프 투어 20회 대회",
+    "start": "2026-09-28",
+    "end": "2026-09-30",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "200,000,000원",
+    "winner": "안해천",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "1",
+      "toPar": "-19",
+      "strokes": 197,
+      "earnings": 40000000,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000042M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000042M&type=result",
+    "davidResultsVerified": true
+   }
+  ],
   "Asian Tour": [
    {
     "source": "Asian Tour 공식",
@@ -4204,19 +4567,6 @@
     "state": "post",
     "results": [
      {
-      "playerId": "hwang-junggon",
-      "name": "황중곤",
-      "pos": "T40",
-      "toPar": "-4",
-      "strokes": 284,
-      "earnings": null,
-      "points": "15.750",
-      "currency": null,
-      "auditSources": [
-       "https://www.jgto.org/tournament/3037/leaderboard"
-      ]
-     },
-     {
       "playerId": "moon-donghyun",
       "name": "문동현",
       "pos": "T12",
@@ -4235,6 +4585,19 @@
       "toPar": "-9",
       "strokes": 279,
       "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T40",
+      "toPar": "-4",
+      "strokes": 284,
+      "earnings": null,
+      "points": "15.750",
       "currency": null,
       "auditSources": [
        "https://www.jgto.org/tournament/3037/leaderboard"
@@ -4591,6 +4954,20 @@
     "results": [
      {
       "playerId": "seong-seungmin",
+      "discipline": "mixed-relay",
+      "name": "성승민",
+      "pos": "1",
+      "disciplineLabel": "혼성계주",
+      "medal": "gold",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-seong-seo-deliver-mixed-relay-gold-korea",
+       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
+      ]
+     },
+     {
+      "playerId": "seong-seungmin",
       "name": "성승민",
       "pos": "13",
       "toPar": "46pt",
@@ -4628,20 +5005,6 @@
       "auditSources": [
        "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
       ]
-     },
-     {
-      "playerId": "seong-seungmin",
-      "discipline": "mixed-relay",
-      "name": "성승민",
-      "pos": "1",
-      "disciplineLabel": "혼성계주",
-      "medal": "gold",
-      "earnings": null,
-      "currency": null,
-      "auditSources": [
-       "https://www.uipmworld.org/news/uipm-2026-pentathlon-world-championships-seong-seo-deliver-mixed-relay-gold-korea",
-       "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships"
-      ]
      }
     ],
     "resultUrl": "https://www.uipmworld.org/event/uipm-2026-pentathlon-world-championships",
@@ -4676,6 +5039,19 @@
      },
      {
       "playerId": "jun-woongtae",
+      "discipline": "team",
+      "name": "전웅태",
+      "pos": "1",
+      "disciplineLabel": "남자 단체전",
+      "medal": "gold",
+      "earnings": null,
+      "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
+     },
+     {
+      "playerId": "jun-woongtae",
       "name": "전웅태",
       "pos": "2",
       "toPar": "55pt",
@@ -4684,33 +5060,6 @@
       "currency": null,
       "phase": "",
       "competitionScore": 1595,
-      "auditSources": [
-       "https://www.uipmworld.org/event/asian-games-1"
-      ]
-     },
-     {
-      "playerId": "shin-sumin",
-      "name": "신수민",
-      "pos": "12",
-      "toPar": "36pt",
-      "strokes": null,
-      "earnings": null,
-      "currency": null,
-      "phase": "",
-      "competitionScore": 1380,
-      "auditSources": [
-       "https://www.uipmworld.org/event/asian-games-1"
-      ]
-     },
-     {
-      "playerId": "jun-woongtae",
-      "discipline": "team",
-      "name": "전웅태",
-      "pos": "1",
-      "disciplineLabel": "남자 단체전",
-      "medal": "gold",
-      "earnings": null,
-      "currency": null,
       "auditSources": [
        "https://www.uipmworld.org/event/asian-games-1"
       ]
@@ -4737,6 +5086,20 @@
       "medal": "silver",
       "earnings": null,
       "currency": null,
+      "auditSources": [
+       "https://www.uipmworld.org/event/asian-games-1"
+      ]
+     },
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "12",
+      "toPar": "36pt",
+      "strokes": null,
+      "earnings": null,
+      "currency": null,
+      "phase": "",
+      "competitionScore": 1380,
       "auditSources": [
        "https://www.uipmworld.org/event/asian-games-1"
       ]
@@ -4780,369 +5143,6 @@
       ]
      }
     ]
-   }
-  ],
-  "KPGA 2부": [
-   {
-    "id": "kpga-202612000023M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 챌린지투어 1회 대회",
-    "start": "2026-03-24",
-    "end": "2026-03-25",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "박정훈",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000023M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000024M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 챌린지투어 2회 대회",
-    "start": "2026-03-26",
-    "end": "2026-03-27",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "정재현 2575",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000024M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000025M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 챌린지투어 3회 대회",
-    "start": "2026-04-07",
-    "end": "2026-04-08",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "권성훈",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000025M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000026M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 챌린지투어 4회 대회",
-    "start": "2026-04-09",
-    "end": "2026-04-10",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "고유승",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000026M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000027M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 챌린지투어 5회 대회",
-    "start": "2026-04-16",
-    "end": "2026-04-17",
-    "state": "post",
-    "venue": "플라밍고CC",
-    "purse": "100,000,000원",
-    "winner": "이승형",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000027M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000028M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 6회 대회",
-    "start": "2026-05-19",
-    "end": "2026-05-20",
-    "state": "post",
-    "venue": "김천포도CC",
-    "purse": "100,000,000원",
-    "winner": "안승주",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000028M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000029M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 7회 대회",
-    "start": "2026-05-21",
-    "end": "2026-05-22",
-    "state": "post",
-    "venue": "김천포도CC",
-    "purse": "100,000,000원",
-    "winner": "이민규",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000029M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000030M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 8회 대회",
-    "start": "2026-06-16",
-    "end": "2026-06-17",
-    "state": "post",
-    "venue": "솔라시도",
-    "purse": "100,000,000원",
-    "winner": "윤경식",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000030M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000031M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 9회 대회",
-    "start": "2026-06-18",
-    "end": "2026-06-19",
-    "state": "post",
-    "venue": "솔라시도",
-    "purse": "100,000,000원",
-    "winner": "허성훈",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000031M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000032M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 10회 대회",
-    "start": "2026-06-25",
-    "end": "2026-06-26",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "정재훈",
-    "results": [
-     {
-      "playerId": "ahn-haecheon",
-      "name": "안해천(아마)",
-      "pos": "T30",
-      "toPar": "-3",
-      "strokes": 139,
-      "earnings": 0,
-      "currency": "KRW",
-      "earningsStatus": "official",
-      "earningsClass": "amateurNotApplicable",
-      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000032M"
-     }
-    ],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000032M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000033M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 11회 대회",
-    "start": "2026-07-13",
-    "end": "2026-07-14",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "이승찬",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000033M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000034M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 12회 대회",
-    "start": "2026-07-15",
-    "end": "2026-07-16",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "윤경식",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000034M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000035M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 13회 대회",
-    "start": "2026-07-28",
-    "end": "2026-07-29",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "변진재",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000035M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000036M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 14회 대회",
-    "start": "2026-07-30",
-    "end": "2026-07-31",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "Kevin CHUN",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000036M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000037M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 15회 대회",
-    "start": "2026-08-06",
-    "end": "2026-08-07",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "이민규",
-    "results": [
-     {
-      "playerId": "ahn-haecheon",
-      "name": "안해천",
-      "pos": "T2",
-      "toPar": "-13",
-      "strokes": 129,
-      "earnings": 8000000,
-      "currency": "KRW",
-      "earningsStatus": "official",
-      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000037M"
-     }
-    ],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000037M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000038M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 16회 대회",
-    "start": "2026-09-01",
-    "end": "2026-09-02",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "윤경식",
-    "results": [
-     {
-      "playerId": "ahn-haecheon",
-      "name": "안해천",
-      "pos": "T24",
-      "toPar": "-5",
-      "strokes": 137,
-      "earnings": 806666,
-      "currency": "KRW",
-      "earningsStatus": "official",
-      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000038M"
-     }
-    ],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000038M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000039M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 17회 대회",
-    "start": "2026-09-03",
-    "end": "2026-09-04",
-    "state": "post",
-    "venue": "솔라고 CC",
-    "purse": "100,000,000원",
-    "winner": "김연섭",
-    "results": [
-     {
-      "playerId": "ahn-haecheon",
-      "name": "안해천",
-      "pos": "T7",
-      "toPar": "-7",
-      "strokes": 135,
-      "earnings": 2892728,
-      "currency": "KRW",
-      "earningsStatus": "official",
-      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000039M"
-     }
-    ],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000039M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000040M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 18회 대회",
-    "start": "2026-09-14",
-    "end": "2026-09-15",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "이승찬",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000040M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000041M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 19회 대회",
-    "start": "2026-09-16",
-    "end": "2026-09-17",
-    "state": "post",
-    "venue": "군산 CC",
-    "purse": "100,000,000원",
-    "winner": "권성훈",
-    "results": [],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000041M&type=result",
-    "davidResultsVerified": true
-   },
-   {
-    "id": "kpga-202612000042M",
-    "tour": "KPGA 2부",
-    "source": "KPGA 공식",
-    "name": "2026 KPGA 데이비드골프 투어 20회 대회",
-    "start": "2026-09-28",
-    "end": "2026-09-30",
-    "state": "post",
-    "venue": "솔라시도",
-    "purse": "200,000,000원",
-    "winner": "안해천",
-    "results": [
-     {
-      "playerId": "ahn-haecheon",
-      "name": "안해천",
-      "pos": "1",
-      "toPar": "-19",
-      "strokes": 197,
-      "earnings": 40000000,
-      "currency": "KRW",
-      "earningsStatus": "official",
-      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000042M"
-     }
-    ],
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000042M&type=result",
-    "davidResultsVerified": true
    }
   ]
  }
