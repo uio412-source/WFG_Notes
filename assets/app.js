@@ -750,13 +750,13 @@
     const quote = prizeQuote(r.currency, ev, S.wooriFx);
     return quote ? { ...quote, amount: convertPrize(r.earnings, r.currency, ev, S.wooriFx) } : { pending: true };
   }
-  function prizeFxCell(ev, r) {
+  function prizeFxCells(ev, r) {
     const fx = prizeFxDetails(ev, r);
-    if (!fx) return '';
-    if (fx.pending) return '<span class="sub">환산 대기</span>';
-    const basis = `${fx.unit} ${esc(r.currency)} = ${fx.rate.toLocaleString('ko-KR', {minimumFractionDigits: 2, maximumFractionDigits: 2})}원`;
-    const text = `${basis}${fx.date ? ' · ' + esc(fx.date) : ''}`;
-    return `<b>${formatMoney(fx.amount, 'KRW')}</b><small class="sub fx-rate" title="우리은행 최초고시 매매기준율">${text}</small>`;
+    const amount = fx?.pending ? '<span class="sub">환산 대기</span>' : fx ? `<b>${formatMoney(fx.amount, 'KRW')}</b>` : '';
+    const rate = fx && !fx.pending
+      ? `${fx.unit} ${esc(r.currency)} = ${fx.rate.toLocaleString('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}원${fx.date ? `<small class="sub fx-rate-date">${esc(fx.date)}</small>` : ''}`
+      : '';
+    return `<td class="nowrap fx-detail">${amount}</td><td class="nowrap fx-basis" title="우리은행 최초고시 매매기준율">${rate}</td>`;
   }
   function summaryPrizeBuckets() {
     return { total: { amount: 0, confirmed: 0, unknown: 0, pendingFx: 0 },
@@ -839,12 +839,14 @@
         ...(golf ? ['최종타수', '타수', '획득상금', '지급 통화', '원화 환산액(KRW)', '매매기준율(KRW)', '고시 단위', '고시일', '환율 출처', '상금 상태', '참고액(합계 제외)', '별도 보너스'] : ['점수', '랭킹포인트', '메달']), '결과링크'], rows: details },
     ];
   }
-  async function exportPlayerExcel() {
-    const tab = S.playerTab;
-    const sheets = playerExportSheets(tab);
+  async function exportPlayerExcel(detailOnly = false) {
+    const tab = detailOnly ? 'season' : S.playerTab;
+    const sheets = detailOnly ? playerExportSheets(tab).slice(1) : playerExportSheets(tab);
     const count = sheets.reduce((n, sheet) => n + sheet.rows.length, 0);
     if (!count) return toast('내려받을 성적 또는 일정이 없습니다');
-    const name = 'WFG_' + (tab === 'live' ? `실시간성적_${today()}` : tab === 'upcoming' ? `선수일정_${today()}` :
+    const year = S.season.year || new Date().getFullYear();
+    const detailFilter = S.sport !== 'golf' ? '근대5종' : S.seasonTour === 'all' ? '전체투어' : S.seasonTour;
+    const name = 'WFG_' + (detailOnly ? `대회별성적_${year}_${detailFilter.replace(/[\\/:*?"<>|]/g, '_')}` : tab === 'live' ? `실시간성적_${today()}` : tab === 'upcoming' ? `선수일정_${today()}` :
       `시즌성적_${S.season.year || new Date().getFullYear()}_${S.sport === 'golf' ? '골프' : '근대5종'}`);
     try {
       const X = await loadXlsxLib();
@@ -898,10 +900,12 @@
       </div>
       <div id="pBody"></div>`;
     $$('.tabs button', el).forEach((b) => b.onclick = () => { S.playerTab = b.dataset.t; renderPlayers(); });
-    $('#playerXlsx', el).onclick = exportPlayerExcel;
+    $('#playerXlsx', el).onclick = () => exportPlayerExcel();
     const body = $('#pBody');
     if (!['season', 'live', 'upcoming'].includes(tab)) S.playerTab = 'season';
     body.innerHTML = S.playerTab === 'live' ? liveView() : S.playerTab === 'upcoming' ? upcomingView() : seasonView();
+    const detailXlsx = $('#resultsXlsx', body);
+    if (detailXlsx) detailXlsx.onclick = () => exportPlayerExcel(true);
     $$('[data-pc]', body).forEach((c) => c.onclick = () => playerModal(c.dataset.pc));
     $$('[data-ps]', body).forEach((r) => r.onclick = (e) => { e.stopPropagation(); playerScheduleForm(S.notes.playerSchedules.find((x) => x.id === r.dataset.ps)); });
     $$('[data-url]', body).forEach((r) => r.onclick = () => window.open(r.dataset.url, '_blank', 'noopener'));
@@ -955,10 +959,11 @@
       ${golf ? '<p class="sub sum-payout-note">외화는 대회 종료 월 마지막 영업일의 <a href="https://spot.wooribank.com/pot/Dream?withyou=FXXRT0011" target="_blank" rel="noopener noreferrer">우리은행 최초고시 매매기준율</a>로 환산합니다. TOP 10은 공동 10위까지 포함합니다. 보너스·예선·투어 환산액과 미확인분은 제외하며, 지급 통화와 보너스는 대회 상세에서 확인할 수 있습니다.</p>' : ''}
       <div class="row between" style="margin:18px 0 8px">
         <h3 class="sec" style="margin:0">대회별 성적 <span class="sub">${rows.length}건 · 행을 누르면 공식 결과 ↗</span></h3>
+        <button class="btn sm xls" id="resultsXlsx" title="현재 필터의 대회별 성적만 엑셀(.xlsx)로 저장"${rows.length ? '' : ' disabled'}>⬇ 엑셀</button>
         ${golf ? `<div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>` : ''}
       </div>
       <div class="card tbl-wrap" style="padding:0"><table class="stable m-cards">
-        <thead><tr><th>기간</th><th>${golf ? '투어' : '종목'}</th><th>대회</th><th>선수</th><th>순위</th><th>${golf ? '최종타수' : '포인트'}</th><th>${golf ? '획득상금' : '부문'}</th>${golf ? '<th>원화 환산</th>' : ''}<th></th></tr></thead>
+        <thead><tr><th>기간</th><th>${golf ? '투어' : '종목'}</th><th>대회</th><th>선수</th><th>순위</th><th>${golf ? '최종타수' : '포인트'}</th><th>${golf ? '획득상금' : '부문'}</th>${golf ? '<th>원화 환산</th><th>매매기준율</th>' : ''}<th></th></tr></thead>
         <tbody>${rows.map(({ ev, r }) => `
           <tr class="${isWin(r.pos) ? 'win' : isTop10(r.pos) ? 'top10' : ''} ${ev.resultUrl ? 'click' : ''}" ${ev.resultUrl ? `data-url="${esc(ev.resultUrl)}"` : ''}>
             <td class="nowrap">${fmtRange(ev.start, ev.end)}</td><td>${tourBadge(ev.tour)}</td>
@@ -967,9 +972,9 @@
             <td class="pos">${esc(r.pos)}${medalMarker(r)}${matchResult(r)}</td>
             <td>${r.competitionScore != null ? `${esc(r.competitionScore)}점${r.toPar && r.toPar !== '-' ? ` <span class="sub">(랭킹 ${esc(r.toPar)})</span>` : ''}` : esc(r.toPar)}${r.strokes ? ` <span class="sub">(${r.strokes})</span>` : ''}</td>
             <td class="nowrap">${golf ? payoutCell(r, ev) : `<span class="sub">${esc(resultDiscipline(ev, r).label || ev.category || '개인')}</span>`}</td>
-            ${golf ? `<td class="nowrap fx-detail">${prizeFxCell(ev, r)}</td>` : ''}
+            ${golf ? prizeFxCells(ev, r) : ''}
             <td class="season-go">${ev.resultUrl ? '<span class="go">↗</span>' : ''}</td>
-          </tr>`).join('') || `<tr><td colspan="${golf ? 9 : 8}" class="empty">성적이 없습니다.</td></tr>`}</tbody>
+          </tr>`).join('') || `<tr><td colspan="${golf ? 10 : 8}" class="empty">성적이 없습니다.</td></tr>`}</tbody>
       </table></div>
       <p class="sub">${golf ? '· 매일 07:00 자동 갱신 · 확인된 지급액만 합산 · 공동주관 대회는 통합 합계에서 한 번만 반영' : '· UIPM 공식 기록 — 매일 07:00 자동 갱신 · 포인트는 UIPM 랭킹포인트'}</p>`;
   }
@@ -1036,14 +1041,14 @@
         <td class="pos">${esc(r.pos)}${medalMarker(r)}${matchResult(r)}</td>
         <td class="nowrap">${r.competitionScore != null ? `${esc(r.competitionScore)}점${r.toPar && r.toPar !== '-' ? ` <span class="sub">(랭킹 ${esc(r.toPar)})</span>` : ''}` : esc(r.toPar)}${r.strokes ? ` <span class="sub">(${r.strokes})</span>` : ''}</td>
         <td class="nowrap">${p.sport === 'golf' ? payoutCell(r, ev) : esc(resultDiscipline(ev, r).label || '개인')}</td>
-        ${p.sport === 'golf' ? `<td class="nowrap fx-detail">${prizeFxCell(ev, r)}</td>` : ''}
+        ${p.sport === 'golf' ? prizeFxCells(ev, r) : ''}
       </tr>`).join('');
     openModal(`
       <h3>${p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(p.name)} <span class="sub">${esc(p.tours.join(' · '))}</span></h3>
       <p class="sub">${S.season.year || ''} 시즌 ${rows.filter(({ ev, r }) => resultDiscipline(ev, r).individual).length}개 개인 출전${prizeTxt}${upcoming.length ? ` · 예정 ${upcoming.map((x) => esc(x.ev.name)).join(', ')}` : ''}</p>
       <div class="tbl-wrap"><table class="ptable m-cards">
-        <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>순위</th><th>${p.sport === 'pentathlon' ? '점수' : '최종타수'}</th><th>${p.sport === 'pentathlon' ? '부문' : '획득상금'}</th>${p.sport === 'golf' ? '<th>원화 환산</th>' : ''}</tr></thead>
-        <tbody>${body || `<tr><td colspan="${p.sport === 'golf' ? 7 : 6}" class="empty">출전 기록이 없습니다.</td></tr>`}</tbody>
+        <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>순위</th><th>${p.sport === 'pentathlon' ? '점수' : '최종타수'}</th><th>${p.sport === 'pentathlon' ? '부문' : '획득상금'}</th>${p.sport === 'golf' ? '<th>원화 환산</th><th>매매기준율</th>' : ''}</tr></thead>
+        <tbody>${body || `<tr><td colspan="${p.sport === 'golf' ? 8 : 6}" class="empty">출전 기록이 없습니다.</td></tr>`}</tbody>
       </table></div>
       <p class="sub">행을 누르면 해당 대회 공식 결과 페이지가 열립니다.</p>
       <div class="modal-actions"><button class="btn" data-close>닫기</button></div>`, (b) => {

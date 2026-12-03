@@ -10,7 +10,7 @@ const context = vm.createContext({ window: {}, document, localStorage, sessionSt
 assert.match(source, /  \/\/ ---------- 시작 ----------/);
 vm.runInContext(source.replace('  // ---------- 시작 ----------', `  Object.assign(window, {
     S, money, payoutCell, eventKey, resultDiscipline, seasonRows, aggregatePayout, calendarItems,
-    isUpcoming, isDone, stateLabel, upcomingView, seasonView, summarizePlacements, summaryMoneyCells, summarizeKrwPayout, combineKrwPayout, playerExportSheets, prizeFxCell
+    isUpcoming, isDone, stateLabel, upcomingView, seasonView, summarizePlacements, summaryMoneyCells, summarizeKrwPayout, combineKrwPayout, playerExportSheets, prizeFxCells
   });
   // ---------- 시작 ----------`), context);
 const app = context.window;
@@ -89,11 +89,13 @@ assert.match(app.summaryMoneyCells(krw), /상금 미확인 1건 · 환산 대기
 assert.match(app.summaryMoneyCells(app.summarizeKrwPayout([{ ev: kr, r: r('10', 5, 'GBP') }], fx)), /—<small/);
 fx['2026-05'].date = '2026-05-29';
 app.S.wooriFx = fx;
-assert.match(app.prizeFxCell(kr, r('T10', 100, 'JPY')), /950원.*100 JPY = 950.00원 · 2026-05-29/);
-assert.equal(app.prizeFxCell(kr, r('T10', 100, 'KRW')), '');
-assert.equal(app.prizeFxCell(kr, r('T10', 100, 'USD', { earningsStatus:'unverified' })), '');
-assert.match(app.prizeFxCell(kr, r('10', 10, 'GBP')), /환산 대기/);
-assert.equal(app.prizeFxCell(qualifier, qualifier.results[0]), '');
+assert.match(app.prizeFxCells(kr, r('T10', 100, 'JPY')), /fx-detail"><b>950원<\/b><\/td><td[^>]*fx-basis[^>]*>100 JPY = 950.00원<small[^>]*>2026-05-29/);
+for (const [ev, row] of [[kr, r('T10', 100, 'KRW')], [kr, r('T10', 100, 'USD', { earningsStatus:'unverified' })], [qualifier, qualifier.results[0]]]) {
+  assert.match(app.prizeFxCells(ev, row), /^<td[^>]*fx-detail"><\/td><td[^>]*fx-basis[^>]*><\/td>$/);
+}
+assert.match(app.prizeFxCells(kr, r('10', 10, 'GBP')), /fx-detail"><span[^>]*>환산 대기<\/span><\/td><td[^>]*fx-basis[^>]*><\/td>/);
+assert.match(app.seasonView(), /<th>획득상금<\/th><th>원화 환산<\/th><th>매매기준율<\/th>/);
+assert.match(app.seasonView(), /id="resultsXlsx"/);
 const [exportSummary, exportResults] = app.playerExportSheets('season');
 assert.equal(exportSummary.name, '선수별 시즌 요약');
 assert.equal(exportResults.name, '대회별 성적');
