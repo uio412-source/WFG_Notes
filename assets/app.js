@@ -1,5 +1,5 @@
 /* WFG_Notes — 정적 사이트 (GitHub Pages)
- * 공유 데이터(To-Do, 일정, 메모)는 data/notes.json 에 저장되며,
+ * 공유 데이터(To-Do, 일정, 게시판, 직접 등록 일정)는 data/notes.json 에 저장되며,
  * GitHub 토큰을 등록한 브라우저에서는 저장소에 바로 커밋되어 팀원 모두에게 공유됩니다.
  * 토큰이 없으면 이 브라우저(localStorage)에만 저장됩니다.
  */
@@ -8,16 +8,32 @@
   const CFG = Object.assign({ repo: '', branch: 'main', password: '1234', staff: [], refreshMinutes: 10 }, window.WFG_CONFIG || {});
   const STAFF = CFG.staff;
   const OWNER_COLOR = ['var(--c1)', 'var(--c2)', 'var(--c3)', '#8a6d3b', '#6b7785'];
-  const TOURS = ['KPGA', 'PGA TOUR', 'DP World Tour', 'Asian Tour', 'JGTO', 'KGA (아마추어)', 'UIPM 근대5종', '기타'];
-  const LS = { auth: 'wfg_auth', token: 'wfg_gh_token', notes: 'wfg_notes_local', seenAlert: 'wfg_seen_alert', showTour: 'wfg_show_tour' };
+  // 투어 표시 순서 · 색상 · 약칭
+  const TOUR_META = {
+    KPGA: { c: '#1a8a4c', s: 'KPGA' },
+    'PGA TOUR': { c: '#0b2a63', s: 'PGA' },
+    'LIV Golf': { c: '#222', s: 'LIV' },
+    'DP World Tour': { c: '#0f7c8c', s: 'DPWT' },
+    'Asian Tour': { c: '#c8102e', s: 'ASIA' },
+    JGTO: { c: '#e07b00', s: 'JGTO' },
+    '근대5종': { c: '#7b48a8', s: '근대5종' },
+  };
+  const TOUR_LIST = Object.keys(TOUR_META);
+  const MANUAL_TOURS = ['KGA (아마추어)', 'KPGA 2부', ...TOUR_LIST, '기타'];
+  const LS = { auth: 'wfg_auth', token: 'wfg_gh_token', notes: 'wfg_notes_local', seenAlert: 'wfg_seen_alert', calMode: 'wfg_cal_mode', tours: 'wfg_tours_on', oursOnly: 'wfg_ours_only' };
 
+  const savedTours = JSON.parse(localStorage.getItem(LS.tours) || 'null');
   const S = {
     view: 'cal',
     month: firstOfMonth(new Date()),
-    players: [], schedule: { tourEvents: [], entries: [] }, results: { events: [] }, news: { items: [] }, alerts: { alerts: [] },
+    calMode: localStorage.getItem(LS.calMode) || 'month',
+    toursOn: new Set(savedTours || TOUR_LIST),
+    oursOnly: localStorage.getItem(LS.oursOnly) === '1',
+    listRange: 'month',
+    players: [], schedule: { tourEvents: [], entries: [] }, results: { events: [] }, news: { items: [] }, alerts: { alerts: [] }, season: { tours: {} },
     notes: emptyNotes(), sha: null,
-    todoFilter: 'all', newsFilter: 'all', playerTab: 'schedule', showPast: false,
-    showTour: localStorage.getItem(LS.showTour) === '1',
+    todoFilter: 'all', newsFilter: 'all', playerTab: 'season', seasonPlayer: 'all', seasonTour: 'all',
+    infoTab: 'board', boardQ: '', boardPage: 1, boardView: null,
   };
 
   // ---------- 유틸 ----------
@@ -32,6 +48,7 @@
   function addDays(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
   function fmtDT(iso) { if (!iso) return '-'; const d = new Date(iso); return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`; }
   function fmtFull(iso) { if (!iso) return '-'; const d = new Date(iso); return `${ds(d)} ${pad(d.getHours())}:${pad(d.getMinutes())}`; }
+  function fmtDay(iso) { return iso ? ds(new Date(iso)) : '-'; }
   function fmtRange(a, b) { if (!a) return '-'; const s = a.slice(5).replace('-', '/'); return !b || a === b ? s : `${s} ~ ${b.slice(5).replace('-', '/')}`; }
   function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
   function ownerColor(name) { const i = STAFF.indexOf(name); return OWNER_COLOR[i >= 0 ? i : 4]; }
@@ -47,7 +64,7 @@
     if (!end) return '';
     const diff = Math.round((parseD(end) - parseD(today())) / 864e5);
     if (diff < 0) return `<span class="dday late">D+${-diff}</span>`;
-    if (diff === 0) return `<span class="dday soon">D-Day</span>`;
+    if (diff === 0) return '<span class="dday soon">D-Day</span>';
     return `<span class="dday ${diff <= 2 ? 'soon' : ''}">D-${diff}</span>`;
   }
   function eachDay(start, end, fn) {
@@ -55,6 +72,24 @@
     let d = parseD(start); const e = parseD(end && end >= start ? end : start);
     for (let i = 0; d <= e && i < 400; i++, d = addDays(d, 1)) fn(ds(d));
   }
+  function tourBadge(t) { const m = TOUR_META[t] || { c: '#6b7785', s: t }; return `<span class="tb" style="background:${m.c}">${esc(m.s)}</span>`; }
+  function money(r, ev) {
+    if (!r) return '-';
+    if (ev?.noPrize && !r.earnings) return '<span class="sub" title="해당 투어는 개인 상금 정보가 공개 데이터에 없습니다">미제공</span>';
+    const n = r.earnings || 0;
+    if (!n) return '-';
+    if (r.currency === 'KRW') {
+      const eok = Math.floor(n / 1e8), man = Math.round((n % 1e8) / 1e4);
+      return eok ? `${eok}억${man ? ` ${man.toLocaleString()}만` : ''}원` : `${man.toLocaleString()}만원`;
+    }
+    if (r.currency === 'JPY') return `¥${Math.round(n).toLocaleString()}`;
+    return `$${Math.round(n).toLocaleString()}`;
+  }
+  function isTop10(pos) { const n = parseInt(String(pos).replace(/\D/g, ''), 10); return !!n && n <= 10 && /^T?\d+$/.test(String(pos)); }
+  function isWin(pos) { return String(pos) === '1'; }
+  function linkify(s) { return esc(s).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'); }
+  function isDone(ev) { return ev.state === 'post' || (ev.end && ev.end < today()); }
+  function openResult(ev) { if (ev.resultUrl) window.open(ev.resultUrl, '_blank', 'noopener'); }
 
   // ---------- 데이터 로딩 ----------
   async function loadJson(name) {
@@ -116,16 +151,29 @@
   };
 
   async function loadAll() {
-    const [players, schedule, results, news, alerts] = await Promise.all(
-      ['players.json', 'schedule.json', 'results.json', 'news.json', 'alerts.json'].map(loadJson));
+    const [players, schedule, results, news, alerts, season] = await Promise.all(
+      ['players.json', 'schedule.json', 'results.json', 'news.json', 'alerts.json', 'season.json'].map(loadJson));
     S.players = players?.players || [];
     S.schedule = schedule || S.schedule;
     S.results = results || S.results;
     S.news = news || S.news;
     S.alerts = alerts || S.alerts;
+    S.season = season || S.season;
     await Store.load();
     render();
     checkAlerts();
+  }
+
+  // 시즌 전체 대회 (모든 투어) + 실시간 결과 병합
+  function seasonEvents() {
+    const out = [];
+    for (const t of TOUR_LIST) for (const e of S.season.tours?.[t] || []) out.push(e);
+    // 실시간(results.json) 상태가 더 최신이면 반영
+    for (const live of S.results.events || []) {
+      const e = out.find((x) => x.id === live.id);
+      if (e && live.state === 'in') { e.state = 'in'; e.live = live; }
+    }
+    return out.sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   }
 
   // ---------- 알림 ----------
@@ -142,7 +190,6 @@
     const live = liveTop10();
     if (live.length) { bar.innerHTML = '🔔 진행 중 Top10: ' + live.join(' · '); bar.classList.remove('hidden'); }
     else bar.classList.add('hidden');
-
     const latest = (S.alerts.alerts || [])[0];
     if (!latest) return;
     const seen = localStorage.getItem(LS.seenAlert);
@@ -159,32 +206,81 @@
     $$('#nav button').forEach((b) => b.classList.toggle('active', b.dataset.view === S.view));
     $$('.view').forEach((v) => v.classList.toggle('hidden', v.id !== `view-${S.view}`));
     const badge = $('#syncBadge');
-    if (Store.mode() === 'github') { badge.textContent = '● 팀 공유 저장'; badge.className = 'badge'; }
-    else { badge.textContent = '● 로컬 저장'; badge.className = 'badge local'; badge.title = '기타정보 > 공유 설정에서 GitHub 토큰을 등록하면 팀원과 공유됩니다'; }
+    if (Store.mode() === 'github') { badge.textContent = '● 팀 공유 저장'; badge.className = 'badge'; badge.title = ''; }
+    else { badge.textContent = '● 로컬 저장'; badge.className = 'badge local'; badge.title = '기타정보 > 설정에서 GitHub 토큰을 등록하면 팀원과 공유됩니다'; }
     ({ cal: renderCal, todo: renderTodo, players: renderPlayers, news: renderNews, info: renderInfo })[S.view]();
   }
-  function openModal(html, onMount) {
+  function openModal(html, onMount, wide) {
     $('#modalBody').innerHTML = html;
+    $('#modal .modal-card').classList.toggle('wide', !!wide);
     $('#modal').classList.remove('hidden');
     onMount && onMount($('#modalBody'));
   }
   function closeModal() { $('#modal').classList.add('hidden'); $('#modalBody').innerHTML = ''; }
 
-  // ---------- 캘린더 ----------
+  // ---------- 캘린더 / 리스트 ----------
+  function oursIn(ev) { return (ev.results || []).length > 0; }
   function calendarItems() {
     const items = [];
     for (const e of S.notes.events) items.push({ kind: 'event', start: e.start, end: e.end || e.start, label: e.title, ref: e });
     for (const t of S.notes.todos) items.push({ kind: 'todo', start: t.start || t.created?.slice(0, 10), end: t.end || t.start, label: `${t.owner}: ${t.text}`, color: ownerColor(t.owner), done: t.done, ref: t });
-    for (const x of S.schedule.entries || []) items.push({ kind: 'player', start: x.start, end: x.end, label: `⛳ ${x.name} · ${x.event}`, ref: x });
-    for (const x of S.notes.playerSchedules) items.push({ kind: 'player', start: x.start, end: x.end, label: `${x.tour === 'UIPM 근대5종' ? '🤺' : '⛳'} ${playerName(x.playerId)} · ${x.event}`, ref: x, manual: true });
-    if (S.showTour) for (const x of S.schedule.tourEvents || []) items.push({ kind: 'tour', start: x.start, end: x.end, label: `${x.tour === 'PGA TOUR' ? 'PGA' : 'DPWT'} ${x.name}`, ref: x });
+    for (const x of S.notes.playerSchedules) items.push({ kind: 'player', start: x.start, end: x.end, label: `${playerName(x.playerId)} · ${x.event}`, tour: x.tour, ref: x, manual: true });
+    const seen = new Set();
+    for (const ev of seasonEvents()) {
+      if (!S.toursOn.has(ev.tour)) continue;
+      const ours = oursIn(ev);
+      if (S.oursOnly && !ours) continue;
+      seen.add(ev.id);
+      const names = [...new Set(ev.results.map((r) => r.name.replace('(아마)', '')))];
+      items.push({ kind: ours ? 'player' : 'tour', start: ev.start, end: ev.end, tour: ev.tour, label: ours ? `${names.join('·')} · ${ev.name}` : ev.name, ref: ev, season: true });
+    }
+    // 이번 주 ESPN 출전명단(시즌 데이터에 아직 반영 안 된 것)
+    for (const x of S.schedule.entries || []) {
+      if (seen.has(x.eventId) || !S.toursOn.has(x.tour)) continue;
+      items.push({ kind: 'player', start: x.start, end: x.end, tour: x.tour, label: `${x.name} · ${x.event}`, ref: x });
+    }
     return items;
   }
   function itemHtml(it, idx) {
-    const style = it.kind === 'todo' ? ` style="border-color:${it.color}"` : '';
-    return `<div class="ev ${it.kind}${it.done ? ' done' : ''}"${style} data-idx="${idx}" title="${esc(it.label)}">${esc(it.label)}</div>`;
+    const style = it.kind === 'todo' ? ` style="border-color:${it.color}"` : it.tour && TOUR_META[it.tour] ? ` style="border-color:${TOUR_META[it.tour].c}"` : '';
+    const pre = it.tour ? `<i class="dot" style="background:${(TOUR_META[it.tour] || {}).c || '#999'}"></i>` : '';
+    const done = it.season && isDone(it.ref) ? ' fin' : '';
+    return `<div class="ev ${it.kind}${it.done ? ' done' : ''}${done}"${style} data-idx="${idx}" title="${esc((it.tour ? it.tour + ' · ' : '') + it.label)}">${pre}${esc(it.label)}</div>`;
   }
-  function renderCal() {
+  function calToolbar() {
+    return `
+      <div class="cal-head">
+        <div class="row">
+          <div class="seg"><button data-m="month" class="${S.calMode === 'month' ? 'on' : ''}">📅 달력형</button><button data-m="list" class="${S.calMode === 'list' ? 'on' : ''}">☰ 리스트형</button></div>
+          <button class="btn sm" id="calPrev">◀</button>
+          <h2>${S.month.getFullYear()}년 ${S.month.getMonth() + 1}월</h2>
+          <button class="btn sm" id="calNext">▶</button>
+          <button class="btn sm" id="calToday">오늘</button>
+        </div>
+        <div class="row">
+          <button class="btn primary round" id="calAdd" title="일정 등록">+</button>
+        </div>
+      </div>
+      <div class="row filters">
+        ${TOUR_LIST.map((t) => `<button class="chip tchip ${S.toursOn.has(t) ? 'on' : ''}" data-t="${esc(t)}" style="--tc:${TOUR_META[t].c}">${esc(t)}</button>`).join('')}
+        <label class="sub" style="margin-left:6px"><input type="checkbox" id="oursOnly" ${S.oursOnly ? 'checked' : ''}> 후원선수 출전 대회만</label>
+      </div>`;
+  }
+  function bindToolbar(el) {
+    $$('.seg button', el).forEach((b) => b.onclick = () => { S.calMode = b.dataset.m; localStorage.setItem(LS.calMode, S.calMode); renderCal(); });
+    const m = S.month;
+    $('#calPrev').onclick = () => { S.month = new Date(m.getFullYear(), m.getMonth() - 1, 1); renderCal(); };
+    $('#calNext').onclick = () => { S.month = new Date(m.getFullYear(), m.getMonth() + 1, 1); renderCal(); };
+    $('#calToday').onclick = () => { S.month = firstOfMonth(new Date()); renderCal(); };
+    $('#calAdd').onclick = () => eventForm({ start: today(), end: today() });
+    $('#oursOnly').onchange = (e) => { S.oursOnly = e.target.checked; localStorage.setItem(LS.oursOnly, S.oursOnly ? '1' : '0'); renderCal(); };
+    $$('.tchip', el).forEach((c) => c.onclick = () => {
+      const t = c.dataset.t; S.toursOn.has(t) ? S.toursOn.delete(t) : S.toursOn.add(t);
+      localStorage.setItem(LS.tours, JSON.stringify([...S.toursOn])); renderCal();
+    });
+  }
+  function renderCal() { S.calMode === 'list' ? renderList() : renderMonth(); }
+  function renderMonth() {
     const el = $('#view-cal');
     const m = S.month;
     const start = addDays(m, -m.getDay());
@@ -193,46 +289,71 @@
     const order = { event: 0, player: 1, todo: 2, tour: 3 };
     items.forEach((it, idx) => eachDay(it.start, it.end, (d) => (byDay[d] ||= []).push(idx)));
     Object.values(byDay).forEach((arr) => arr.sort((a, b) => order[items[a].kind] - order[items[b].kind]));
-
     let cells = ['일', '월', '화', '수', '목', '금', '토'].map((d) => `<div class="cal-dow">${d}</div>`).join('');
     for (let i = 0; i < 42; i++) {
       const d = addDays(start, i); const key = ds(d);
       const list = byDay[key] || [];
       const cls = ['cal-cell', d.getMonth() !== m.getMonth() && 'other', key === today() && 'today', d.getDay() === 0 && 'sun', d.getDay() === 6 && 'sat'].filter(Boolean).join(' ');
-      const shown = list.slice(0, 4).map((idx) => itemHtml(items[idx], idx)).join('');
-      const more = list.length > 4 ? `<div class="more">+${list.length - 4}개 더보기</div>` : '';
+      const shown = list.slice(0, 5).map((idx) => itemHtml(items[idx], idx)).join('');
+      const more = list.length > 5 ? `<div class="more">+${list.length - 5}개 더보기</div>` : '';
       cells += `<div class="${cls}" data-date="${key}"><span class="dnum">${d.getDate()}</span>${shown}${more}</div>`;
     }
-    el.innerHTML = `
-      <div class="cal-head">
-        <div class="row">
-          <button class="btn sm" id="calPrev">◀</button>
-          <h2>${m.getFullYear()}년 ${m.getMonth() + 1}월</h2>
-          <button class="btn sm" id="calNext">▶</button>
-          <button class="btn sm" id="calToday">오늘</button>
-        </div>
-        <div class="row">
-          <label class="sub"><input type="checkbox" id="showTour" ${S.showTour ? 'checked' : ''}> PGA·DP월드 전체 대회 표시</label>
-          <button class="btn primary round" id="calAdd" title="일정 등록">+</button>
-        </div>
-      </div>
+    el.innerHTML = `${calToolbar()}
       <div class="cal-grid">${cells}</div>
       <div class="legend">
         <span><i style="background:var(--blue)"></i>일정</span>
-        <span><i style="background:var(--gold)"></i>후원선수 경기</span>
+        <span><i style="background:var(--gold)"></i>후원선수 출전 대회</span>
         ${STAFF.map((s) => `<span><i style="background:${ownerColor(s)}"></i>To-Do · ${esc(s)}</span>`).join('')}
-        <span><i style="background:#b8bec6"></i>투어 대회</span>
+        <span><i style="background:#b8bec6"></i>기타 투어 대회</span>
+        <span class="sub">· 종료된 대회를 누르면 공식 결과 페이지가 열립니다</span>
       </div>`;
-    $('#calPrev').onclick = () => { S.month = new Date(m.getFullYear(), m.getMonth() - 1, 1); renderCal(); };
-    $('#calNext').onclick = () => { S.month = new Date(m.getFullYear(), m.getMonth() + 1, 1); renderCal(); };
-    $('#calToday').onclick = () => { S.month = firstOfMonth(new Date()); renderCal(); };
-    $('#calAdd').onclick = () => eventForm({ start: today(), end: today() });
-    $('#showTour').onchange = (e) => { S.showTour = e.target.checked; localStorage.setItem(LS.showTour, S.showTour ? '1' : '0'); renderCal(); };
+    bindToolbar(el);
     $$('.cal-cell', el).forEach((c) => c.onclick = (e) => {
       const evEl = e.target.closest('.ev');
       if (evEl) return itemDetail(items[+evEl.dataset.idx]);
       dayDetail(c.dataset.date, (byDay[c.dataset.date] || []).map((i) => items[i]));
     });
+  }
+  function resultChips(ev) {
+    return (ev.results || []).map((r) => {
+      const cls = isWin(r.pos) ? 'rc win' : isTop10(r.pos) ? 'rc top' : /CUT|WD|RTD|DQ/.test(r.pos) ? 'rc cut' : 'rc';
+      return `<span class="${cls}"><b>${esc(r.name)}</b> ${esc(r.pos)}${r.toPar && r.toPar !== '-' ? ` <span>${esc(r.toPar)}</span>` : ''}${r.earnings ? ` <span class="mn">${money(r, ev)}</span>` : ''}</span>`;
+    }).join('');
+  }
+  function renderList() {
+    const el = $('#view-cal');
+    const m = S.month;
+    const from = S.listRange === 'month' ? ds(m) : S.listRange === 'upcoming' ? today() : `${m.getFullYear()}-01-01`;
+    const to = S.listRange === 'month' ? ds(new Date(m.getFullYear(), m.getMonth() + 1, 0)) : `${m.getFullYear()}-12-31`;
+    const items = calendarItems().filter((it) => (it.end || it.start) >= from && it.start <= to)
+      .sort((a, b) => a.start.localeCompare(b.start) || (a.kind === 'player' ? -1 : 1));
+    let lastMonth = '';
+    const rows = items.map((it, idx) => {
+      const mon = it.start.slice(0, 7);
+      const head = mon !== lastMonth ? `<tr class="mhead"><td colspan="5">${+mon.slice(0, 4)}년 ${+mon.slice(5)}월</td></tr>` : '';
+      lastMonth = mon;
+      const ev = it.ref;
+      const kindLabel = it.kind === 'event' ? '<span class="tag auto">일정</span>' : it.kind === 'todo' ? `<span class="owner" style="background:${it.color}">${esc(it.ref.owner)}</span>` : it.tour ? tourBadge(it.tour) : '<span class="tag manual">직접등록</span>';
+      const entry = it.kind === 'player' && !it.season && !it.manual; // 이번 주 출전명단
+      const title = it.season ? esc(ev.name) : it.kind === 'todo' ? esc(ev.text) : entry || it.manual ? esc(ev.event) : esc(it.label);
+      const status = it.season ? (ev.state === 'in' ? '<span class="tag live">LIVE</span>' : isDone(ev) ? (ev.winner ? `<span class="sub">우승 ${esc(ev.winner)}</span>` : '<span class="tag done">종료</span>') : '<span class="tag">예정</span>') : it.kind === 'todo' ? (ev.done ? '<span class="tag done">완료</span>' : dday(ev.end)) : entry ? '<span class="tag">출전 확정</span>' : '';
+      const detail = it.season ? resultChips(ev) : entry ? `<span class="rc"><b>${esc(ev.name)}</b> 출전</span>` : it.manual ? `<span class="rc"><b>${esc(playerName(ev.playerId))}</b> ${esc(ev.result || '출전')}</span>` : '';
+      return `${head}<tr class="lrow ${it.kind}${it.season && isDone(ev) ? ' fin' : ''}" data-idx="${idx}">
+        <td class="nowrap">${fmtRange(it.start, it.end)}</td><td>${kindLabel}</td>
+        <td class="ttl">${title}${it.season && ev.venue ? `<div class="sub">${esc(ev.venue)}</div>` : ''}</td>
+        <td>${detail}</td><td class="nowrap">${status}${it.season && isDone(ev) && ev.resultUrl ? ' <span class="go">결과 ↗</span>' : ''}</td></tr>`;
+    }).join('');
+    el.innerHTML = `${calToolbar()}
+      <div class="row" style="margin:6px 0 10px">
+        <div class="seg sm">${[['month', '이번 달'], ['upcoming', '오늘 이후'], ['year', `${m.getFullYear()}년 전체`]].map(([k, l]) => `<button data-r="${k}" class="${S.listRange === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+        <span class="sub">${items.length}건 · 종료된 대회 행을 누르면 공식 결과 페이지로 이동</span>
+      </div>
+      <div class="card tbl-wrap" style="padding:0"><table class="ltable">
+        <thead><tr><th>기간</th><th>구분</th><th>대회 / 일정</th><th>후원선수 성적 (순위 · 타수 · 상금)</th><th>상태</th></tr></thead>
+        <tbody>${rows || '<tr><td colspan="5" class="empty">해당 기간에 일정이 없습니다.</td></tr>'}</tbody></table></div>`;
+    bindToolbar(el);
+    $$('.seg.sm button', el).forEach((b) => b.onclick = () => { S.listRange = b.dataset.r; renderList(); });
+    $$('tr.lrow', el).forEach((tr) => tr.onclick = () => itemDetail(items[+tr.dataset.idx]));
   }
   function dayDetail(date, list) {
     openModal(`
@@ -246,14 +367,24 @@
   function itemDetail(it) {
     if (it.kind === 'event') return eventForm(it.ref);
     if (it.kind === 'todo') return todoForm(it.ref);
-    if (it.kind === 'player' && it.manual) return playerScheduleForm(it.ref);
+    if (it.manual) return playerScheduleForm(it.ref);
+    if (it.season) {
+      const ev = it.ref;
+      if (isDone(ev) && ev.resultUrl) { closeModal(); return openResult(ev); } // 종료 대회 → 공식 결과 페이지
+      return seasonEventModal(ev);
+    }
     const r = it.ref;
-    openModal(`<h3>${esc(it.label)}</h3>
-      <p>${esc(r.tour || '')} · ${fmtRange(r.start, r.end)}</p>
-      <p class="sub">${it.kind === 'player' ? '자동 수집된 출전 일정입니다 (매일 07:00 갱신).' : '투어 공식 일정 (자동 수집).'}</p>
-      <div class="modal-actions">${it.kind === 'player' ? '<button class="btn primary" id="goRes">성적 보기</button>' : ''}</div>`, (b) => {
-      const g = $('#goRes', b); if (g) g.onclick = () => { closeModal(); S.view = 'players'; S.playerTab = 'results'; render(); };
-    });
+    openModal(`<h3>${esc(it.label)}</h3><p>${esc(r.tour || '')} · ${fmtRange(r.start, r.end)}</p><p class="sub">이번 주 출전명단에서 자동 확인된 일정입니다.</p>`);
+  }
+  function seasonEventModal(ev) {
+    const live = ev.live;
+    const rows = (live ? live.players.map((p) => ({ name: p.name, pos: p.positionText, toPar: p.total, extra: `오늘 ${p.today} · ${p.thru}홀` })) : ev.results.map((r) => ({ name: r.name, pos: r.pos, toPar: r.toPar, extra: money(r, ev) })))
+      .map((r) => `<tr><td><b>${esc(r.name)}</b></td><td>${esc(r.pos)}</td><td>${esc(r.toPar)}</td><td>${r.extra}</td></tr>`).join('');
+    openModal(`
+      <div class="row">${tourBadge(ev.tour)}<h3 style="margin:0">${esc(ev.name)}</h3></div>
+      <p class="sub">${fmtRange(ev.start, ev.end)}${ev.venue ? ' · ' + esc(ev.venue) : ''}${ev.purse ? ' · 총상금 ' + esc(ev.purse) : ''}</p>
+      ${rows ? `<table><thead><tr><th>선수</th><th>순위</th><th>타수</th><th>${live ? '진행' : '상금'}</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="muted">후원선수 출전 정보가 아직 없습니다 (출전명단 발표 후 자동 반영).</p>'}
+      <div class="modal-actions">${ev.resultUrl ? `<a class="btn primary" href="${esc(ev.resultUrl)}" target="_blank" rel="noopener">공식 페이지 ↗</a>` : ''}</div>`);
   }
   function eventForm(ev) {
     const isNew = !ev.id;
@@ -367,74 +498,85 @@
   }
 
   // ---------- 후원선수 ----------
-  function allPlayerSchedules() {
-    const auto = (S.schedule.entries || []).map((x) => ({ ...x, source: 'auto' }));
-    const manual = S.notes.playerSchedules.map((x) => ({ ...x, name: playerName(x.playerId), source: 'manual' }));
-    return [...auto, ...manual].sort((a, b) => (a.start || '').localeCompare(b.start || '') || a.name.localeCompare(b.name));
-  }
-  function resultFor(entry) {
-    if (entry.source === 'manual') return entry.result ? esc(entry.result) : '';
-    const ev = (S.results.events || []).find((e) => e.id === entry.eventId);
-    const p = ev?.players.find((x) => x.playerId === entry.playerId);
-    if (!ev || !p) return '';
-    const st = ev.state === 'in' ? '<span class="tag live">LIVE</span>' : ev.state === 'post' ? '<span class="tag done">종료</span>' : '';
-    return ev.state === 'pre' ? '<span class="tag">출전 예정</span>' : `${st} <b>${esc(p.positionText)}위</b> ${esc(p.total)}${p.top10 ? ' 🔔' : ''}`;
+  function seasonRows() {
+    const rows = [];
+    for (const ev of seasonEvents()) for (const r of ev.results || []) rows.push({ ev, r });
+    for (const x of S.notes.playerSchedules) if (x.result) rows.push({ ev: { id: x.id, tour: x.tour, name: x.event, start: x.start, end: x.end, state: 'post', manual: true }, r: { playerId: x.playerId, name: playerName(x.playerId), pos: x.result, toPar: '-', earnings: 0 } });
+    return rows;
   }
   function renderPlayers() {
     const el = $('#view-players');
     const tab = S.playerTab;
+    const year = S.season.year || new Date().getFullYear();
     el.innerHTML = `
       <div class="row between" style="margin-bottom:6px">
         <h2>후원선수 성적</h2>
         <div class="row">
-          <span class="sub">일정 갱신 ${ago(S.schedule.updated)} · 성적 갱신 ${ago(S.results.updated)}</span>
-          <button class="btn sm" id="psAdd">+ 일정 직접 등록</button>
+          <span class="sub">매일 07:00 자동 수집 · 시즌 데이터 ${ago(S.season.updated)} · 실시간 ${ago(S.results.updated)} 갱신</span>
         </div>
       </div>
       <div class="tabs">
-        <button data-t="schedule" class="${tab === 'schedule' ? 'on' : ''}">전체 일정표</button>
-        <button data-t="results" class="${tab === 'results' ? 'on' : ''}">경기 성적</button>
-        <button data-t="roster" class="${tab === 'roster' ? 'on' : ''}">선수 명단</button>
+        <button data-t="season" class="${tab === 'season' ? 'on' : ''}">${year} 시즌 성적</button>
+        <button data-t="live" class="${tab === 'live' ? 'on' : ''}">실시간 성적</button>
+        <button data-t="upcoming" class="${tab === 'upcoming' ? 'on' : ''}">다가오는 일정</button>
         <button data-t="alerts" class="${tab === 'alerts' ? 'on' : ''}">Top10 알림 기록</button>
       </div>
       <div id="pBody"></div>`;
     $$('.tabs button', el).forEach((b) => b.onclick = () => { S.playerTab = b.dataset.t; renderPlayers(); });
-    $('#psAdd').onclick = () => playerScheduleForm({});
     const body = $('#pBody');
-    if (tab === 'schedule') body.innerHTML = scheduleTable();
-    if (tab === 'results') body.innerHTML = resultsView();
-    if (tab === 'roster') body.innerHTML = rosterView();
-    if (tab === 'alerts') body.innerHTML = alertsView();
-    $$('[data-ps]', body).forEach((r) => r.onclick = () => playerScheduleForm(S.notes.playerSchedules.find((x) => x.id === r.dataset.ps)));
-    const sp = $('#showPast', body); if (sp) sp.onchange = (e) => { S.showPast = e.target.checked; renderPlayers(); };
+    body.innerHTML = tab === 'season' ? seasonView() : tab === 'live' ? liveView() : tab === 'upcoming' ? upcomingView() : alertsView();
+    $$('[data-ps]', body).forEach((r) => r.onclick = (e) => { e.stopPropagation(); playerScheduleForm(S.notes.playerSchedules.find((x) => x.id === r.dataset.ps)); });
+    $$('[data-url]', body).forEach((r) => r.onclick = () => window.open(r.dataset.url, '_blank', 'noopener'));
+    $$('[data-sp]', body).forEach((c) => c.onclick = () => { S.seasonPlayer = c.dataset.sp; renderPlayers(); });
+    $$('[data-st]', body).forEach((c) => c.onclick = () => { S.seasonTour = c.dataset.st; renderPlayers(); });
     const np = $('#notifBtn', body); if (np) np.onclick = async () => { if (!('Notification' in window)) return toast('이 브라우저는 알림을 지원하지 않습니다'); const r = await Notification.requestPermission(); toast(r === 'granted' ? '브라우저 알림이 켜졌습니다' : '알림 권한이 거부되었습니다'); };
   }
-  function scheduleTable() {
-    const t = today();
-    let list = allPlayerSchedules();
-    if (!S.showPast) list = list.filter((x) => (x.end || x.start) >= t);
-    const rows = list.map((x) => `
-      <tr ${x.source === 'manual' ? `data-ps="${x.id}" style="cursor:pointer"` : ''}>
-        <td style="white-space:nowrap">${fmtRange(x.start, x.end)}</td>
-        <td><b>${esc(x.name)}</b></td>
-        <td>${esc(x.tour)}</td>
-        <td>${esc(x.event)}</td>
-        <td>${resultFor(x)}</td>
-        <td><span class="tag ${x.source}">${x.source === 'auto' ? '자동' : '직접등록'}</span></td>
-      </tr>`).join('');
+  function seasonView() {
+    const all = seasonRows();
+    // 선수별 요약
+    const sum = S.players.map((p) => {
+      const mine = all.filter((x) => x.r.playerId === p.id);
+      const played = mine.filter((x) => isDone(x.ev));
+      const krw = played.filter((x) => x.r.currency === 'KRW').reduce((a, x) => a + (x.r.earnings || 0), 0);
+      const usd = played.filter((x) => x.r.currency === 'USD').reduce((a, x) => a + (x.r.earnings || 0), 0);
+      const best = played.map((x) => parseInt(String(x.r.pos).replace(/\D/g, ''), 10)).filter((n) => n && n < 999);
+      return { p, n: played.length, win: played.filter((x) => isWin(x.r.pos)).length, top10: played.filter((x) => isTop10(x.r.pos)).length, cut: played.filter((x) => /CUT/.test(x.r.pos)).length, krw, usd, best: best.length ? Math.min(...best) : null };
+    });
+    const cards = sum.map((s) => `
+      <div class="pcard ${S.seasonPlayer === s.p.id ? 'sel' : ''}" data-sp="${S.seasonPlayer === s.p.id ? 'all' : s.p.id}">
+        <div class="nm">${s.p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(s.p.name)}</div>
+        <div class="tr">${esc(s.p.tours.join(' · '))}</div>
+        <div class="stats"><span><b>${s.n}</b>출전</span><span><b>${s.win}</b>우승</span><span><b>${s.top10}</b>Top10</span>${s.p.sport === 'golf' ? `<span><b>${s.cut}</b>컷탈락</span>` : `<span><b>${s.best ?? '-'}</b>최고순위</span>`}</div>
+        ${s.krw || s.usd ? `<div class="ln">상금 ${s.krw ? money({ earnings: s.krw, currency: 'KRW' }) : ''}${s.krw && s.usd ? ' + ' : ''}${s.usd ? money({ earnings: s.usd, currency: 'USD' }) : ''}</div>` : ''}
+      </div>`).join('');
+    let rows = all.filter((x) => isDone(x.ev) || x.ev.state === 'in');
+    if (S.seasonPlayer !== 'all') rows = rows.filter((x) => x.r.playerId === S.seasonPlayer);
+    if (S.seasonTour !== 'all') rows = rows.filter((x) => x.ev.tour === S.seasonTour);
+    rows.sort((a, b) => (b.ev.start || '').localeCompare(a.ev.start || '') || (parseInt(String(a.r.pos).replace(/\D/g, ''), 10) || 999) - (parseInt(String(b.r.pos).replace(/\D/g, ''), 10) || 999));
+    const tours = ['all', ...TOUR_LIST.filter((t) => all.some((x) => x.ev.tour === t))];
     return `
-      <div class="row between" style="margin-bottom:10px">
-        <span class="sub">PGA TOUR·DP World Tour 출전은 매일 07:00 자동 확인 / KPGA·아시안투어·JGTO·KGA·근대5종은 [+ 일정 직접 등록]</span>
-        <label class="sub"><input type="checkbox" id="showPast" ${S.showPast ? 'checked' : ''}> 지난 일정 포함</label>
+      <div class="pgrid" style="margin-bottom:14px">${cards}</div>
+      <div class="row between" style="margin-bottom:8px">
+        <div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>
+        <span class="sub">${rows.length}경기 · 행을 누르면 공식 결과 페이지 ↗ ${S.seasonPlayer !== 'all' ? `· <a href="#" data-sp="all">선수 필터 해제</a>` : '· 선수 카드를 누르면 해당 선수만 보기'}</span>
       </div>
-      <div class="card tbl-wrap" style="padding:0"><table>
-        <thead><tr><th>기간</th><th>선수</th><th>투어</th><th>대회</th><th>성적</th><th>구분</th></tr></thead>
-        <tbody>${rows || '<tr><td colspan="6" class="empty">예정된 일정이 없습니다.</td></tr>'}</tbody>
-      </table></div>`;
+      <div class="card tbl-wrap" style="padding:0"><table class="stable">
+        <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>선수</th><th>순위</th><th>최종타수</th><th>획득상금</th><th></th></tr></thead>
+        <tbody>${rows.map(({ ev, r }) => `
+          <tr class="${isWin(r.pos) ? 'win' : isTop10(r.pos) ? 'top10' : ''} ${ev.resultUrl ? 'click' : ''}" ${ev.resultUrl ? `data-url="${esc(ev.resultUrl)}"` : ''} ${ev.manual ? `data-ps="${ev.id}"` : ''}>
+            <td class="nowrap">${fmtRange(ev.start, ev.end)}</td><td>${tourBadge(ev.tour)}</td>
+            <td>${esc(ev.name)}${ev.state === 'in' ? ' <span class="tag live">LIVE</span>' : ''}</td>
+            <td class="nowrap"><b>${esc(r.name)}</b></td>
+            <td class="pos">${esc(r.pos)}${isWin(r.pos) ? ' 🏆' : ''}</td>
+            <td>${esc(r.toPar)}${r.strokes ? ` <span class="sub">(${r.strokes})</span>` : ''}</td>
+            <td class="nowrap">${money(r, ev)}</td>
+            <td>${ev.resultUrl ? '<span class="go">↗</span>' : ''}</td>
+          </tr>`).join('') || '<tr><td colspan="8" class="empty">성적이 없습니다.</td></tr>'}</tbody>
+      </table></div>
+      <p class="sub">· PGA·LIV·DP월드: ESPN / KPGA·아시안투어·JGTO·근대5종: 각 공식 사이트 — 매일 07:00 자동 갱신 · LIV·DP월드 개인 상금은 공개 데이터 미제공 · 근대5종은 상금 대신 랭킹포인트(pt)</p>`;
   }
-  function resultsView() {
-    const evs = S.results.events || [];
-    const manual = S.notes.playerSchedules.filter((x) => x.result).sort((a, b) => b.start.localeCompare(a.start));
+  function liveView() {
+    const evs = (S.results.events || []).filter((e) => e.state !== 'pre' || e.players.length);
     const cards = evs.map((ev) => {
       const st = ev.state === 'in' ? '<span class="tag live">LIVE</span>' : ev.state === 'post' ? '<span class="tag done">종료</span>' : '<span class="tag">예정</span>';
       const rows = [...ev.players].sort((a, b) => (a.position ?? 999) - (b.position ?? 999)).map((p) => `
@@ -444,42 +586,36 @@
           <td>${esc(p.total)}</td><td>${esc(p.today)}</td><td>${esc(p.thru)}</td>
           <td class="sub">${(p.rounds || []).join(' / ') || '-'}</td>
         </tr>`).join('');
+      const url = ev.resultUrl || (/^(pga|eur|liv)-/.test(ev.id) ? `https://www.espn.com/golf/leaderboard/_/tournamentId/${ev.id.split('-')[1]}` : '');
       return `<div class="ev-card">
-        <div class="hd"><div><b>${esc(ev.name)}</b> <span class="sub">${esc(ev.tour)} · ${fmtRange(ev.start, ev.end)}</span></div>
-          <div class="row">${st}<span class="sub">${ev.round ? `${ev.round}R` : ''} · 출전 ${ev.fieldSize}명 · ${ago(ev.updated)} 갱신</span></div></div>
+        <div class="hd"><div>${tourBadge(ev.tour)} <b>${esc(ev.name)}</b> <span class="sub">${fmtRange(ev.start, ev.end)}</span></div>
+          <div class="row">${st}<span class="sub">${ev.round ? `${ev.round}R` : ''} · ${ago(ev.updated)} 갱신</span>${url ? `<a class="btn sm" href="${esc(url)}" target="_blank" rel="noopener">리더보드 ↗</a>` : ''}</div></div>
         <div class="tbl-wrap"><table><thead><tr><th>순위</th><th>선수</th><th>합계</th><th>오늘</th><th>홀</th><th>라운드 타수</th></tr></thead><tbody>${rows}</tbody></table></div>
         ${ev.leaders?.length && ev.state !== 'pre' ? `<div class="ld">선두권: ${ev.leaders.map((l) => `${esc(l.name)} ${esc(l.total)}`).join(' · ')}</div>` : ''}
       </div>`;
     }).join('');
-    const manualHtml = manual.length ? `<h3 style="margin-top:20px">직접 등록 성적</h3><div class="card tbl-wrap" style="padding:0"><table>
-      <thead><tr><th>기간</th><th>선수</th><th>투어</th><th>대회</th><th>성적</th></tr></thead>
-      <tbody>${manual.map((x) => `<tr data-ps="${x.id}" style="cursor:pointer"><td>${fmtRange(x.start, x.end)}</td><td><b>${esc(playerName(x.playerId))}</b></td><td>${esc(x.tour)}</td><td>${esc(x.event)}</td><td>${esc(x.result)}</td></tr>`).join('')}</tbody></table></div>` : '';
     return `
       <div class="row between" style="margin-bottom:10px">
-        <span class="sub">대회 기간 중 매일 07:00, 일요일(KST)은 1시간마다 자동 갱신 · 10위 이내 진입 시 알림</span>
+        <span class="sub">매일 07:00 · 일요일(KST)은 1시간마다 PGA·DP월드·LIV·KPGA·JGTO 진행 중 대회 확인 · 10위 이내 진입 시 알림</span>
         <button class="btn sm" id="notifBtn">🔔 브라우저 알림 켜기</button>
       </div>
-      ${cards || '<div class="card empty">아직 수집된 대회 성적이 없습니다.</div>'}
-      ${manualHtml}`;
+      ${cards || '<div class="card empty">현재 진행 중인 대회가 없습니다.</div>'}`;
   }
-  function rosterView() {
+  function upcomingView() {
     const t = today();
-    const all = allPlayerSchedules();
-    return `<div class="pgrid">${S.players.map((p) => {
-      const next = all.find((x) => x.playerId === p.id && (x.end || x.start) >= t);
-      let last = null;
-      for (const ev of S.results.events || []) { const r = ev.players.find((x) => x.playerId === p.id); if (r && ev.state !== 'pre') { last = { ev, r }; break; } }
-      return `<div class="pcard">
-        <div class="nm">${p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(p.name)}</div>
-        <div class="tr">${esc(p.tours.join(' · '))}</div>
-        <div class="ln">다음 경기: ${next ? `<b>${esc(next.event)}</b> <span class="sub">${fmtRange(next.start, next.end)}</span>` : '<span class="muted">-</span>'}</div>
-        <div class="ln">최근 성적: ${last ? `<b>${esc(last.r.positionText)}위</b> ${esc(last.r.total)} <span class="sub">${esc(last.ev.name)}</span>` : '<span class="muted">-</span>'}</div>
-      </div>`;
-    }).join('')}</div>`;
+    const list = [];
+    for (const ev of seasonEvents()) if ((ev.end || ev.start) >= t && ev.results.length) for (const r of ev.results) list.push({ start: ev.start, end: ev.end, name: r.name, tour: ev.tour, event: ev.name, src: '자동' });
+    for (const x of S.schedule.entries || []) if ((x.end || x.start) >= t && !list.some((y) => y.event === x.event && y.name === x.name)) list.push({ start: x.start, end: x.end, name: x.name, tour: x.tour, event: x.event, src: '자동' });
+    for (const x of S.notes.playerSchedules) if ((x.end || x.start) >= t) list.push({ start: x.start, end: x.end, name: playerName(x.playerId), tour: x.tour, event: x.event, src: '직접등록', id: x.id });
+    list.sort((a, b) => a.start.localeCompare(b.start));
+    return `<p class="sub">KPGA·PGA·LIV·DP월드·아시안투어·JGTO·근대5종 일정과 출전명단을 매일 07:00 자동 확인해 반영합니다.</p>
+      <div class="card tbl-wrap" style="padding:0"><table>
+      <thead><tr><th>기간</th><th>선수</th><th>투어</th><th>대회</th><th>구분</th></tr></thead>
+      <tbody>${list.map((x) => `<tr ${x.id ? `data-ps="${x.id}" class="click"` : ''}><td class="nowrap">${fmtRange(x.start, x.end)}</td><td><b>${esc(x.name)}</b></td><td>${tourBadge(x.tour)}</td><td>${esc(x.event)}</td><td><span class="tag ${x.src === '자동' ? 'auto' : 'manual'}">${x.src}</span></td></tr>`).join('') || '<tr><td colspan="5" class="empty">예정된 출전 일정이 없습니다.</td></tr>'}</tbody></table></div>`;
   }
   function alertsView() {
     const a = S.alerts.alerts || [];
-    return `<div class="row between" style="margin-bottom:10px"><span class="sub">알림은 GitHub 알림(메일) · ntfy · 텔레그램 중 설정된 채널로 발송됩니다. 설정 방법은 [기타정보] 참고.</span>
+    return `<div class="row between" style="margin-bottom:10px"><span class="sub">알림은 GitHub 알림(메일) · ntfy · 텔레그램 중 설정된 채널로 발송됩니다. 설정 방법은 README 참고.</span>
       <button class="btn sm" id="notifBtn">🔔 브라우저 알림 켜기</button></div>
       <div class="card">${a.length ? a.map((x) => `<div class="memo"><div class="sub">${fmtFull(x.time)}</div><div>${esc(x.message)}</div></div>`).join('') : '<div class="empty">아직 발송된 알림이 없습니다.</div>'}</div>`;
   }
@@ -487,10 +623,10 @@
     const isNew = !x.id;
     openModal(`
       <h3>${isNew ? '선수 경기일정 직접 등록' : '경기일정 수정'}</h3>
-      <p class="sub">KPGA · 아시안투어 · JGTO · KGA · 근대5종 등 자동 수집되지 않는 대회를 등록하세요. 캘린더에 자동 표시됩니다.</p>
+      <p class="sub">자동 수집되지 않는 대회(KGA 아마추어 대회, KPGA 2부 등)를 등록하세요. 캘린더에 자동 표시됩니다.</p>
       <label class="f">선수</label><select id="pPlayer">${S.players.map((p) => `<option value="${p.id}" ${p.id === x.playerId ? 'selected' : ''}>${esc(p.name)} (${esc(p.tours[0])})</option>`).join('')}</select>
-      <label class="f">투어/종목</label><select id="pTour">${TOURS.map((t) => `<option ${t === x.tour ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
-      <label class="f">대회명</label><input id="pEvent" value="${esc(x.event || '')}" placeholder="예) 우리금융 챔피언십">
+      <label class="f">투어/종목</label><select id="pTour">${MANUAL_TOURS.map((t) => `<option ${t === x.tour ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+      <label class="f">대회명</label><input id="pEvent" value="${esc(x.event || '')}" placeholder="예) 허정구배 한국아마추어선수권">
       <div class="two">
         <div><label class="f">시작일</label><input type="date" id="pStart" value="${esc(x.start || today())}"></div>
         <div><label class="f">종료일</label><input type="date" id="pEnd" value="${esc(x.end || x.start || today())}"></div>
@@ -501,7 +637,7 @@
         <button class="btn" data-close>취소</button><button class="btn primary" id="pSave">저장</button>
       </div>`, (b) => {
       const pp = $('#pPlayer', b);
-      const syncTour = () => { if (isNew) { const p = S.players.find((q) => q.id === pp.value); const t = p?.tours.find((q) => TOURS.includes(q)); if (t) $('#pTour', b).value = t; } };
+      const syncTour = () => { if (isNew) { const p = S.players.find((q) => q.id === pp.value); const t = p?.tours.find((q) => MANUAL_TOURS.includes(q)); if (t) $('#pTour', b).value = t; } };
       pp.onchange = syncTour; syncTour();
       $('#pSave', b).onclick = async () => {
         const v = { playerId: pp.value, tour: $('#pTour', b).value, event: $('#pEvent', b).value.trim(), start: $('#pStart', b).value, end: $('#pEnd', b).value, result: $('#pResult', b).value.trim() };
@@ -533,71 +669,153 @@
     $$('.chip', el).forEach((c) => c.onclick = () => { S.newsFilter = c.dataset.f; renderNews(); });
   }
 
-  // ---------- 기타정보 ----------
+  // ---------- 기타정보: 게시판 ----------
+  const CATS = ['공지', '업무', '자료', '일반'];
   function renderInfo() {
     const el = $('#view-info');
-    const infos = [...S.notes.infos].sort((a, b) => b.created.localeCompare(a.created));
+    const tab = S.infoTab;
     el.innerHTML = `
-      <div class="info-grid">
-        <div>
-          <div class="card">
-            <div class="row between"><h3>메모 · 공지</h3><button class="btn sm primary" id="iAdd">+ 메모</button></div>
-            ${infos.length ? infos.map((m) => `<div class="memo" data-id="${m.id}"><div class="row between"><span class="t">${esc(m.title)}</span><span><span class="sub">${fmtDT(m.created)}</span> <button class="btn ghost sm danger iDel">삭제</button></span></div><div class="b">${esc(m.body)}</div></div>`).join('') : '<div class="empty">등록된 메모가 없습니다.</div>'}
-          </div>
-          <div class="card links">
-            <h3>투어 · 협회 공식 사이트</h3>
-            <a href="https://www.kpga.co.kr" target="_blank" rel="noopener">KPGA 코리안투어</a>
-            <a href="https://www.pgatour.com" target="_blank" rel="noopener">PGA TOUR</a>
-            <a href="https://www.europeantour.com" target="_blank" rel="noopener">DP World Tour</a>
-            <a href="https://www.asiantour.com" target="_blank" rel="noopener">Asian Tour</a>
-            <a href="https://www.jgto.org" target="_blank" rel="noopener">JGTO (일본골프투어)</a>
-            <a href="https://www.kgagolf.or.kr" target="_blank" rel="noopener">대한골프협회 (KGA)</a>
-            <a href="https://www.uipmworld.org" target="_blank" rel="noopener">UIPM 근대5종 연맹</a>
-            <a href="https://www.owgr.com" target="_blank" rel="noopener">OWGR 세계랭킹</a>
-          </div>
+      <div class="tabs">
+        <button data-i="board" class="${tab === 'board' ? 'on' : ''}">게시판</button>
+        <button data-i="links" class="${tab === 'links' ? 'on' : ''}">공식 사이트</button>
+        <button data-i="settings" class="${tab === 'settings' ? 'on' : ''}">설정</button>
+      </div><div id="iBody"></div>`;
+    $$('.tabs button', el).forEach((b) => b.onclick = () => { S.infoTab = b.dataset.i; S.boardView = null; renderInfo(); });
+    const body = $('#iBody');
+    if (tab === 'board') S.boardView ? boardPost(body) : boardList(body);
+    if (tab === 'links') body.innerHTML = linksHtml();
+    if (tab === 'settings') settingsView(body);
+  }
+  function posts() { return [...S.notes.infos].sort((a, b) => (b.cat === '공지') - (a.cat === '공지') || b.created.localeCompare(a.created)); }
+  function boardList(body) {
+    const q = S.boardQ.trim().toLowerCase();
+    const all = posts().filter((p) => !q || (p.title + ' ' + p.body + ' ' + (p.author || '')).toLowerCase().includes(q));
+    const per = 15, pages = Math.max(1, Math.ceil(all.length / per));
+    S.boardPage = Math.min(S.boardPage, pages);
+    const list = all.slice((S.boardPage - 1) * per, S.boardPage * per);
+    body.innerHTML = `
+      <div class="row between" style="margin-bottom:10px">
+        <div class="row"><input id="bQ" placeholder="제목·내용·작성자 검색" value="${esc(S.boardQ)}" style="width:240px"><button class="btn sm" id="bSearch">검색</button>${q ? '<button class="btn sm ghost" id="bReset">초기화</button>' : ''}</div>
+        <button class="btn primary" id="bWrite">✏️ 글쓰기</button>
+      </div>
+      <div class="card tbl-wrap" style="padding:0"><table class="board">
+        <thead><tr><th style="width:60px">번호</th><th style="width:70px">분류</th><th>제목</th><th style="width:90px">작성자</th><th style="width:100px">작성일</th></tr></thead>
+        <tbody>${list.map((p) => {
+          const no = S.notes.infos.findIndex((x) => x.id === p.id) + 1;
+          return `<tr class="click ${p.cat === '공지' ? 'notice' : ''}" data-post="${p.id}">
+            <td class="sub">${p.cat === '공지' ? '<b>공지</b>' : no}</td><td><span class="tag">${esc(p.cat || '일반')}</span></td>
+            <td class="ttl">${esc(p.title)}${(p.comments || []).length ? ` <span class="cm">[${p.comments.length}]</span>` : ''}${Date.now() - new Date(p.created) < 2 * 864e5 ? ' <span class="new">N</span>' : ''}</td>
+            <td>${esc(p.author || '-')}</td><td class="sub">${fmtDay(p.created)}</td></tr>`;
+        }).join('') || `<tr><td colspan="5" class="empty">${q ? '검색 결과가 없습니다.' : '등록된 글이 없습니다. [글쓰기]로 첫 글을 남겨보세요.'}</td></tr>`}</tbody>
+      </table></div>
+      ${pages > 1 ? `<div class="pager">${Array.from({ length: pages }, (_, i) => `<button class="${i + 1 === S.boardPage ? 'on' : ''}" data-pg="${i + 1}">${i + 1}</button>`).join('')}</div>` : ''}`;
+    const search = () => { S.boardQ = $('#bQ', body).value; S.boardPage = 1; renderInfo(); };
+    $('#bSearch', body).onclick = search;
+    $('#bQ', body).onkeydown = (e) => { if (e.key === 'Enter' && !e.isComposing) search(); };
+    const rs = $('#bReset', body); if (rs) rs.onclick = () => { S.boardQ = ''; renderInfo(); };
+    $('#bWrite', body).onclick = () => postForm({});
+    $$('[data-post]', body).forEach((tr) => tr.onclick = () => { S.boardView = tr.dataset.post; renderInfo(); });
+    $$('[data-pg]', body).forEach((b) => b.onclick = () => { S.boardPage = +b.dataset.pg; renderInfo(); });
+  }
+  function boardPost(body) {
+    const p = S.notes.infos.find((x) => x.id === S.boardView);
+    if (!p) { S.boardView = null; return boardList(body); }
+    body.innerHTML = `
+      <div class="card post">
+        <div class="post-hd"><span class="tag">${esc(p.cat || '일반')}</span><h2>${esc(p.title)}</h2>
+          <div class="sub">${esc(p.author || '-')} · ${fmtFull(p.created)}${p.updated ? ` · 수정 ${fmtFull(p.updated)}` : ''}</div></div>
+        <div class="post-body">${linkify(p.body)}</div>
+        <div class="row between" style="margin-top:18px">
+          <button class="btn" id="pList">← 목록</button>
+          <div class="row"><button class="btn" id="pEdit">수정</button><button class="btn danger" id="pDel">삭제</button></div>
         </div>
-        <div>
-          <div class="card">
-            <h3>공유 설정 (GitHub 동기화)</h3>
-            <p class="sub">현재: <b>${Store.mode() === 'github' ? '팀 공유 저장 (GitHub)' : '이 브라우저에만 저장'}</b> · 저장소: <code>${esc(CFG.repo || '미설정')}</code></p>
-            <p class="sub">팀원 각자 GitHub 토큰(Fine-grained, 이 저장소 Contents: Read and write)을 한 번 등록하면 To-Do·일정·메모가 팀 전체에 공유됩니다. 토큰은 이 브라우저에만 보관됩니다.</p>
-            <div class="row"><input type="password" id="tokIn" placeholder="github_pat_..." style="flex:1" value="${Store.token() ? '••••••••' : ''}"><button class="btn primary sm" id="tokSave">등록</button><button class="btn sm" id="tokClear">해제</button></div>
-            ${Store.mode() === 'local' && localStorage.getItem(LS.notes) ? '<p class="sub" style="margin-top:10px">※ 이 브라우저에 로컬 데이터가 있습니다. 토큰을 등록하면 [팀 저장소로 합치기] 버튼이 나타납니다.</p>' : ''}
-          </div>
-          <div class="card">
-            <h3>자동 업데이트</h3>
-            <p class="sub">· 매일 07:00 (KST): PGA·DP월드 일정/출전명단, 성적, 뉴스<br>· 일요일 00:00 ~ 월요일 10:00 (KST) 1시간마다: 진행 중 대회 성적 + Top10 알림<br>· GitHub Actions 스케줄은 수 분~수십 분 지연될 수 있습니다.</p>
-            <p class="sub">마지막 갱신 — 일정 ${fmtFull(S.schedule.updated)} · 성적 ${fmtFull(S.results.updated)} · 뉴스 ${fmtFull(S.news.updated)}</p>
-            <button class="btn sm" id="reloadBtn">지금 화면 새로고침</button>
-          </div>
+      </div>
+      <div class="card">
+        <h3>댓글 ${(p.comments || []).length}</h3>
+        ${(p.comments || []).map((c) => `<div class="cmt"><b>${esc(c.author)}</b> <span class="sub">${fmtFull(c.created)}</span> <button class="btn ghost sm danger cDel" data-c="${c.id}">삭제</button><div>${linkify(c.text)}</div></div>`).join('') || '<p class="sub">첫 댓글을 남겨보세요.</p>'}
+        <div class="row" style="margin-top:10px"><select id="cAuthor">${STAFF.map((s) => `<option>${esc(s)}</option>`).join('')}</select><input id="cText" placeholder="댓글 입력 후 Enter" style="flex:1"><button class="btn primary sm" id="cAdd">등록</button></div>
+      </div>`;
+    $('#pList', body).onclick = () => { S.boardView = null; renderInfo(); };
+    $('#pEdit', body).onclick = () => postForm(p);
+    $('#pDel', body).onclick = async () => { if (!confirm('이 글을 삭제할까요?')) return; S.boardView = null; await Store.mutate((n) => { n.infos = n.infos.filter((x) => x.id !== p.id); }, 'delete post'); };
+    const addC = async () => {
+      const text = $('#cText', body).value.trim(); if (!text) return;
+      const author = $('#cAuthor', body).value;
+      await Store.mutate((n) => { const x = n.infos.find((y) => y.id === p.id); if (x) (x.comments ||= []).push({ id: uid(), author, text, created: new Date().toISOString() }); }, 'add comment');
+    };
+    $('#cAdd', body).onclick = addC;
+    $('#cText', body).onkeydown = (e) => { if (e.key === 'Enter' && !e.isComposing) addC(); };
+    $$('.cDel', body).forEach((b) => b.onclick = async () => { if (!confirm('댓글을 삭제할까요?')) return; await Store.mutate((n) => { const x = n.infos.find((y) => y.id === p.id); if (x) x.comments = (x.comments || []).filter((c) => c.id !== b.dataset.c); }, 'delete comment'); });
+  }
+  function postForm(p) {
+    const isNew = !p.id;
+    openModal(`
+      <h3>${isNew ? '글쓰기' : '글 수정'}</h3>
+      <div class="two">
+        <div><label class="f">분류</label><select id="wCat">${CATS.map((c) => `<option ${c === (p.cat || '일반') ? 'selected' : ''}>${c}</option>`).join('')}</select></div>
+        <div><label class="f">작성자</label><select id="wAuthor">${STAFF.map((s) => `<option ${s === p.author ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select></div>
+      </div>
+      <label class="f">제목</label><input id="wTitle" style="width:100%" value="${esc(p.title || '')}">
+      <label class="f">내용</label><textarea id="wBody" rows="12">${esc(p.body || '')}</textarea>
+      <div class="modal-actions"><button class="btn" data-close>취소</button><button class="btn primary" id="wSave">${isNew ? '등록' : '저장'}</button></div>`, (b) => {
+      $('#wTitle', b).focus();
+      $('#wSave', b).onclick = async () => {
+        const v = { cat: $('#wCat', b).value, author: $('#wAuthor', b).value, title: $('#wTitle', b).value.trim(), body: $('#wBody', b).value };
+        if (!v.title) return toast('제목을 입력하세요');
+        closeModal();
+        const id = p.id || uid();
+        await Store.mutate((n) => {
+          if (isNew) n.infos.push({ id, ...v, created: new Date().toISOString(), comments: [] });
+          else Object.assign(n.infos.find((x) => x.id === p.id) || {}, v, { updated: new Date().toISOString() });
+        }, isNew ? 'add post' : 'edit post');
+        S.boardView = id; renderInfo();
+      };
+    }, true);
+  }
+  function linksHtml() {
+    const L = [
+      ['KPGA 코리안투어', 'https://www.kpga.co.kr'], ['PGA TOUR', 'https://www.pgatour.com'], ['LIV Golf', 'https://www.livgolf.com'],
+      ['DP World Tour', 'https://www.europeantour.com'], ['Asian Tour', 'https://www.asiantour.com'], ['JGTO (일본골프투어)', 'https://www.jgto.org'],
+      ['대한골프협회 (KGA)', 'https://www.kgagolf.or.kr'], ['UIPM 근대5종 연맹', 'https://www.uipmworld.org'], ['대한근대5종연맹', 'https://www.pentathlon.or.kr'], ['OWGR 세계랭킹', 'https://www.owgr.com'],
+    ];
+    return `<div class="card links">${L.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n} <span class="sub">${u.replace('https://', '')}</span></a>`).join('')}</div>`;
+  }
+  function settingsView(body) {
+    body.innerHTML = `
+      <div class="info-grid">
+        <div class="card">
+          <h3>공유 설정 (GitHub 동기화)</h3>
+          <p class="sub">현재: <b>${Store.mode() === 'github' ? '팀 공유 저장 (GitHub)' : '이 브라우저에만 저장'}</b> · 저장소: <code>${esc(CFG.repo || '미설정')}</code></p>
+          <p class="sub">팀원 각자 GitHub 토큰(Fine-grained, 이 저장소 Contents: Read and write)을 한 번 등록하면 To-Do·일정·게시판이 팀 전체에 공유됩니다. 토큰은 이 브라우저에만 보관됩니다.</p>
+          <div class="row"><input type="password" id="tokIn" placeholder="github_pat_..." style="flex:1" value="${Store.token() ? '••••••••' : ''}"><button class="btn primary sm" id="tokSave">등록</button><button class="btn sm" id="tokClear">해제</button></div>
+          ${Store.mode() === 'local' && localStorage.getItem(LS.notes) ? '<p class="sub" style="margin-top:10px">※ 이 브라우저에 로컬 데이터가 있습니다. 토큰을 등록하면 [팀 저장소로 합치기] 버튼이 나타납니다.</p>' : ''}
+          <div id="mergeBox"></div>
+        </div>
+        <div class="card">
+          <h3>자동 업데이트</h3>
+          <p class="sub">· 매일 07:00 (KST): KPGA·PGA·LIV·DP월드·아시안투어·JGTO·근대5종 일정/성적/상금, 관련뉴스<br>· 일요일 00:00 ~ 월요일 10:00 (KST) 1시간마다: 진행 중 대회 성적 + Top10 알림<br>· GitHub Actions 스케줄은 수 분~수십 분 지연될 수 있습니다.</p>
+          <p class="sub">마지막 갱신 — 시즌 ${fmtFull(S.season.updated)} · 실시간 ${fmtFull(S.results.updated)} · 뉴스 ${fmtFull(S.news.updated)}</p>
+          <button class="btn sm" id="reloadBtn">지금 화면 새로고침</button>
         </div>
       </div>`;
-    $('#iAdd').onclick = () => openModal(`<h3>메모 등록</h3><label class="f">제목</label><input id="mT" style="width:100%"><label class="f">내용</label><textarea id="mB" rows="6"></textarea>
-      <div class="modal-actions"><button class="btn" data-close>취소</button><button class="btn primary" id="mS">저장</button></div>`, (b) => {
-      $('#mT', b).focus();
-      $('#mS', b).onclick = async () => { const title = $('#mT', b).value.trim(); const body = $('#mB', b).value.trim(); if (!title) return toast('제목을 입력하세요'); closeModal(); await Store.mutate((n) => n.infos.push({ id: uid(), title, body, created: new Date().toISOString() }), 'add memo'); };
-    });
-    $$('.memo[data-id] .iDel', el).forEach((btn) => btn.onclick = () => { const id = btn.closest('.memo').dataset.id; if (confirm('메모를 삭제할까요?')) Store.mutate((n) => { n.infos = n.infos.filter((x) => x.id !== id); }, 'delete memo'); });
-    $('#tokSave').onclick = async () => {
-      const v = $('#tokIn').value.trim();
+    $('#tokSave', body).onclick = async () => {
+      const v = $('#tokIn', body).value.trim();
       if (!v || v.startsWith('•')) return toast('토큰을 입력하세요');
       if (!CFG.repo) return toast('assets/config.js 의 repo 값이 비어 있습니다');
       localStorage.setItem(LS.token, v);
       try { await Store.fetchRemote(); toast('GitHub 연결 성공'); } catch (e) { toast('연결 실패: ' + e.message); }
       await Store.load(); render();
     };
-    $('#tokClear').onclick = async () => { localStorage.removeItem(LS.token); await Store.load(); render(); toast('토큰을 해제했습니다'); };
+    $('#tokClear', body).onclick = async () => { localStorage.removeItem(LS.token); await Store.load(); render(); toast('토큰을 해제했습니다'); };
     if (Store.mode() === 'github' && localStorage.getItem(LS.notes)) {
-      // 토큰 등록 후 로컬 데이터가 남아 있으면 병합 업로드 버튼 제공
-      const card = $('#tokIn').closest('.card');
-      card.insertAdjacentHTML('beforeend', '<p class="sub" style="margin-top:10px">이 브라우저에 로컬 데이터가 남아 있습니다. <button class="btn sm" id="mergeLocal">팀 저장소로 합치기</button></p>');
-      $('#mergeLocal').onclick = async () => {
+      $('#mergeBox', body).innerHTML = '<p class="sub" style="margin-top:10px">이 브라우저에 로컬 데이터가 남아 있습니다. <button class="btn sm" id="mergeLocal">팀 저장소로 합치기</button></p>';
+      $('#mergeLocal', body).onclick = async () => {
         const local = JSON.parse(localStorage.getItem(LS.notes));
         const ok = await Store.mutate((n) => { for (const k of Object.keys(emptyNotes())) { const ids = new Set(n[k].map((x) => x.id)); (local[k] || []).forEach((x) => { if (!ids.has(x.id)) n[k].push(x); }); } }, 'merge local notes');
         if (ok) { localStorage.removeItem(LS.notes); render(); }
       };
     }
-    $('#reloadBtn').onclick = () => loadAll().then(() => toast('새로고침 완료'));
+    $('#reloadBtn', body).onclick = () => loadAll().then(() => toast('새로고침 완료'));
   }
 
   // ---------- 시작 ----------

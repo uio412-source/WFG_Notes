@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-03",
-  "note": "aliases는 ESPN 등 영문 리더보드 이름 매칭용입니다. 실제 표기가 다르면 여기에 추가하세요.",
+  "note": "aliases=영문 리더보드(ESPN·아시안투어) 매칭, jp=JGTO 표기, kpgaId=KPGA 선수페이지 memberId. 표기가 다르면 여기에 추가하세요.",
   "players": [
-    { "id": "im-sungjae",   "name": "임성재", "sport": "golf", "tours": ["PGA TOUR", "KPGA"],                 "aliases": ["Sungjae Im", "Sung-jae Im", "Sung Jae Im"] },
-    { "id": "lee-junghwan", "name": "이정환", "sport": "golf", "tours": ["KPGA", "Asian Tour"],                "aliases": ["Junghwan Lee", "Jung-hwan Lee", "Jung Hwan Lee"] },
-    { "id": "lee-taehoon",  "name": "이태훈", "sport": "golf", "tours": ["KPGA", "Asian Tour"],                "aliases": ["Richard T. Lee", "Richard Lee", "Taehoon Lee", "Tae-hoon Lee", "Tae Hoon Lee"] },
-    { "id": "lee-soomin",   "name": "이수민", "sport": "golf", "tours": ["KPGA", "DP World Tour"],             "aliases": ["Soomin Lee", "Soo-min Lee", "Soo Min Lee"] },
-    { "id": "cho-yuyoung",  "name": "조유영", "sport": "golf", "tours": ["KPGA"],                             "aliases": ["Yuyoung Cho", "Yu-young Cho", "Yuyoung Jo", "Yu-young Jo"] },
-    { "id": "son-jay",      "name": "손제이", "sport": "golf", "tours": ["KGA (아마추어)"],                   "aliases": ["Jay Son", "Jei Son", "Je-i Son"] },
-    { "id": "ahn-haecheon", "name": "안해천", "sport": "golf", "tours": ["KPGA"],                             "aliases": ["Haecheon An", "Hae-cheon An", "Haecheon Ahn", "Hae-cheon Ahn"] },
-    { "id": "hwang-junggon","name": "황중곤", "sport": "golf", "tours": ["KPGA", "JGTO"],                     "aliases": ["Jung-gon Hwang", "Junggon Hwang", "Joong-gon Hwang", "Joonggon Hwang"] },
-    { "id": "moon-donghyun","name": "문동현", "sport": "golf", "tours": ["KPGA"],                             "aliases": ["Donghyun Moon", "Dong-hyun Moon", "Dong Hyun Moon"] },
-    { "id": "seong-seungmin","name": "성승민", "sport": "pentathlon", "tours": ["UIPM 근대5종"],              "aliases": ["Seungmin Seong", "Seung-min Seong"] },
-    { "id": "shin-sumin",   "name": "신수민", "sport": "pentathlon", "tours": ["UIPM 근대5종"],               "aliases": ["Sumin Shin", "Su-min Shin"] },
-    { "id": "jun-woongtae", "name": "전웅태", "sport": "pentathlon", "tours": ["UIPM 근대5종"],               "aliases": ["Woongtae Jun", "Woong-tae Jun"] }
+    { "id": "im-sungjae",    "name": "임성재", "sport": "golf", "tours": ["PGA TOUR", "KPGA"],          "aliases": ["Sungjae Im", "Sung-jae Im", "Sung Jae Im"], "jp": ["イム ソンジェ", "林 成宰", "S・イム"] },
+    { "id": "lee-junghwan",  "name": "이정환", "sport": "golf", "tours": ["KPGA", "DP World Tour", "Asian Tour"], "kpgaId": "00008102", "aliases": ["Junghwan Lee", "Jung-hwan Lee", "Jung Hwan Lee"], "jp": ["イ ジョンファン", "J・リー"] },
+    { "id": "lee-taehoon",   "name": "이태훈", "sport": "golf", "tours": ["LIV Golf", "Asian Tour"],    "aliases": ["Richard T. Lee", "Richard Lee", "Taehoon Lee", "Tae-hoon Lee"], "jp": ["Ｒ・Ｔ・リー", "R・T・リー"] },
+    { "id": "lee-soomin",    "name": "이수민", "sport": "golf", "tours": ["KPGA", "Asian Tour"],        "kpgaId": "00033399", "aliases": ["Soomin Lee", "Soo-min Lee", "Soo Min Lee"], "jp": ["イ スミン"] },
+    { "id": "cho-wooyoung",  "name": "조우영", "sport": "golf", "tours": ["KPGA", "Asian Tour"],        "kpgaId": "00049219", "aliases": ["Wooyoung Cho", "Woo-young Cho", "Woo Young Cho"], "jp": ["チョ ウヨン"] },
+    { "id": "son-jay",       "name": "손제이", "sport": "golf", "tours": ["KGA (아마추어)"],            "aliases": ["Jay Son", "Jei Son", "Je-i Son", "Jeii Son"], "jp": ["ソン ジェイ"] },
+    { "id": "ahn-haecheon",  "name": "안해천", "sport": "golf", "tours": ["KPGA 2부(데이비드골프 투어)"], "aliases": ["Haecheon An", "Hae-cheon An", "Haecheon Ahn", "Hae-cheon Ahn"], "jp": ["アン ヘチョン"] },
+    { "id": "hwang-junggon", "name": "황중곤", "sport": "golf", "tours": ["KPGA", "JGTO"],              "kpgaId": "00013542", "jgtoId": "15737", "aliases": ["Jung-gon Hwang", "Junggon Hwang", "Joong-gon Hwang", "Joonggon Hwang"], "jp": ["黄 重坤", "ハン ジュンゴン"] },
+    { "id": "moon-donghyun", "name": "문동현", "sport": "golf", "tours": ["KPGA"],                      "kpgaId": "00057155", "jgtoId": "101334", "aliases": ["Donghyun Moon", "Dong-hyun Moon", "Dong Hyun Moon"], "jp": ["D・ムン", "ムン ドンヒョン"] },
+    { "id": "seong-seungmin","name": "성승민", "sport": "pentathlon", "tours": ["UIPM 근대5종"], "uipm": "seungmin-seong", "aliases": ["Seungmin Seong", "Seung-min Seong", "SEONG Seungmin"] },
+    { "id": "shin-sumin",    "name": "신수민", "sport": "pentathlon", "tours": ["UIPM 근대5종"], "uipm": "sumin-shin", "aliases": ["Sumin Shin", "Su-min Shin", "SHIN Sumin"] },
+    { "id": "jun-woongtae",  "name": "전웅태", "sport": "pentathlon", "tours": ["UIPM 근대5종"], "uipm": "woongtae-jun", "aliases": ["Woongtae Jun", "Woong-tae Jun", "JUN Woongtae"] }
   ]
 }

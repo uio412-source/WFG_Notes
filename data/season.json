@@ -1,0 +1,3999 @@
+{
+ "year": 2026,
+ "updated": "2026-12-03T06:36:42.308Z",
+ "tours": {
+  "PGA TOUR": [
+   {
+    "id": "pga-401811927",
+    "tour": "PGA TOUR",
+    "name": "The Sentry",
+    "start": "2026-01-08",
+    "end": "2026-01-11",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811927",
+    "noPrize": false,
+    "venue": null,
+    "purse": null
+   },
+   {
+    "id": "pga-401811928",
+    "tour": "PGA TOUR",
+    "name": "Sony Open in Hawaii",
+    "start": "2026-01-15",
+    "end": "2026-01-18",
+    "state": "post",
+    "winner": "Chris Gotterup",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811928",
+    "noPrize": false,
+    "venue": "Waialae Country Club",
+    "purse": 9100000
+   },
+   {
+    "id": "pga-401811929",
+    "tour": "PGA TOUR",
+    "name": "The American Express",
+    "start": "2026-01-22",
+    "end": "2026-01-25",
+    "state": "post",
+    "winner": "Scottie Scheffler",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811929",
+    "noPrize": false,
+    "venue": "La Quinta Country Club",
+    "purse": 9200000
+   },
+   {
+    "id": "pga-401811930",
+    "tour": "PGA TOUR",
+    "name": "Farmers Insurance Open",
+    "start": "2026-01-29",
+    "end": "2026-02-01",
+    "state": "post",
+    "winner": "Justin Rose",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811930",
+    "noPrize": false,
+    "venue": "Torrey Pines (North Course)",
+    "purse": 9600000
+   },
+   {
+    "id": "pga-401811931",
+    "tour": "PGA TOUR",
+    "name": "WM Phoenix Open",
+    "start": "2026-02-05",
+    "end": "2026-02-08",
+    "state": "post",
+    "winner": "Chris Gotterup",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811931",
+    "noPrize": false,
+    "venue": "TPC Scottsdale (Stadium Course)",
+    "purse": 9600000
+   },
+   {
+    "id": "pga-401811932",
+    "tour": "PGA TOUR",
+    "name": "AT&T Pebble Beach Pro-Am",
+    "start": "2026-02-12",
+    "end": "2026-02-15",
+    "state": "post",
+    "winner": "Collin Morikawa",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811932",
+    "noPrize": false,
+    "venue": "Spyglass Hill Golf Course",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811933",
+    "tour": "PGA TOUR",
+    "name": "The Genesis Invitational",
+    "start": "2026-02-19",
+    "end": "2026-02-22",
+    "state": "post",
+    "winner": "Jacob Bridgeman",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811933",
+    "noPrize": false,
+    "venue": "Riviera Country Club",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811934",
+    "tour": "PGA TOUR",
+    "name": "Cognizant Classic in The Palm Beaches",
+    "start": "2026-02-26",
+    "end": "2026-03-01",
+    "state": "post",
+    "winner": "Nico Echavarria",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811934",
+    "noPrize": false,
+    "venue": "PGA National Resort (The Champion Course)",
+    "purse": 9600000
+   },
+   {
+    "id": "pga-401811935",
+    "tour": "PGA TOUR",
+    "name": "Arnold Palmer Invitational pres. by Mastercard",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "state": "post",
+    "winner": "Akshay Bhatia",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811935",
+    "noPrize": false,
+    "venue": "Arnold Palmer's Bay Hill Club & Lodge",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811936",
+    "tour": "PGA TOUR",
+    "name": "Puerto Rico Open",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "state": "post",
+    "winner": "Ricky Castillo",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811936",
+    "noPrize": false,
+    "venue": "Grand Reserve Golf Club",
+    "purse": 4000000
+   },
+   {
+    "id": "pga-401811937",
+    "tour": "PGA TOUR",
+    "name": "THE PLAYERS Championship",
+    "start": "2026-03-12",
+    "end": "2026-03-15",
+    "state": "post",
+    "winner": "Cameron Young",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "+3",
+      "strokes": 147,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811937",
+    "noPrize": false,
+    "venue": "TPC Sawgrass (THE PLAYERS Stadium Course)",
+    "purse": 25000000
+   },
+   {
+    "id": "pga-401811938",
+    "tour": "PGA TOUR",
+    "name": "Valspar Championship",
+    "start": "2026-03-19",
+    "end": "2026-03-22",
+    "state": "post",
+    "winner": "Matt Fitzpatrick",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T4",
+      "toPar": "-8",
+      "strokes": 276,
+      "earnings": 382958,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811938",
+    "noPrize": false,
+    "venue": "Innisbrook Resort and Golf Club (Copperhead Course)",
+    "purse": 9100000
+   },
+   {
+    "id": "pga-401811939",
+    "tour": "PGA TOUR",
+    "name": "Texas Children's Houston Open",
+    "start": "2026-03-26",
+    "end": "2026-03-29",
+    "state": "post",
+    "winner": "Gary Woodland",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T60",
+      "toPar": "-1",
+      "strokes": 279,
+      "earnings": 21879,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811939",
+    "noPrize": false,
+    "venue": "Memorial Park Golf Course",
+    "purse": 9900000
+   },
+   {
+    "id": "pga-401811940",
+    "tour": "PGA TOUR",
+    "name": "Valero Texas Open",
+    "start": "2026-04-02",
+    "end": "2026-04-05",
+    "state": "post",
+    "winner": "J.J. Spaun",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811940",
+    "noPrize": false,
+    "venue": "TPC San Antonio (Oaks Course)",
+    "purse": 9800000
+   },
+   {
+    "id": "pga-401811941",
+    "tour": "PGA TOUR",
+    "name": "Masters Tournament",
+    "start": "2026-04-09",
+    "end": "2026-04-12",
+    "state": "post",
+    "winner": "Rory McIlroy",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "46",
+      "toPar": "+3",
+      "strokes": 291,
+      "earnings": 69750,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811941",
+    "noPrize": false,
+    "venue": "Augusta National Golf Club",
+    "purse": 22500000
+   },
+   {
+    "id": "pga-401811942",
+    "tour": "PGA TOUR",
+    "name": "RBC Heritage",
+    "start": "2026-04-16",
+    "end": "2026-04-19",
+    "state": "post",
+    "winner": "Matt Fitzpatrick",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T42",
+      "toPar": "-6",
+      "strokes": 278,
+      "earnings": 55300,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811942",
+    "noPrize": false,
+    "venue": "Harbour Town Golf Links",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811943",
+    "tour": "PGA TOUR",
+    "name": "Zurich Classic of New Orleans",
+    "start": "2026-04-23",
+    "end": "2026-04-26",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811943",
+    "noPrize": false,
+    "venue": "TPC Louisiana",
+    "purse": 9500000
+   },
+   {
+    "id": "pga-401811944",
+    "tour": "PGA TOUR",
+    "name": "Cadillac Championship",
+    "start": "2026-04-30",
+    "end": "2026-05-03",
+    "state": "post",
+    "winner": "Cameron Young",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T65",
+      "toPar": "+2",
+      "strokes": 290,
+      "earnings": 39083,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811944",
+    "noPrize": false,
+    "venue": "Trump National Doral (Blue Monster)",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811945",
+    "tour": "PGA TOUR",
+    "name": "Truist Championship",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "state": "post",
+    "winner": "Kristoffer Reitan",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T5",
+      "toPar": "-11",
+      "strokes": 273,
+      "earnings": 730000,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811945",
+    "noPrize": false,
+    "venue": "Quail Hollow Club",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811946",
+    "tour": "PGA TOUR",
+    "name": "ONEflight Myrtle Beach Classic",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "state": "post",
+    "winner": "Brandt Snedeker",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811946",
+    "noPrize": false,
+    "venue": "Dunes Golf & Beach Club",
+    "purse": 4000000
+   },
+   {
+    "id": "pga-401811947",
+    "tour": "PGA TOUR",
+    "name": "PGA Championship",
+    "start": "2026-05-14",
+    "end": "2026-05-17",
+    "state": "post",
+    "winner": "Aaron Rai",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811947",
+    "noPrize": false,
+    "venue": "Aronimink Golf Club",
+    "purse": 20500000
+   },
+   {
+    "id": "pga-401811948",
+    "tour": "PGA TOUR",
+    "name": "THE CJ CUP Byron Nelson",
+    "start": "2026-05-21",
+    "end": "2026-05-24",
+    "state": "post",
+    "winner": "Wyndham Clark",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T9",
+      "toPar": "-19",
+      "strokes": 265,
+      "earnings": 260075,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811948",
+    "noPrize": false,
+    "venue": "TPC Craig Ranch",
+    "purse": 10300000
+   },
+   {
+    "id": "pga-401811949",
+    "tour": "PGA TOUR",
+    "name": "Charles Schwab Challenge",
+    "start": "2026-05-28",
+    "end": "2026-05-31",
+    "state": "post",
+    "winner": "Russell Henley",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811949",
+    "noPrize": false,
+    "venue": "Colonial Country Club",
+    "purse": 9900000
+   },
+   {
+    "id": "pga-401811950",
+    "tour": "PGA TOUR",
+    "name": "the Memorial Tournament pres. by Workday",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "state": "post",
+    "winner": "J.T. Poston",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T32",
+      "toPar": "+2",
+      "strokes": 290,
+      "earnings": 122500,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811950",
+    "noPrize": false,
+    "venue": "Muirfield Village Golf Club",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811951",
+    "tour": "PGA TOUR",
+    "name": "RBC Canadian Open",
+    "start": "2026-06-11",
+    "end": "2026-06-14",
+    "state": "post",
+    "winner": "Bud Cauley",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811951",
+    "noPrize": false,
+    "venue": "TPC Toronto at Osprey Valley (North Course)",
+    "purse": 9800000
+   },
+   {
+    "id": "pga-401811952",
+    "tour": "PGA TOUR",
+    "name": "U.S. Open",
+    "start": "2026-06-18",
+    "end": "2026-06-21",
+    "state": "post",
+    "winner": "Wyndham Clark",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T43",
+      "toPar": "+8",
+      "strokes": 288,
+      "earnings": 72592,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811952",
+    "noPrize": false,
+    "venue": "Shinnecock Hills Golf Club",
+    "purse": 22500000
+   },
+   {
+    "id": "pga-401811953",
+    "tour": "PGA TOUR",
+    "name": "Travelers Championship",
+    "start": "2026-06-25",
+    "end": "2026-06-29",
+    "state": "post",
+    "winner": "Viktor Hovland",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T30",
+      "toPar": "-11",
+      "strokes": 269,
+      "earnings": 114625,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811953",
+    "noPrize": false,
+    "venue": "TPC River Highlands",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811954",
+    "tour": "PGA TOUR",
+    "name": "John Deere Classic",
+    "start": "2026-07-02",
+    "end": "2026-07-05",
+    "state": "post",
+    "winner": "Chris Gotterup",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T71",
+      "toPar": "-3",
+      "strokes": 281,
+      "earnings": 17864,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811954",
+    "noPrize": false,
+    "venue": "TPC Deere Run",
+    "purse": 8800000
+   },
+   {
+    "id": "pga-401811955",
+    "tour": "PGA TOUR",
+    "name": "Genesis Scottish Open",
+    "start": "2026-07-09",
+    "end": "2026-07-12",
+    "state": "post",
+    "winner": "Tom Kim",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+3",
+      "strokes": 143,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811955",
+    "noPrize": false,
+    "venue": "The Renaissance Club",
+    "purse": 9000000
+   },
+   {
+    "id": "pga-401811956",
+    "tour": "PGA TOUR",
+    "name": "ISCO Championship",
+    "start": "2026-07-09",
+    "end": "2026-07-12",
+    "state": "post",
+    "winner": "Steven Fisk",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811956",
+    "noPrize": false,
+    "venue": "Hurstbourne Country Club",
+    "purse": 4000000
+   },
+   {
+    "id": "pga-401811957",
+    "tour": "PGA TOUR",
+    "name": "The Open",
+    "start": "2026-07-16",
+    "end": "2026-07-19",
+    "state": "post",
+    "winner": "Ryan Fox",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T14",
+      "toPar": "-4",
+      "strokes": 276,
+      "earnings": 234325,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811957",
+    "noPrize": false,
+    "venue": "Royal Birkdale GC",
+    "purse": 17750000
+   },
+   {
+    "id": "pga-401811958",
+    "tour": "PGA TOUR",
+    "name": "Corales Puntacana Championship",
+    "start": "2026-07-16",
+    "end": "2026-07-19",
+    "state": "post",
+    "winner": "Stefano Mazzoli",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811958",
+    "noPrize": false,
+    "venue": "Puntacana Resort & Club (Corales Golf Course)",
+    "purse": 4000000
+   },
+   {
+    "id": "pga-401811959",
+    "tour": "PGA TOUR",
+    "name": "3M Open",
+    "start": "2026-07-23",
+    "end": "2026-07-26",
+    "state": "post",
+    "winner": "Jackson Koivun",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "CUT",
+      "toPar": "-1",
+      "strokes": 141,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811959",
+    "noPrize": false,
+    "venue": "TPC Twin Cities",
+    "purse": 8800000
+   },
+   {
+    "id": "pga-401811960",
+    "tour": "PGA TOUR",
+    "name": "Rocket Classic",
+    "start": "2026-07-30",
+    "end": "2026-08-02",
+    "state": "post",
+    "winner": "Michael Thorbjornsen",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T15",
+      "toPar": "-11",
+      "strokes": 269,
+      "earnings": 162500,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811960",
+    "noPrize": false,
+    "venue": "Detroit Golf Club",
+    "purse": 10000000
+   },
+   {
+    "id": "pga-401811961",
+    "tour": "PGA TOUR",
+    "name": "Wyndham Championship",
+    "start": "2026-08-06",
+    "end": "2026-08-09",
+    "state": "post",
+    "winner": "Michael Brennan",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T14",
+      "toPar": "-12",
+      "strokes": 268,
+      "earnings": 146625,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811961",
+    "noPrize": false,
+    "venue": "Sedgefield Country Club",
+    "purse": 8500000
+   },
+   {
+    "id": "pga-401811962",
+    "tour": "PGA TOUR",
+    "name": "FedEx St. Jude Championship",
+    "start": "2026-08-13",
+    "end": "2026-08-16",
+    "state": "post",
+    "winner": "Scottie Scheffler",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T5",
+      "toPar": "-7",
+      "strokes": 273,
+      "earnings": 760000,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811962",
+    "noPrize": false,
+    "venue": "TPC Southwind",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811963",
+    "tour": "PGA TOUR",
+    "name": "BMW Championship",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "state": "post",
+    "winner": "Wyndham Clark",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T10",
+      "toPar": "-8",
+      "strokes": 272,
+      "earnings": 540000,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811963",
+    "noPrize": false,
+    "venue": "Bellerive Country Club",
+    "purse": 20000000
+   },
+   {
+    "id": "pga-401811964",
+    "tour": "PGA TOUR",
+    "name": "TOUR Championship",
+    "start": "2026-08-27",
+    "end": "2026-08-30",
+    "state": "post",
+    "winner": "Scottie Scheffler",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811964",
+    "noPrize": false,
+    "venue": "East Lake Golf Club",
+    "purse": 40000000
+   },
+   {
+    "id": "pga-401850914",
+    "tour": "PGA TOUR",
+    "name": "Biltmore Championship Asheville",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "state": "post",
+    "winner": "Jacob Bridgeman",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850914",
+    "noPrize": false,
+    "venue": "The Cliffs at Walnut Cove",
+    "purse": 5000000
+   },
+   {
+    "id": "pga-401824815",
+    "tour": "PGA TOUR",
+    "name": "Presidents Cup",
+    "start": "2026-09-24",
+    "end": "2026-09-27",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401824815",
+    "noPrize": false,
+    "venue": "Medinah CC (No. 3)",
+    "purse": null
+   },
+   {
+    "id": "pga-401850915",
+    "tour": "PGA TOUR",
+    "name": "Bank of Utah Championship",
+    "start": "2026-10-01",
+    "end": "2026-10-04",
+    "state": "post",
+    "winner": "Austin Smotherman",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850915",
+    "noPrize": false,
+    "venue": "Black Desert Resort Golf Course",
+    "purse": 6000000
+   },
+   {
+    "id": "pga-401850916",
+    "tour": "PGA TOUR",
+    "name": "Baycurrent Classic",
+    "start": "2026-10-08",
+    "end": "2026-10-11",
+    "state": "post",
+    "winner": "Michael Brennan",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T9",
+      "toPar": "-12",
+      "strokes": 272,
+      "earnings": 208000,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850916",
+    "noPrize": false,
+    "venue": "Yokohama Country Club",
+    "purse": 8000000
+   },
+   {
+    "id": "pga-401850917",
+    "tour": "PGA TOUR",
+    "name": "Butterfield Bermuda Championship",
+    "start": "2026-10-22",
+    "end": "2026-10-26",
+    "state": "post",
+    "winner": "Austin Smotherman",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850917",
+    "noPrize": false,
+    "venue": "Port Royal Golf Course",
+    "purse": 6000000
+   },
+   {
+    "id": "pga-401850978",
+    "tour": "PGA TOUR",
+    "name": "VidantaWorld Mexico Open",
+    "start": "2026-10-29",
+    "end": "2026-11-01",
+    "state": "post",
+    "winner": "Andrew Novak",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850978",
+    "noPrize": false,
+    "venue": "Vidanta Vallarta",
+    "purse": 6000000
+   },
+   {
+    "id": "pga-401850979",
+    "tour": "PGA TOUR",
+    "name": "World Wide Technology Championship",
+    "start": "2026-11-05",
+    "end": "2026-11-08",
+    "state": "post",
+    "winner": "Blades Brown",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850979",
+    "noPrize": false,
+    "venue": "El Cardonal at Diamante",
+    "purse": 6000000
+   },
+   {
+    "id": "pga-401850980",
+    "tour": "PGA TOUR",
+    "name": "Austin Championship pres. by Compliance Solutions",
+    "start": "2026-11-12",
+    "end": "2026-11-16",
+    "state": "post",
+    "winner": "Chad Ramey",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850980",
+    "noPrize": false,
+    "venue": "Omni Barton Creek Resort & Spa (Fazio Canyons Course)",
+    "purse": 6000000
+   },
+   {
+    "id": "pga-401850981",
+    "tour": "PGA TOUR",
+    "name": "The RSM Classic",
+    "start": "2026-11-19",
+    "end": "2026-11-23",
+    "state": "post",
+    "winner": "Marco Penge",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850981",
+    "noPrize": false,
+    "venue": "Sea Island Golf Club (Seaside Course)",
+    "purse": 7400000
+   },
+   {
+    "id": "pga-401850982",
+    "tour": "PGA TOUR",
+    "name": "Hero World Challenge",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "state": "pre",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401850982",
+    "noPrize": false,
+    "venue": "Albany GC",
+    "purse": 5000000
+   },
+   {
+    "id": "pga-401909147",
+    "tour": "PGA TOUR",
+    "name": "PGA TOUR Q-School presented by Korn Ferry",
+    "start": "2026-12-10",
+    "end": "2026-12-13",
+    "state": "pre",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401909147",
+    "noPrize": false,
+    "venue": "TPC Sawgrass (Dye's Valley Course)",
+    "purse": 1200000
+   }
+  ],
+  "LIV Golf": [
+   {
+    "id": "liv-401807532",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Riyadh",
+    "start": "2026-02-04",
+    "end": "2026-02-07",
+    "state": "post",
+    "winner": "Elvis Smylie",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T13",
+      "toPar": "-15",
+      "strokes": 273,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401807532",
+    "noPrize": true,
+    "venue": "Riyadh Golf Club",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401804701",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Adelaide",
+    "start": "2026-02-12",
+    "end": "2026-02-15",
+    "state": "post",
+    "winner": "Anthony Kim",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T37",
+      "toPar": "-6",
+      "strokes": 282,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401804701",
+    "noPrize": true,
+    "venue": "The Grange Golf Club",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401824806",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Hong Kong",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "state": "post",
+    "winner": "Jon Rahm",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T18",
+      "toPar": "-11",
+      "strokes": 269,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401824806",
+    "noPrize": true,
+    "venue": "Hong Kong Golf Club at Fanling",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401806356",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Singapore",
+    "start": "2026-03-12",
+    "end": "2026-03-15",
+    "state": "post",
+    "winner": "Bryson DeChambeau",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "2",
+      "toPar": "-14",
+      "strokes": 270,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401806356",
+    "noPrize": true,
+    "venue": "Sentosa Golf Club (Serapong Course)",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401805587",
+    "tour": "LIV Golf",
+    "name": "LIV Golf South Africa",
+    "start": "2026-03-19",
+    "end": "2026-03-22",
+    "state": "post",
+    "winner": "Bryson DeChambeau",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T31",
+      "toPar": "-12",
+      "strokes": 272,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401805587",
+    "noPrize": true,
+    "venue": "The Club at Steyn City",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401805795",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Mexico City",
+    "start": "2026-04-16",
+    "end": "2026-04-19",
+    "state": "post",
+    "winner": "Jon Rahm",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T15",
+      "toPar": "-8",
+      "strokes": 276,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401805795",
+    "noPrize": true,
+    "venue": "Club De Golf Chapultepec",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401808353",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Virginia",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "state": "post",
+    "winner": "Lucas Herbert",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T30",
+      "toPar": "-6",
+      "strokes": 282,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401808353",
+    "noPrize": true,
+    "venue": "Trump National Golf Club",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401863937",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Korea",
+    "start": "2026-05-28",
+    "end": "2026-05-31",
+    "state": "post",
+    "winner": "Joaquín Niemann",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T41",
+      "toPar": "+2",
+      "strokes": 282,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401863937",
+    "noPrize": true,
+    "venue": "Asiad Country Club",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401809165",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Andalucía",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "state": "post",
+    "winner": "Tyrrell Hatton",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T27",
+      "toPar": "+4",
+      "strokes": 288,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401809165",
+    "noPrize": true,
+    "venue": "Real Club Valderrama",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401817380",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Louisiana",
+    "start": "2026-06-25",
+    "end": "2026-06-28",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401817380",
+    "noPrize": true,
+    "venue": "Bayou Oaks at City Park",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401804745",
+    "tour": "LIV Golf",
+    "name": "LIV Golf United Kingdom",
+    "start": "2026-07-23",
+    "end": "2026-07-26",
+    "state": "post",
+    "winner": "Lucas Herbert",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "WD",
+      "toPar": "-2",
+      "strokes": 214,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401804745",
+    "noPrize": true,
+    "venue": "JCB Golf and Country Club",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401858200",
+    "tour": "LIV Golf",
+    "name": "LIV Golf New York",
+    "start": "2026-08-06",
+    "end": "2026-08-09",
+    "state": "post",
+    "winner": "Joaquín Niemann",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T11",
+      "toPar": "-3",
+      "strokes": 281,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401858200",
+    "noPrize": true,
+    "venue": "Trump National Golf Club (Bedminster)",
+    "purse": 30000000
+   },
+   {
+    "id": "liv-401811430",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Indianapolis",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "state": "post",
+    "winner": "Michael La Sasso",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T5",
+      "toPar": "-15",
+      "strokes": 265,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401811430",
+    "noPrize": true,
+    "venue": "The Club at Chatham Hills",
+    "purse": 40100000
+   },
+   {
+    "id": "liv-401843581",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Michigan - Match Play",
+    "start": "2026-08-27",
+    "end": "2026-08-29",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401843581",
+    "noPrize": true,
+    "venue": "The Cardinal at Saint John’s",
+    "purse": null
+   },
+   {
+    "id": "liv-401843582",
+    "tour": "LIV Golf",
+    "name": "LIV Golf Michigan - Stroke Play",
+    "start": "2026-08-30",
+    "end": "2026-08-30",
+    "state": "post",
+    "winner": null,
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401843582",
+    "noPrize": true,
+    "venue": "The Cardinal at Saint John’s",
+    "purse": 50000000
+   }
+  ],
+  "DP World Tour": [
+   {
+    "id": "eur-401822677",
+    "tour": "DP World Tour",
+    "name": "Dubai Invitational",
+    "start": "2026-01-15",
+    "end": "2026-01-18",
+    "state": "post",
+    "winner": "Nacho Elvira",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T33",
+      "toPar": "+4",
+      "strokes": 288,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822677",
+    "noPrize": true,
+    "venue": "Dubai Creek Resort",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822678",
+    "tour": "DP World Tour",
+    "name": "Hero Dubai Desert Classic",
+    "start": "2026-01-22",
+    "end": "2026-01-25",
+    "state": "post",
+    "winner": "Patrick Reed",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 150,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822678",
+    "noPrize": true,
+    "venue": "Emirates Golf Club",
+    "purse": 9000000
+   },
+   {
+    "id": "eur-401822681",
+    "tour": "DP World Tour",
+    "name": "Bahrain Championship",
+    "start": "2026-01-29",
+    "end": "2026-02-01",
+    "state": "post",
+    "winner": "Freddy Schott",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T61",
+      "toPar": "-1",
+      "strokes": 287,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822681",
+    "noPrize": true,
+    "venue": "Royal GC",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822682",
+    "tour": "DP World Tour",
+    "name": "Qatar Masters",
+    "start": "2026-02-05",
+    "end": "2026-02-08",
+    "state": "post",
+    "winner": "Patrick Reed",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T48",
+      "toPar": "-2",
+      "strokes": 286,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822682",
+    "noPrize": true,
+    "venue": "Doha GC",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822684",
+    "tour": "DP World Tour",
+    "name": "Magical Kenya Open",
+    "start": "2026-02-19",
+    "end": "2026-02-22",
+    "state": "post",
+    "winner": "Casey Jarvis",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822684",
+    "noPrize": true,
+    "venue": "Karen CC",
+    "purse": 2700000
+   },
+   {
+    "id": "eur-401822685",
+    "tour": "DP World Tour",
+    "name": "Investec SA Open Championship",
+    "start": "2026-02-26",
+    "end": "2026-03-01",
+    "state": "post",
+    "winner": "Casey Jarvis",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822685",
+    "noPrize": true,
+    "venue": "Stellenbosch GC",
+    "purse": 1500000
+   },
+   {
+    "id": "eur-401822686",
+    "tour": "DP World Tour",
+    "name": "Joburg Open",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "state": "post",
+    "winner": "Dan Bradbury",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822686",
+    "noPrize": true,
+    "venue": "Houghton Golf Club",
+    "purse": 1300000
+   },
+   {
+    "id": "eur-401822687",
+    "tour": "DP World Tour",
+    "name": "Hainan Classic pres. by MAEXTRO",
+    "start": "2026-03-19",
+    "end": "2026-03-22",
+    "state": "post",
+    "winner": "Jordan Gumberg",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+1",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822687",
+    "noPrize": true,
+    "venue": "Mission Hills Resort Haikou (Blackstone Course)",
+    "purse": 2550000
+   },
+   {
+    "id": "eur-401822688",
+    "tour": "DP World Tour",
+    "name": "Hero Indian Open",
+    "start": "2026-03-26",
+    "end": "2026-03-29",
+    "state": "post",
+    "winner": "Alex Fitzpatrick",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T24",
+      "toPar": "+4",
+      "strokes": 292,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822688",
+    "noPrize": true,
+    "venue": "DLF Golf and Country Club",
+    "purse": 2550000
+   },
+   {
+    "id": "eur-401822689",
+    "tour": "DP World Tour",
+    "name": "Volvo China Open",
+    "start": "2026-04-23",
+    "end": "2026-04-26",
+    "state": "post",
+    "winner": "Bernd Wiesberger",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822689",
+    "noPrize": true,
+    "venue": "Enhance Anting GC",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822690",
+    "tour": "DP World Tour",
+    "name": "Turkish Airlines Open",
+    "start": "2026-04-30",
+    "end": "2026-05-03",
+    "state": "post",
+    "winner": "Mikael Lindberg",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822690",
+    "noPrize": true,
+    "venue": "National GC",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822691",
+    "tour": "DP World Tour",
+    "name": "Estrella Damm Catalunya Championship",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "state": "post",
+    "winner": "Yurav Premlall",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 144,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822691",
+    "noPrize": true,
+    "venue": "Real Club de Golf El Prat",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822692",
+    "tour": "DP World Tour",
+    "name": "Soudal Open",
+    "start": "2026-05-21",
+    "end": "2026-05-24",
+    "state": "post",
+    "winner": "Richard Sterne",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822692",
+    "noPrize": true,
+    "venue": "Rinkven International GC",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822693",
+    "tour": "DP World Tour",
+    "name": "Austrian Alpine Open pres. by Kitzbühel Tirol",
+    "start": "2026-05-28",
+    "end": "2026-05-31",
+    "state": "post",
+    "winner": "Kota Kaneko",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+1",
+      "strokes": 141,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822693",
+    "noPrize": true,
+    "venue": "Golfclub Kitzbühel-Schwarzsee-Reith",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822694",
+    "tour": "DP World Tour",
+    "name": "KLM Open",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "state": "post",
+    "winner": "Eugenio Chacarra",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822694",
+    "noPrize": true,
+    "venue": "The International",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822695",
+    "tour": "DP World Tour",
+    "name": "DS Automobiles 83° Open d'Italia",
+    "start": "2026-06-25",
+    "end": "2026-06-28",
+    "state": "post",
+    "winner": "Eugenio Chacarra",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 142,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822695",
+    "noPrize": true,
+    "venue": "Circolo Golf Torino",
+    "purse": 3000000
+   },
+   {
+    "id": "eur-401822696",
+    "tour": "DP World Tour",
+    "name": "BMW International Open",
+    "start": "2026-07-02",
+    "end": "2026-07-05",
+    "state": "post",
+    "winner": "Michael Hollick",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "-1",
+      "strokes": 143,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822696",
+    "noPrize": true,
+    "venue": "Golfclub München Eichenried",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822697",
+    "tour": "DP World Tour",
+    "name": "Danish Golf Championship",
+    "start": "2026-08-13",
+    "end": "2026-08-16",
+    "state": "post",
+    "winner": "Jeff Winther",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822697",
+    "noPrize": true,
+    "venue": "Great Northern",
+    "purse": 2750000
+   },
+   {
+    "id": "eur-401822698",
+    "tour": "DP World Tour",
+    "name": "Nexo Championship",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "state": "post",
+    "winner": "Scott Jamieson",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "67",
+      "toPar": "+12",
+      "strokes": 300,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822698",
+    "noPrize": true,
+    "venue": "Trump International Golf Links",
+    "purse": 3000000
+   },
+   {
+    "id": "eur-401822699",
+    "tour": "DP World Tour",
+    "name": "Husqvarna British Masters hosted by Sir Nick Faldo",
+    "start": "2026-08-27",
+    "end": "2026-08-30",
+    "state": "post",
+    "winner": "Joe Dean",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 150,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822699",
+    "noPrize": true,
+    "venue": "The Belfry",
+    "purse": 3500000
+   },
+   {
+    "id": "eur-401822700",
+    "tour": "DP World Tour",
+    "name": "Omega European Masters",
+    "start": "2026-09-03",
+    "end": "2026-09-06",
+    "state": "post",
+    "winner": "Thriston Lawrence",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 140,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822700",
+    "noPrize": true,
+    "venue": "Crans-sur-Sierre Golf Club",
+    "purse": 3250000
+   },
+   {
+    "id": "eur-401822701",
+    "tour": "DP World Tour",
+    "name": "Amgen Irish Open",
+    "start": "2026-09-10",
+    "end": "2026-09-13",
+    "state": "post",
+    "winner": "Shane Lowry",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822701",
+    "noPrize": true,
+    "venue": "Trump International Golf Links & Hotel",
+    "purse": 6000000
+   },
+   {
+    "id": "eur-401822702",
+    "tour": "DP World Tour",
+    "name": "BMW PGA Championship",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "state": "post",
+    "winner": "J.J. Spaun",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T68",
+      "toPar": "-3",
+      "strokes": 285,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822702",
+    "noPrize": true,
+    "venue": "Wentworth Golf Club",
+    "purse": 9000000
+   },
+   {
+    "id": "eur-401822703",
+    "tour": "DP World Tour",
+    "name": "FedEx Open de France",
+    "start": "2026-09-24",
+    "end": "2026-09-27",
+    "state": "post",
+    "winner": "Matt Fitzpatrick",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T56",
+      "toPar": "-2",
+      "strokes": 282,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822703",
+    "noPrize": true,
+    "venue": "Le Golf National",
+    "purse": 3250000
+   },
+   {
+    "id": "eur-401822704",
+    "tour": "DP World Tour",
+    "name": "Alfred Dunhill Links Championship",
+    "start": "2026-10-01",
+    "end": "2026-10-04",
+    "state": "post",
+    "winner": "Adrian Meronk",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822704",
+    "noPrize": true,
+    "venue": "St Andrews Links (Old Course)",
+    "purse": 5000000
+   },
+   {
+    "id": "eur-401822705",
+    "tour": "DP World Tour",
+    "name": "Open de España pres. by Madrid",
+    "start": "2026-10-08",
+    "end": "2026-10-11",
+    "state": "post",
+    "winner": "Grant Forrest",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822705",
+    "noPrize": true,
+    "venue": "Club de Campo Villa de Madrid",
+    "purse": 3250000
+   },
+   {
+    "id": "eur-401822706",
+    "tour": "DP World Tour",
+    "name": "DP World India Championship",
+    "start": "2026-10-15",
+    "end": "2026-10-18",
+    "state": "post",
+    "winner": "Eugenio Chacarra",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822706",
+    "noPrize": true,
+    "venue": "Delhi GC",
+    "purse": 4000000
+   },
+   {
+    "id": "eur-401822707",
+    "tour": "DP World Tour",
+    "name": "Genesis Championship",
+    "start": "2026-10-22",
+    "end": "2026-10-25",
+    "state": "post",
+    "winner": "Yuto Katsuragawa",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T54",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T59",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "69",
+      "toPar": "+8",
+      "strokes": 292,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+3",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822707",
+    "noPrize": true,
+    "venue": "Woo Jeong Hills Country Club",
+    "purse": 4000000
+   },
+   {
+    "id": "eur-401822708",
+    "tour": "DP World Tour",
+    "name": "Abu Dhabi Aldar Championship",
+    "start": "2026-11-05",
+    "end": "2026-11-08",
+    "state": "post",
+    "winner": "Jon Rahm",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822708",
+    "noPrize": true,
+    "venue": "Yas Links GC",
+    "purse": 9000000
+   },
+   {
+    "id": "eur-401822709",
+    "tour": "DP World Tour",
+    "name": "DP World Tour Championship",
+    "start": "2026-11-12",
+    "end": "2026-11-15",
+    "state": "post",
+    "winner": "Tyrrell Hatton",
+    "results": [],
+    "source": "ESPN",
+    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822709",
+    "noPrize": true,
+    "venue": "Jumeirah Golf Estates (Earth Course)",
+    "purse": 10000000
+   }
+  ],
+  "KPGA": [
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "제21회 DB손해보험 프로미 오픈",
+    "venue": "라비에벨 골프앤리조트",
+    "purse": "1,000,000,000원",
+    "start": "2026-04-16",
+    "end": "2026-04-19",
+    "winner": "이상엽",
+    "results": [
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "T5",
+      "toPar": "-15",
+      "strokes": 273,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T25",
+      "toPar": "-8",
+      "strokes": 280,
+      "earnings": 8198165,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "-1",
+      "strokes": 143,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "toPar": "-1",
+      "strokes": 143,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+1",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 144,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000001M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000001M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "2026 우리금융챔피언십",
+    "venue": "서원밸리 CC",
+    "purse": "1,500,000,000원",
+    "start": "2026-04-23",
+    "end": "2026-04-26",
+    "winner": "최찬",
+    "results": [
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T4",
+      "toPar": "-9",
+      "strokes": 275,
+      "earnings": 44466666,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T4",
+      "toPar": "-9",
+      "strokes": 275,
+      "earnings": 44466666,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T27",
+      "toPar": "-4",
+      "strokes": 280,
+      "earnings": 11250000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T39",
+      "toPar": "-2",
+      "strokes": 282,
+      "earnings": 7522500,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T56",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 6120000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T56",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 6120000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 147,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000004M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000004M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "제45회 GS칼텍스 매경오픈",
+    "venue": "남서울 CC",
+    "purse": "1,300,000,000원",
+    "start": "2026-04-30",
+    "end": "2026-05-03",
+    "winner": "송민혁",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T14",
+      "toPar": "-4",
+      "strokes": 280,
+      "earnings": 18500000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T31",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 10800000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T44",
+      "toPar": "+2",
+      "strokes": 286,
+      "earnings": 7200000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "68",
+      "toPar": "+16",
+      "strokes": 300,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000006M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000006M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "KPGA 파운더스컵",
+    "venue": "골프존카운티 영암45",
+    "purse": "700,000,000원",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "winner": "오승택",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T6",
+      "toPar": "-6",
+      "strokes": 282,
+      "earnings": 19748770,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T40",
+      "toPar": "+1",
+      "strokes": 289,
+      "earnings": 3557055,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "+8",
+      "strokes": 152,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "CUT",
+      "toPar": "+11",
+      "strokes": 155,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000008M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000008M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "KPGA 경북오픈",
+    "venue": "골프존카운티 선산",
+    "purse": "700,000,000원",
+    "start": "2026-05-14",
+    "end": "2026-05-17",
+    "winner": "문도엽",
+    "results": [
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "2",
+      "toPar": "-13",
+      "strokes": 271,
+      "earnings": 70000000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T23",
+      "toPar": "-7",
+      "strokes": 277,
+      "earnings": 6300000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+11",
+      "strokes": 153,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000009M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000009M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "코오롱 제68회 한국오픈",
+    "venue": "우정힐스 CC",
+    "purse": "1,400,000,000원",
+    "start": "2026-05-21",
+    "end": "2026-05-24",
+    "winner": "양지호",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "7",
+      "toPar": "-2",
+      "strokes": 282,
+      "earnings": 34000000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T10",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 24013333,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+9",
+      "strokes": 151,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000011M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000011M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "제69회 KPGA 선수권대회 with A-ONE CC",
+    "venue": "에이원 CC",
+    "purse": "1,600,000,000원",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "winner": "문동현",
+    "results": [
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "1",
+      "toPar": "-9",
+      "strokes": 275,
+      "earnings": 320000000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T7",
+      "toPar": "-5",
+      "strokes": 279,
+      "earnings": 36937142,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T16",
+      "toPar": "-3",
+      "strokes": 281,
+      "earnings": 19474285,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "+1",
+      "strokes": 143,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000013M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000013M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "KPGA 클래식 with 아임비타",
+    "venue": "사이프러스골프&리조트",
+    "purse": "700,000,000원",
+    "start": "2026-06-11",
+    "end": "2026-06-14",
+    "winner": "장유빈",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T10",
+      "toPar": "스테이블포드",
+      "strokes": null,
+      "earnings": 15305502,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T22",
+      "toPar": "스테이블포드",
+      "strokes": null,
+      "earnings": 7085880,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "54",
+      "toPar": "스테이블포드",
+      "strokes": null,
+      "earnings": 3004413,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T102",
+      "toPar": "스테이블포드",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000014M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000014M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "하나은행 인비테이셔널",
+    "venue": "남춘천CC",
+    "purse": "1,300,000,000원",
+    "start": "2026-06-18",
+    "end": "2026-06-21",
+    "winner": "장유빈",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T47",
+      "toPar": "+6",
+      "strokes": 290,
+      "earnings": 5837902,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T57",
+      "toPar": "+10",
+      "strokes": 294,
+      "earnings": 5229137,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "toPar": "+3",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+2",
+      "strokes": 144,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 147,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000015M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000015M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "KPGA 군산CC 오픈",
+    "venue": "군산 CC",
+    "purse": "1,114,090,000원",
+    "start": "2026-06-25",
+    "end": "2026-06-28",
+    "winner": "정한밀",
+    "results": [
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T19",
+      "toPar": "-5",
+      "strokes": 283,
+      "earnings": 12745189,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T32",
+      "toPar": "-2",
+      "strokes": 286,
+      "earnings": 7130176,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "CUT",
+      "toPar": "+2",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000016M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000016M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "동아회원권그룹 오픈",
+    "venue": "솔라고 CC",
+    "purse": "700,000,000원",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "winner": "최찬",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T9",
+      "toPar": "-16",
+      "strokes": 272,
+      "earnings": 15904000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T31",
+      "toPar": "-12",
+      "strokes": 276,
+      "earnings": 4690000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T54",
+      "toPar": "-8",
+      "strokes": 280,
+      "earnings": 2926000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "CUT",
+      "toPar": "-4",
+      "strokes": 140,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000020M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000020M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "제42회 신한동해오픈",
+    "venue": "잭 니클라우스 골프클럽 코리아",
+    "purse": "1,500,000,000원",
+    "start": "2026-09-10",
+    "end": "2026-09-13",
+    "winner": "Kosuke SUNAGAWA",
+    "results": [
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T12",
+      "toPar": "-10",
+      "strokes": 278,
+      "earnings": 24720000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "T17",
+      "toPar": "-9",
+      "strokes": 279,
+      "earnings": 16950000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T40",
+      "toPar": "-4",
+      "strokes": 284,
+      "earnings": 7680000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "RTD",
+      "toPar": "+3",
+      "strokes": 75,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+10",
+      "strokes": 154,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000018M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000018M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "골프존 오픈",
+    "venue": "골프존카운티 선산",
+    "purse": "1,000,000,000원",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "winner": "신상훈",
+    "results": [
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T9",
+      "toPar": "-10",
+      "strokes": 274,
+      "earnings": 20012007,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T58",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 3982389,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+2",
+      "strokes": 144,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000017M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000017M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "현대해상 최경주 인비테이셔널",
+    "venue": "페럼클럽",
+    "purse": "1,250,000,000원",
+    "start": "2026-10-01",
+    "end": "2026-10-04",
+    "winner": "왕정훈",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T8",
+      "toPar": "-2",
+      "strokes": 286,
+      "earnings": 29562500,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T23",
+      "toPar": "+2",
+      "strokes": 290,
+      "earnings": 11250000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "T59",
+      "toPar": "+11",
+      "strokes": 299,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T66",
+      "toPar": "+12",
+      "strokes": 300,
+      "earnings": 3461538,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+12",
+      "strokes": 156,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000012M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000012M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "어메이징크리 오픈",
+    "venue": "플라밍고CC",
+    "purse": "700,000,000원",
+    "start": "2026-10-08",
+    "end": "2026-10-11",
+    "winner": "이대한",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T4",
+      "toPar": "-14",
+      "strokes": 266,
+      "earnings": 30800000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T4",
+      "toPar": "-14",
+      "strokes": 266,
+      "earnings": 30800000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T38",
+      "toPar": "-7",
+      "strokes": 273,
+      "earnings": 3587500,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 140,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000019M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000019M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "더채리티클래식 2026",
+    "venue": "서원밸리 CC",
+    "purse": "1,000,000,000원",
+    "start": "2026-10-15",
+    "end": "2026-10-18",
+    "winner": "정찬민",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T5",
+      "toPar": "-13",
+      "strokes": 275,
+      "earnings": 37565287,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T7",
+      "toPar": "-12",
+      "strokes": 276,
+      "earnings": 23187740,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T34",
+      "toPar": "-6",
+      "strokes": 282,
+      "earnings": 5825632,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "T53",
+      "toPar": "-1",
+      "strokes": 287,
+      "earnings": 4218561,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000007M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000007M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "제네시스 챔피언십",
+    "venue": "우정힐스 CC",
+    "purse": "4,000,000달러",
+    "start": "2026-10-22",
+    "end": "2026-10-25",
+    "winner": "Yuto KATSURAGAWA",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "T54",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 17503200,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "T59",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 15116400,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "69",
+      "toPar": "+8",
+      "strokes": 292,
+      "earnings": 10608000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "toPar": "+3",
+      "strokes": 145,
+      "earnings": 0,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000005M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000005M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "2026 렉서스 마스터즈",
+    "venue": "클럽72CC",
+    "purse": "1,000,000,000원",
+    "start": "2026-10-29",
+    "end": "2026-11-01",
+    "winner": "배용준",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "T15",
+      "toPar": "-4",
+      "strokes": 280,
+      "earnings": 14800000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T22",
+      "toPar": "-2",
+      "strokes": 282,
+      "earnings": 9600000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "T67",
+      "toPar": "+7",
+      "strokes": 291,
+      "earnings": 2000000,
+      "currency": "KRW"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 147,
+      "earnings": 0,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000003M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000003M&type=result"
+   },
+   {
+    "source": "KPGA 공식",
+    "tour": "KPGA",
+    "name": "KPGA 투어챔피언십 in Jeju",
+    "venue": "테디밸리 골프앤리조트",
+    "purse": "1,100,000,000원",
+    "start": "2026-11-05",
+    "end": "2026-11-08",
+    "winner": "정재현 2575",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "59",
+      "toPar": "+17",
+      "strokes": 305,
+      "earnings": 4534693,
+      "currency": "KRW"
+     }
+    ],
+    "state": "post",
+    "id": "kpga-202611000002M",
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000002M&type=result"
+   }
+  ],
+  "Asian Tour": [
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-PT26",
+    "tour": "Asian Tour",
+    "name": "Philippine Golf Championship presented by Philippine Sports Commission",
+    "venue": "Wack Wack Golf & CC Philippines",
+    "purse": "US$500,000",
+    "winner": "Wooyoung Cho",
+    "start": "2026-02-05",
+    "end": "2026-02-08",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "1",
+      "toPar": "-11",
+      "strokes": 277,
+      "earnings": 90000,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "toPar": "+7",
+      "strokes": 151,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/PT26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-NZ26",
+    "tour": "Asian Tour",
+    "name": "105th New Zealand Open presented by Millbrook",
+    "venue": "Millbrook (Coronet Course) & Millbrook (Remarkables Course) & Millbrook Resort New Zealand",
+    "purse": "NZ$2,000,000",
+    "winner": "Daniel Hillier",
+    "start": "2026-02-26",
+    "end": "2026-03-01",
+    "results": [],
+    "resultUrl": "https://www.asiantour.com/tournament/NZ26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-JP26",
+    "tour": "Asian Tour",
+    "name": "International Series Japan",
+    "venue": "Caledonian Golf Club Japan",
+    "purse": "US$2,000,000",
+    "winner": "Travis Smyth",
+    "start": "2026-04-02",
+    "end": "2026-04-05",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "62",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 5900,
+      "currency": "USD"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 142,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "CUT",
+      "toPar": "E",
+      "strokes": 142,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "CUT",
+      "toPar": "+7",
+      "strokes": 149,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/JP26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-SG26",
+    "tour": "Asian Tour",
+    "name": "Singapore Open presented by The Business Times",
+    "venue": "Sentosa Golf Club, The Serapong Singapore",
+    "purse": "US$2,000,000",
+    "winner": "Jeongwoo Ham",
+    "start": "2026-04-23",
+    "end": "2026-04-26",
+    "results": [],
+    "resultUrl": "https://www.asiantour.com/tournament/SG26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-MK26",
+    "tour": "Asian Tour",
+    "name": "The 45th GS Caltex Maekyung Open Golf Championship",
+    "venue": "Namseoul Country Club Korea",
+    "purse": "KRW1,300,000,000",
+    "winner": "Minhyuk Song",
+    "start": "2026-04-30",
+    "end": "2026-05-03",
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "14",
+      "toPar": "-4",
+      "strokes": 280,
+      "earnings": 13046.55,
+      "currency": "USD"
+     },
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "31",
+      "toPar": "E",
+      "strokes": 284,
+      "earnings": 7616.36,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "44",
+      "toPar": "+2",
+      "strokes": 286,
+      "earnings": 5077.57,
+      "currency": "USD"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/MK26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-TF26",
+    "tour": "Asian Tour",
+    "name": "Taiwan Glass Taifong Open",
+    "venue": "Taifong Golf Club Chinese Taipei",
+    "purse": "US$500,000",
+    "winner": "Ian Snyman",
+    "start": "2026-05-07",
+    "end": "2026-05-10",
+    "results": [],
+    "resultUrl": "https://www.asiantour.com/tournament/TF26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-KK26",
+    "tour": "Asian Tour",
+    "name": "KOLON The 68th KOREA Open Golf Championship",
+    "venue": "Woo Jeong Hills Country Club Korea",
+    "purse": "KRW1,400,000,000",
+    "winner": "Jiho Yang",
+    "start": "2026-05-21",
+    "end": "2026-05-24",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "7",
+      "toPar": "-2",
+      "strokes": 282,
+      "earnings": 23977.43,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "10",
+      "toPar": "+1",
+      "strokes": 285,
+      "earnings": 16934.65,
+      "currency": "USD"
+     },
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 146,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "CUT",
+      "toPar": "+5",
+      "strokes": 147,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+9",
+      "strokes": 151,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/KK26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-BC26",
+    "tour": "Asian Tour",
+    "name": "am green IGPL Bharath Classic",
+    "venue": "Mazagan Beach & Golf Resort Morocco",
+    "purse": "US$500,000",
+    "winner": "Charlie Lindh",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "results": [],
+    "resultUrl": "https://www.asiantour.com/tournament/BC26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-MC26",
+    "tour": "Asian Tour",
+    "name": "International Series Morocco presented by Visit Morocco",
+    "venue": "Royal Golf Dar Es Salam (Red Course) Morocco",
+    "purse": "US$2,000,000",
+    "winner": "Taichi Kho",
+    "start": "2026-06-11",
+    "end": "2026-06-14",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "70",
+      "toPar": "+2",
+      "strokes": 294,
+      "earnings": 4100,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/MC26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-TO26",
+    "tour": "Asian Tour",
+    "name": "Yeangder Tournament Players Championship",
+    "venue": "Linkou International Golf and Country Club Chinese Taipei",
+    "purse": "US$1,200,000",
+    "winner": "Pavit Tangkamolprasert",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "results": [
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "39",
+      "toPar": "-11",
+      "strokes": 277,
+      "earnings": 7020,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/TO26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-MM26",
+    "tour": "Asian Tour",
+    "name": "Mercuries Taiwan Masters",
+    "venue": "Taiwan Golf and Country Club Chinese Taipei",
+    "purse": "US$1,200,000",
+    "winner": "Hung, Chien-yao",
+    "start": "2026-09-24",
+    "end": "2026-09-27",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "CUT",
+      "toPar": "+4",
+      "strokes": 148,
+      "earnings": 0,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "toPar": "+6",
+      "strokes": 150,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/MM26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-SJ26",
+    "tour": "Asian Tour",
+    "name": "SJM Macao Open",
+    "venue": "Macau Golf and Country Club Macao, China",
+    "purse": "US$1,000,000",
+    "winner": "Wang, Wei-hsuan",
+    "start": "2026-10-15",
+    "end": "2026-10-18",
+    "results": [
+     {
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "pos": "2",
+      "toPar": "-17",
+      "strokes": 263,
+      "earnings": 110000,
+      "currency": "USD"
+     },
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "45",
+      "toPar": "-3",
+      "strokes": 277,
+      "earnings": 4595,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/SJ26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-HK26",
+    "tour": "Asian Tour",
+    "name": "Link Hong Kong Open",
+    "venue": "Hong Kong Golf Club Hong Kong, China",
+    "purse": "US$2,000,000",
+    "winner": "John Catlin",
+    "start": "2026-10-22",
+    "end": "2026-10-25",
+    "results": [
+     {
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "pos": "WD",
+      "toPar": "-",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/HK26/2026",
+    "state": "post"
+   },
+   {
+    "source": "Asian Tour 공식",
+    "id": "at-PH26",
+    "tour": "Asian Tour",
+    "name": "Philippine Open presented by Philippine Sports Commission",
+    "venue": "The Manila Southwoods G & CC (Masters Course) Philippines",
+    "purse": "US$1,000,000",
+    "winner": "Minhyuk Song",
+    "start": "2026-11-12",
+    "end": "2026-11-15",
+    "results": [
+     {
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "pos": "18",
+      "toPar": "-4",
+      "strokes": 276,
+      "earnings": 10781.25,
+      "currency": "USD"
+     }
+    ],
+    "resultUrl": "https://www.asiantour.com/tournament/PH26/2026",
+    "state": "post"
+   }
+  ],
+  "JGTO": [
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3035",
+    "tour": "JGTO",
+    "name": "ゴルフ日本シリーズJTカップ",
+    "venue": "東京よみうりカントリークラブ （東京都）",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "winner": null,
+    "purse": "¥130,000,000",
+    "state": "pre",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3035/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3068",
+    "tour": "JGTO",
+    "name": "ISPS HANDA Japan-Australasia Championship",
+    "venue": "Royal Auckland & Grange Golf Club （海外）",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "winner": "Ｔ・スマイス",
+    "purse": "¥123,648,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3068/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3031",
+    "tour": "JGTO",
+    "name": "東建ホームメイトカップ",
+    "venue": "東建多度カントリークラブ・名古屋 （三重県）",
+    "start": "2026-04-09",
+    "end": "2026-04-12",
+    "winner": "石坂　友宏",
+    "purse": "¥130,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3031/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3046",
+    "tour": "JGTO",
+    "name": "前澤杯 MAEZAWA CUP",
+    "venue": "MZ GOLF CLUB　 （千葉県）",
+    "start": "2026-04-23",
+    "end": "2026-04-26",
+    "winner": "米澤　蓮",
+    "purse": "￥200,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3046/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3045",
+    "tour": "JGTO",
+    "name": "中日クラウンズ",
+    "venue": "名古屋ゴルフ倶楽部 和合コース （愛知県）",
+    "start": "2026-04-30",
+    "end": "2026-05-03",
+    "winner": "堀川　未来夢",
+    "purse": "¥110,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3045/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3041",
+    "tour": "JGTO",
+    "name": "関西オープンゴルフ選手権競技",
+    "venue": "茨木カンツリー倶楽部　東コース （大阪府）",
+    "start": "2026-05-14",
+    "end": "2026-05-17",
+    "winner": "藤本　佳則",
+    "purse": "¥80,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3041/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3032",
+    "tour": "JGTO",
+    "name": "日本プロゴルフ選手権大会 センコーグループカップ",
+    "venue": "蒲生ゴルフ倶楽部 （滋賀県）",
+    "start": "2026-05-21",
+    "end": "2026-05-24",
+    "winner": "細野　勇策",
+    "purse": "¥150,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3032/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3034",
+    "tour": "JGTO",
+    "name": "〜全英への道〜ミズノオープン",
+    "venue": "JFE瀬戸内海ゴルフ倶楽部 （岡山県）",
+    "start": "2026-05-28",
+    "end": "2026-05-31",
+    "winner": "Ｓ・ノリス",
+    "purse": "¥100,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3034/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3040",
+    "tour": "JGTO",
+    "name": "ＢＭＷ 日本ゴルフツアー選手権 森ビルカップ",
+    "venue": "宍戸ヒルズカントリークラブ 西コース （茨城県）",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "winner": "岩田　寛",
+    "purse": "¥150,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3040/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3039",
+    "tour": "JGTO",
+    "name": "JAPAN PLAYERS CHAMPIONSHIP by サトウ食品",
+    "venue": "西那須野カントリー倶楽部 （栃木県）",
+    "start": "2026-07-02",
+    "end": "2026-07-05",
+    "winner": "岩﨑　亜久竜",
+    "purse": "¥50,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3039/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3066",
+    "tour": "JGTO",
+    "name": "～ジャンボ尾崎追悼大会～　ISPS HANDA 夏に爆発 どれだけバーディー取れるんだトーナメント",
+    "venue": "草津カントリークラブ （群馬県）",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "winner": "平本　世中",
+    "purse": "¥100,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3066/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3033",
+    "tour": "JGTO",
+    "name": "Sansan KBCオーガスタゴルフトーナメント",
+    "venue": "芥屋ゴルフ倶楽部 （福岡県）",
+    "start": "2026-08-27",
+    "end": "2026-08-30",
+    "winner": "李　尚熹",
+    "purse": "¥100,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3033/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3037",
+    "tour": "JGTO",
+    "name": "Shinhan Donghae Open",
+    "venue": "Jack Nicklaus Golf Club （韓国）",
+    "start": "2026-09-10",
+    "end": "2026-09-13",
+    "winner": "砂川　公佑",
+    "purse": "￥160,200,000",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "pos": "T40",
+      "toPar": "-4",
+      "strokes": 284,
+      "earnings": 7680000,
+      "points": "15.750",
+      "currency": "KRW"
+     }
+    ],
+    "resultUrl": "https://www.jgto.org/tournament/3037/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3036",
+    "tour": "JGTO",
+    "name": "ANAオープンゴルフトーナメント",
+    "venue": "札幌ゴルフ倶楽部 輪厚コース （北海道）",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "winner": "内藤　寛太郎",
+    "purse": "¥100,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3036/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3047",
+    "tour": "JGTO",
+    "name": "リシャール・ミル チャリティトーナメント",
+    "venue": "朱鷺の台カントリークラブ （石川県）",
+    "start": "2026-09-24",
+    "end": "2026-09-27",
+    "winner": "大西　魁斗",
+    "purse": "¥100,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3047/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3099",
+    "tour": "JGTO",
+    "name": "ドラッグストア・コスモスカップ",
+    "venue": "グランフィールズカントリークラブ （静岡県）",
+    "start": "2026-10-01",
+    "end": "2026-10-04",
+    "winner": "岩田　寛",
+    "purse": "¥150,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3099/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3042",
+    "tour": "JGTO",
+    "name": "日本オープンゴルフ選手権競技",
+    "venue": "タラオカントリークラブ　西コース （滋賀県）",
+    "start": "2026-10-15",
+    "end": "2026-10-18",
+    "winner": "細野　勇策",
+    "purse": "¥210,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3042/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3048",
+    "tour": "JGTO",
+    "name": "フォーティネット プレーヤーズ カップ",
+    "venue": "成田ヒルズカントリークラブ （千葉県）",
+    "start": "2026-10-22",
+    "end": "2026-10-25",
+    "winner": "藤本　佳則",
+    "purse": "¥150,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3048/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3043",
+    "tour": "JGTO",
+    "name": "バンテリン東海クラシック",
+    "venue": "三好カントリー倶楽部 西コース （愛知県）",
+    "start": "2026-10-29",
+    "end": "2026-11-01",
+    "winner": "桂川　有人",
+    "purse": "¥110,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3043/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3029",
+    "tour": "JGTO",
+    "name": "ACNチャンピオンシップゴルフトーナメント",
+    "venue": "三木ゴルフ倶楽部 （兵庫県）",
+    "start": "2026-11-05",
+    "end": "2026-11-08",
+    "winner": "池田　勇太",
+    "purse": "¥120,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3029/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3038",
+    "tour": "JGTO",
+    "name": "三井住友VISA太平洋マスターズ",
+    "venue": "太平洋クラブ 御殿場コース （静岡県）",
+    "start": "2026-11-12",
+    "end": "2026-11-15",
+    "winner": "今平　周吾",
+    "purse": "￥150,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3038/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3044",
+    "tour": "JGTO",
+    "name": "ダンロップフェニックストーナメント",
+    "venue": "フェニックスカントリークラブ （宮崎県）",
+    "start": "2026-11-19",
+    "end": "2026-11-22",
+    "winner": "J・J・スポーン",
+    "purse": "¥200,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3044/leaderboard"
+   },
+   {
+    "source": "JGTO 공식",
+    "id": "jgto-3030",
+    "tour": "JGTO",
+    "name": "カシオワールドオープンゴルフトーナメント",
+    "venue": "Kochi黒潮カントリークラブ （高知県）",
+    "start": "2026-11-26",
+    "end": "2026-11-29",
+    "winner": "河本　力",
+    "purse": "¥180,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3030/leaderboard"
+   }
+  ],
+  "근대5종": [
+   {
+    "source": "공식 사이트",
+    "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+    "tour": "근대5종",
+    "name": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
+    "category": "SENIOR",
+    "start": "2026-05-17",
+    "end": "2026-05-17",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "8",
+      "toPar": "40pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "pos": "18",
+      "toPar": "30pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "pos": "28 (semi-final b)",
+      "toPar": "16pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "SEMI-FINAL B"
+     }
+    ],
+    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+   },
+   {
+    "source": "공식 사이트",
+    "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+    "tour": "근대5종",
+    "name": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
+    "category": "SENIOR",
+    "start": "2026-06-13",
+    "end": "2026-06-13",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "pos": "5",
+      "toPar": "46pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "pos": "17",
+      "toPar": "31pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "28 (semi-final a)",
+      "toPar": "16pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "SEMI-FINAL A"
+     }
+    ],
+    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+   },
+   {
+    "source": "공식 사이트",
+    "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+    "tour": "근대5종",
+    "name": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
+    "category": "SENIOR",
+    "start": "2026-06-28",
+    "end": "2026-06-28",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "pos": "6",
+      "toPar": "60pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "pos": "24 (semi-final b)",
+      "toPar": "28pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "SEMI-FINAL B"
+     },
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "26 (semi-final b)",
+      "toPar": "26pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "SEMI-FINAL B"
+     }
+    ],
+    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+   },
+   {
+    "source": "공식 사이트",
+    "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+    "tour": "근대5종",
+    "name": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
+    "category": "SENIOR",
+    "start": "2026-08-30",
+    "end": "2026-08-30",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "pos": "13",
+      "toPar": "46pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "pos": "28 (semi-final a)",
+      "toPar": "24pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "SEMI-FINAL A"
+     },
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "45 (qualifications b)",
+      "toPar": "7pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": "QUALIFICATIONS B"
+     }
+    ],
+    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+   },
+   {
+    "source": "공식 사이트",
+    "id": "uipm-asian-games-aichi-nagoya-japan-senior",
+    "tour": "근대5종",
+    "name": "Asian Games, Aichi-Nagoya, Japan",
+    "category": "SENIOR",
+    "start": "2026-09-20",
+    "end": "2026-09-20",
+    "state": "post",
+    "results": [
+     {
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "pos": "1",
+      "toPar": "60pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "pos": "2",
+      "toPar": "55pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     },
+     {
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "pos": "12",
+      "toPar": "36pt",
+      "strokes": null,
+      "earnings": 0,
+      "currency": "",
+      "phase": ""
+     }
+    ],
+    "resultUrl": "https://www.uipmworld.org/athlete/woongtae-jun"
+   }
+  ]
+ }
+}

@@ -12,23 +12,31 @@
 | `index.html`, `assets/` | 사이트 (서버 없이 동작하는 정적 페이지) |
 | `assets/config.js` | 저장소 이름, 비밀번호, 담당자 목록 |
 | `data/players.json` | 후원선수 명단 + 영문 이름(리더보드 매칭용) |
-| `data/notes.json` | To-Do · 일정 · 직접 등록 경기일정 · 메모 (팀 공유 데이터) |
-| `data/schedule.json` `results.json` `news.json` `alerts.json` | 자동 수집 데이터 (Actions가 갱신) |
-| `scripts/update.mjs` | 수집 스크립트 (`daily` / `live` / `test YYYYMMDD`) |
+| `data/notes.json` | To-Do · 일정 · 게시판(기타정보) (팀 공유 데이터) |
+| `data/season.json` | 2026 전 투어 일정 + 대회별 후원선수 순위·타수·상금 (매일 07:00) |
+| `data/season_scraped.json` `live_extra.json` | KPGA·아시안투어·JGTO·근대5종 수집 원본 / KPGA·JGTO 실시간 |
+| `data/schedule.json` `results.json` `news.json` `alerts.json` | 출전명단·실시간 성적·뉴스·알림 (Actions가 갱신) |
+| `scripts/scrape.mjs` | KPGA·아시안투어·JGTO·UIPM 공식 사이트 수집 (헤드리스 브라우저) |
+| `scripts/season.mjs` | PGA·LIV·DP월드(ESPN) 수집 + 전체 병합 |
+| `scripts/live.mjs` | KPGA·JGTO 진행 중 대회 리더보드 |
+| `scripts/update.mjs` | 실시간 성적·Top10 알림·뉴스 (`daily` / `live` / `test YYYYMMDD`) |
 | `.github/workflows/update.yml` | 자동 실행 스케줄 |
 
 ## 자동 업데이트 스케줄 (KST)
 
-- **매일 07:00** — PGA TOUR · DP World Tour 일정/출전명단, 성적, 관련뉴스
-- **일요일 00:00 ~ 월요일 10:00 매시간** — 진행 중 대회 성적 + Top10 알림
+- **매일 07:00** — KPGA · PGA TOUR · LIV · DP World Tour · 아시안투어 · JGTO · 근대5종(UIPM) 일정/성적/상금, 출전명단, 관련뉴스
+- **일요일 00:00 ~ 월요일 10:00 매시간** — 진행 중 대회 성적(PGA·DP월드·LIV·KPGA·JGTO) + Top10 알림
   (월요일 오전까지 포함한 이유: 미국 대회 최종라운드가 한국시간 월요일 새벽~오전에 끝남)
 - GitHub Actions 예약 실행은 수 분~수십 분 늦어질 수 있음
 
-### 자동 수집 범위
+### 자동 수집 범위 · 한계
 
-- 자동: **PGA TOUR, DP World Tour** (ESPN 공개 스코어보드)
-- 직접 등록: **KPGA, 아시안투어, JGTO, KGA, 근대5종(UIPM)** → 사이트 `후원선수 성적 > + 일정 직접 등록`
-  (공식 API가 공개되어 있지 않아 자동 수집 대상에서 제외. 등록한 일정은 캘린더에 자동 표시)
+- 모든 투어 자동 수집 (직접 등록 불필요)
+- **LIV · DP World Tour 개인 상금**: 공개 데이터에 없어 `미제공` 표시
+- **JGTO**: 공식 리더보드는 상금 대신 포인트만 제공 → KPGA 공동주관 대회는 KPGA 상금으로 표시
+- **KGA(손제이, 아마추어)**: KPGA 대회 출전분만 자동 반영 (KGA 아마추어 대회는 공개 결과 페이지 형식이 일정치 않음)
+- **아시안투어**: 시즌 일정·최종 성적은 매일 반영, 진행 중 실시간 성적은 미지원
+- 사이트 구조가 바뀌면 해당 투어만 이전 데이터를 유지하고 나머지는 정상 갱신
 
 ## Top10 알림 채널
 
@@ -58,6 +66,8 @@
 
 ```
 node scripts/serve.mjs          # http://localhost:8080
-node scripts/update.mjs daily   # 데이터 수동 갱신
+npm install; npx playwright install chromium   # 최초 1회
+node scripts/scrape.mjs; node scripts/season.mjs   # 시즌 전체 재수집
+node scripts/update.mjs daily   # 출전명단·실시간·뉴스 갱신
 node scripts/update.mjs test 20260409   # 과거 주간 대회로 매칭/순위 점검(저장 안 함)
 ```

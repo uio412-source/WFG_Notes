@@ -304,6 +304,9 @@ if (TEST_DATE) {
 
 // 결과: 우리 선수가 출전한 대회만 보관 (이전 기록 유지, 같은 대회는 갱신)
 const withOurs = fetched.filter((e) => e.players.length);
+// KPGA·JGTO 실시간 리더보드 (scripts/live.mjs 결과, 6시간 이내 데이터만)
+const extra = await readJson('live_extra.json', { events: [] });
+for (const e of extra.events || []) if (Date.now() - new Date(e.updated) < 6 * 3600e3) withOurs.push(e);
 const byId = new Map(results.events.map((e) => [e.id, e]));
 for (const e of withOurs) byId.set(e.id, e);
 results.events = [...byId.values()].sort((a, b) => (b.start || '').localeCompare(a.start || '')).slice(0, 80);

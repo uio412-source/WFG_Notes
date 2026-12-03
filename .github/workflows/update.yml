@@ -3,7 +3,7 @@ name: WFG data update
 on:
   schedule:
     # GitHub cron은 UTC 기준 (KST = UTC+9)
-    - cron: '0 22 * * *'      # 매일 07:00 KST → 일정·출전명단·성적·뉴스 (daily)
+    - cron: '0 22 * * *'      # 매일 07:00 KST → 전체 투어 일정·성적·상금·뉴스 (daily)
     - cron: '0 15-21 * * 6'   # 일요일 00:00~06:00 KST 매시간 (live)
     - cron: '0 23 * * 6'      # 일요일 08:00 KST (live)
     - cron: '0 * * * 0'       # 일요일 09:00 ~ 월요일 08:00 KST 매시간 (live, 미국 대회 최종라운드 포함)
@@ -25,6 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -42,7 +43,26 @@ jobs:
             echo "mode=live" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Run update
+      - name: Install headless browser
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: KPGA · Asian Tour · JGTO · 근대5종 시즌 수집 (daily)
+        if: steps.mode.outputs.mode == 'daily'
+        continue-on-error: true
+        run: node scripts/scrape.mjs
+
+      - name: PGA · LIV · DP World 시즌 수집 + 병합 (daily)
+        if: steps.mode.outputs.mode == 'daily'
+        continue-on-error: true
+        run: node scripts/season.mjs
+
+      - name: KPGA · JGTO 실시간 리더보드
+        continue-on-error: true
+        run: node scripts/live.mjs
+
+      - name: 성적 · Top10 알림 · 뉴스
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -56,7 +76,7 @@ jobs:
         run: |
           git config user.name "wfg-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/schedule.json data/results.json data/news.json data/alerts.json
+          git add data/schedule.json data/results.json data/news.json data/alerts.json data/season.json data/season_scraped.json data/live_extra.json
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: ${{ steps.mode.outputs.mode }} update $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
           for i in 1 2 3; do
