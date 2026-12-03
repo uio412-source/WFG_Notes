@@ -1,0 +1,592 @@
+{
+  "updated": "2026-12-03T05:04:53.309Z",
+  "tourEvents": [
+    {
+      "id": "pga-401811927",
+      "tour": "PGA TOUR",
+      "name": "The Sentry",
+      "start": "2026-01-08",
+      "end": "2026-01-11"
+    },
+    {
+      "id": "pga-401811928",
+      "tour": "PGA TOUR",
+      "name": "Sony Open in Hawaii",
+      "start": "2026-01-15",
+      "end": "2026-01-18"
+    },
+    {
+      "id": "pga-401811929",
+      "tour": "PGA TOUR",
+      "name": "The American Express",
+      "start": "2026-01-22",
+      "end": "2026-01-25"
+    },
+    {
+      "id": "pga-401811930",
+      "tour": "PGA TOUR",
+      "name": "Farmers Insurance Open",
+      "start": "2026-01-29",
+      "end": "2026-02-01"
+    },
+    {
+      "id": "pga-401811931",
+      "tour": "PGA TOUR",
+      "name": "WM Phoenix Open",
+      "start": "2026-02-05",
+      "end": "2026-02-08"
+    },
+    {
+      "id": "pga-401811932",
+      "tour": "PGA TOUR",
+      "name": "AT&T Pebble Beach Pro-Am",
+      "start": "2026-02-12",
+      "end": "2026-02-15"
+    },
+    {
+      "id": "pga-401811933",
+      "tour": "PGA TOUR",
+      "name": "The Genesis Invitational",
+      "start": "2026-02-19",
+      "end": "2026-02-22"
+    },
+    {
+      "id": "pga-401811934",
+      "tour": "PGA TOUR",
+      "name": "Cognizant Classic in The Palm Beaches",
+      "start": "2026-02-26",
+      "end": "2026-03-01"
+    },
+    {
+      "id": "pga-401811935",
+      "tour": "PGA TOUR",
+      "name": "Arnold Palmer Invitational pres. by Mastercard",
+      "start": "2026-03-05",
+      "end": "2026-03-08"
+    },
+    {
+      "id": "pga-401811936",
+      "tour": "PGA TOUR",
+      "name": "Puerto Rico Open",
+      "start": "2026-03-05",
+      "end": "2026-03-08"
+    },
+    {
+      "id": "pga-401811937",
+      "tour": "PGA TOUR",
+      "name": "THE PLAYERS Championship",
+      "start": "2026-03-12",
+      "end": "2026-03-15"
+    },
+    {
+      "id": "pga-401811938",
+      "tour": "PGA TOUR",
+      "name": "Valspar Championship",
+      "start": "2026-03-19",
+      "end": "2026-03-22"
+    },
+    {
+      "id": "pga-401811939",
+      "tour": "PGA TOUR",
+      "name": "Texas Children's Houston Open",
+      "start": "2026-03-26",
+      "end": "2026-03-29"
+    },
+    {
+      "id": "pga-401811940",
+      "tour": "PGA TOUR",
+      "name": "Valero Texas Open",
+      "start": "2026-04-02",
+      "end": "2026-04-05"
+    },
+    {
+      "id": "pga-401811941",
+      "tour": "PGA TOUR",
+      "name": "Masters Tournament",
+      "start": "2026-04-09",
+      "end": "2026-04-12"
+    },
+    {
+      "id": "pga-401811942",
+      "tour": "PGA TOUR",
+      "name": "RBC Heritage",
+      "start": "2026-04-16",
+      "end": "2026-04-19"
+    },
+    {
+      "id": "pga-401811943",
+      "tour": "PGA TOUR",
+      "name": "Zurich Classic of New Orleans",
+      "start": "2026-04-23",
+      "end": "2026-04-26"
+    },
+    {
+      "id": "pga-401811944",
+      "tour": "PGA TOUR",
+      "name": "Cadillac Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03"
+    },
+    {
+      "id": "pga-401811945",
+      "tour": "PGA TOUR",
+      "name": "Truist Championship",
+      "start": "2026-05-07",
+      "end": "2026-05-10"
+    },
+    {
+      "id": "pga-401811946",
+      "tour": "PGA TOUR",
+      "name": "ONEflight Myrtle Beach Classic",
+      "start": "2026-05-07",
+      "end": "2026-05-10"
+    },
+    {
+      "id": "pga-401811947",
+      "tour": "PGA TOUR",
+      "name": "PGA Championship",
+      "start": "2026-05-14",
+      "end": "2026-05-17"
+    },
+    {
+      "id": "pga-401811948",
+      "tour": "PGA TOUR",
+      "name": "THE CJ CUP Byron Nelson",
+      "start": "2026-05-21",
+      "end": "2026-05-24"
+    },
+    {
+      "id": "pga-401811949",
+      "tour": "PGA TOUR",
+      "name": "Charles Schwab Challenge",
+      "start": "2026-05-28",
+      "end": "2026-05-31"
+    },
+    {
+      "id": "pga-401811950",
+      "tour": "PGA TOUR",
+      "name": "the Memorial Tournament pres. by Workday",
+      "start": "2026-06-04",
+      "end": "2026-06-07"
+    },
+    {
+      "id": "pga-401811951",
+      "tour": "PGA TOUR",
+      "name": "RBC Canadian Open",
+      "start": "2026-06-11",
+      "end": "2026-06-14"
+    },
+    {
+      "id": "pga-401811952",
+      "tour": "PGA TOUR",
+      "name": "U.S. Open",
+      "start": "2026-06-18",
+      "end": "2026-06-21"
+    },
+    {
+      "id": "pga-401811953",
+      "tour": "PGA TOUR",
+      "name": "Travelers Championship",
+      "start": "2026-06-25",
+      "end": "2026-06-29"
+    },
+    {
+      "id": "pga-401811954",
+      "tour": "PGA TOUR",
+      "name": "John Deere Classic",
+      "start": "2026-07-02",
+      "end": "2026-07-05"
+    },
+    {
+      "id": "pga-401811955",
+      "tour": "PGA TOUR",
+      "name": "Genesis Scottish Open",
+      "start": "2026-07-09",
+      "end": "2026-07-12"
+    },
+    {
+      "id": "pga-401811956",
+      "tour": "PGA TOUR",
+      "name": "ISCO Championship",
+      "start": "2026-07-09",
+      "end": "2026-07-12"
+    },
+    {
+      "id": "pga-401811957",
+      "tour": "PGA TOUR",
+      "name": "The Open",
+      "start": "2026-07-16",
+      "end": "2026-07-19"
+    },
+    {
+      "id": "pga-401811958",
+      "tour": "PGA TOUR",
+      "name": "Corales Puntacana Championship",
+      "start": "2026-07-16",
+      "end": "2026-07-19"
+    },
+    {
+      "id": "pga-401811959",
+      "tour": "PGA TOUR",
+      "name": "3M Open",
+      "start": "2026-07-23",
+      "end": "2026-07-26"
+    },
+    {
+      "id": "pga-401811960",
+      "tour": "PGA TOUR",
+      "name": "Rocket Classic",
+      "start": "2026-07-30",
+      "end": "2026-08-02"
+    },
+    {
+      "id": "pga-401811961",
+      "tour": "PGA TOUR",
+      "name": "Wyndham Championship",
+      "start": "2026-08-06",
+      "end": "2026-08-09"
+    },
+    {
+      "id": "pga-401811962",
+      "tour": "PGA TOUR",
+      "name": "FedEx St. Jude Championship",
+      "start": "2026-08-13",
+      "end": "2026-08-16"
+    },
+    {
+      "id": "pga-401811963",
+      "tour": "PGA TOUR",
+      "name": "BMW Championship",
+      "start": "2026-08-20",
+      "end": "2026-08-23"
+    },
+    {
+      "id": "pga-401811964",
+      "tour": "PGA TOUR",
+      "name": "TOUR Championship",
+      "start": "2026-08-27",
+      "end": "2026-08-30"
+    },
+    {
+      "id": "pga-401850914",
+      "tour": "PGA TOUR",
+      "name": "Biltmore Championship Asheville",
+      "start": "2026-09-17",
+      "end": "2026-09-20"
+    },
+    {
+      "id": "pga-401824815",
+      "tour": "PGA TOUR",
+      "name": "Presidents Cup",
+      "start": "2026-09-24",
+      "end": "2026-09-27"
+    },
+    {
+      "id": "pga-401850915",
+      "tour": "PGA TOUR",
+      "name": "Bank of Utah Championship",
+      "start": "2026-10-01",
+      "end": "2026-10-04"
+    },
+    {
+      "id": "pga-401850916",
+      "tour": "PGA TOUR",
+      "name": "Baycurrent Classic",
+      "start": "2026-10-08",
+      "end": "2026-10-11"
+    },
+    {
+      "id": "pga-401850917",
+      "tour": "PGA TOUR",
+      "name": "Butterfield Bermuda Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-26"
+    },
+    {
+      "id": "pga-401850978",
+      "tour": "PGA TOUR",
+      "name": "VidantaWorld Mexico Open",
+      "start": "2026-10-29",
+      "end": "2026-11-01"
+    },
+    {
+      "id": "pga-401850979",
+      "tour": "PGA TOUR",
+      "name": "World Wide Technology Championship",
+      "start": "2026-11-05",
+      "end": "2026-11-08"
+    },
+    {
+      "id": "pga-401850980",
+      "tour": "PGA TOUR",
+      "name": "Austin Championship pres. by Compliance Solutions",
+      "start": "2026-11-12",
+      "end": "2026-11-16"
+    },
+    {
+      "id": "pga-401850981",
+      "tour": "PGA TOUR",
+      "name": "The RSM Classic",
+      "start": "2026-11-19",
+      "end": "2026-11-23"
+    },
+    {
+      "id": "pga-401850982",
+      "tour": "PGA TOUR",
+      "name": "Hero World Challenge",
+      "start": "2026-12-03",
+      "end": "2026-12-06"
+    },
+    {
+      "id": "pga-401909147",
+      "tour": "PGA TOUR",
+      "name": "PGA TOUR Q-School presented by Korn Ferry",
+      "start": "2026-12-10",
+      "end": "2026-12-13"
+    },
+    {
+      "id": "eur-401921631",
+      "tour": "DP World Tour",
+      "name": "BMW Australian PGA Championship",
+      "start": "2026-11-26",
+      "end": "2026-11-29"
+    },
+    {
+      "id": "eur-401921632",
+      "tour": "DP World Tour",
+      "name": "Capital.com Australian Open",
+      "start": "2026-12-03",
+      "end": "2026-12-06"
+    },
+    {
+      "id": "eur-401921633",
+      "tour": "DP World Tour",
+      "name": "Nedbank Golf Challenge",
+      "start": "2026-12-03",
+      "end": "2026-12-06"
+    },
+    {
+      "id": "eur-401921634",
+      "tour": "DP World Tour",
+      "name": "AfrAsia Bank Mauritius Open",
+      "start": "2026-12-10",
+      "end": "2026-12-13"
+    },
+    {
+      "id": "eur-401921635",
+      "tour": "DP World Tour",
+      "name": "Team Cup",
+      "start": "2027-01-15",
+      "end": "2027-01-17"
+    },
+    {
+      "id": "eur-401921636",
+      "tour": "DP World Tour",
+      "name": "Hero Dubai Desert Classic",
+      "start": "2027-01-21",
+      "end": "2027-01-24"
+    },
+    {
+      "id": "eur-401921637",
+      "tour": "DP World Tour",
+      "name": "Bapco Energies Bahrain Championship",
+      "start": "2027-01-28",
+      "end": "2027-01-31"
+    },
+    {
+      "id": "eur-401921638",
+      "tour": "DP World Tour",
+      "name": "Qatar Masters",
+      "start": "2027-02-03",
+      "end": "2027-02-06"
+    },
+    {
+      "id": "eur-401921639",
+      "tour": "DP World Tour",
+      "name": "Magical Kenya Open",
+      "start": "2027-02-18",
+      "end": "2027-02-21"
+    },
+    {
+      "id": "eur-401921640",
+      "tour": "DP World Tour",
+      "name": "Alfred Dunhill Championship",
+      "start": "2027-02-25",
+      "end": "2027-02-28"
+    },
+    {
+      "id": "eur-401921641",
+      "tour": "DP World Tour",
+      "name": "Investec SA Open Championship",
+      "start": "2027-03-04",
+      "end": "2027-03-07"
+    },
+    {
+      "id": "eur-401921642",
+      "tour": "DP World Tour",
+      "name": "Joburg Open",
+      "start": "2027-03-11",
+      "end": "2027-03-14"
+    },
+    {
+      "id": "eur-401921643",
+      "tour": "DP World Tour",
+      "name": "China Classic",
+      "start": "2027-03-25",
+      "end": "2027-03-28"
+    },
+    {
+      "id": "eur-401921644",
+      "tour": "DP World Tour",
+      "name": "Deutsche Bank Singapore Open",
+      "start": "2027-04-15",
+      "end": "2027-04-18"
+    },
+    {
+      "id": "eur-401921645",
+      "tour": "DP World Tour",
+      "name": "Volvo China Open",
+      "start": "2027-04-22",
+      "end": "2027-04-25"
+    },
+    {
+      "id": "eur-401921646",
+      "tour": "DP World Tour",
+      "name": "Turkish Airlines Open",
+      "start": "2027-04-29",
+      "end": "2027-05-02"
+    },
+    {
+      "id": "eur-401921648",
+      "tour": "DP World Tour",
+      "name": "Estrella Damm Catalunya Championship",
+      "start": "2027-05-06",
+      "end": "2027-05-09"
+    },
+    {
+      "id": "eur-401921649",
+      "tour": "DP World Tour",
+      "name": "Open de Portugal | Cascais - Lisboa",
+      "start": "2027-05-13",
+      "end": "2027-05-16"
+    },
+    {
+      "id": "eur-401921650",
+      "tour": "DP World Tour",
+      "name": "BMW International Open",
+      "start": "2027-05-27",
+      "end": "2027-05-30"
+    },
+    {
+      "id": "eur-401921651",
+      "tour": "DP World Tour",
+      "name": "Soudal Open",
+      "start": "2027-06-03",
+      "end": "2027-06-06"
+    },
+    {
+      "id": "eur-401921652",
+      "tour": "DP World Tour",
+      "name": "KLM Open",
+      "start": "2027-06-10",
+      "end": "2027-06-13"
+    },
+    {
+      "id": "eur-401921653",
+      "tour": "DP World Tour",
+      "name": "DS Automobiles 84° Open d'Italia",
+      "start": "2027-06-24",
+      "end": "2027-06-27"
+    },
+    {
+      "id": "eur-401921654",
+      "tour": "DP World Tour",
+      "name": "Amgen Irish Open",
+      "start": "2027-07-01",
+      "end": "2027-07-04"
+    },
+    {
+      "id": "eur-401921655",
+      "tour": "DP World Tour",
+      "name": "Husqvarna British Masters hosted by Sir Nick Faldo",
+      "start": "2027-08-19",
+      "end": "2027-08-22"
+    },
+    {
+      "id": "eur-401921656",
+      "tour": "DP World Tour",
+      "name": "Omega European Masters",
+      "start": "2027-09-02",
+      "end": "2027-09-05"
+    },
+    {
+      "id": "eur-401921657",
+      "tour": "DP World Tour",
+      "name": "FedEx Open de France",
+      "start": "2027-09-09",
+      "end": "2027-09-12"
+    },
+    {
+      "id": "eur-401921659",
+      "tour": "DP World Tour",
+      "name": "BMW PGA Championship",
+      "start": "2027-09-23",
+      "end": "2027-09-26"
+    },
+    {
+      "id": "eur-401921660",
+      "tour": "DP World Tour",
+      "name": "Alfred Dunhill Links Championship",
+      "start": "2027-09-30",
+      "end": "2027-10-03"
+    },
+    {
+      "id": "eur-401921661",
+      "tour": "DP World Tour",
+      "name": "Open de España pres. by Madrid",
+      "start": "2027-10-07",
+      "end": "2027-10-10"
+    },
+    {
+      "id": "eur-401921662",
+      "tour": "DP World Tour",
+      "name": "DP World India Championship",
+      "start": "2027-10-14",
+      "end": "2027-10-17"
+    },
+    {
+      "id": "eur-401921665",
+      "tour": "DP World Tour",
+      "name": "Hong Kong Open",
+      "start": "2027-10-21",
+      "end": "2027-10-24"
+    },
+    {
+      "id": "eur-401921667",
+      "tour": "DP World Tour",
+      "name": "Abu Dhabi Championship",
+      "start": "2027-11-04",
+      "end": "2027-11-07"
+    },
+    {
+      "id": "eur-401921668",
+      "tour": "DP World Tour",
+      "name": "DP World Tour Championship",
+      "start": "2027-11-11",
+      "end": "2027-11-14"
+    }
+  ],
+  "entries": [
+    {
+      "id": "eur-401921632:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Capital.com Australian Open",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "eventId": "eur-401921632",
+      "source": "auto"
+    }
+  ]
+}

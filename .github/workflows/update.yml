@@ -1,0 +1,66 @@
+name: WFG data update
+
+on:
+  schedule:
+    # GitHub cron은 UTC 기준 (KST = UTC+9)
+    - cron: '0 22 * * *'      # 매일 07:00 KST → 일정·출전명단·성적·뉴스 (daily)
+    - cron: '0 15-21 * * 6'   # 일요일 00:00~06:00 KST 매시간 (live)
+    - cron: '0 23 * * 6'      # 일요일 08:00 KST (live)
+    - cron: '0 * * * 0'       # 일요일 09:00 ~ 월요일 08:00 KST 매시간 (live, 미국 대회 최종라운드 포함)
+    - cron: '0 0-1 * * 1'     # 월요일 09:00~10:00 KST (live)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'daily 또는 live'
+        default: 'daily'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: wfg-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Pick mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 22 * * *" ]; then
+            echo "mode=daily" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=live" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run update
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: node scripts/update.mjs ${{ steps.mode.outputs.mode }}
+
+      - name: Commit data
+        run: |
+          git config user.name "wfg-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/schedule.json data/results.json data/news.json data/alerts.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: ${{ steps.mode.outputs.mode }} update $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+          for i in 1 2 3; do
+            git pull --rebase origin ${{ github.ref_name }} && git push && exit 0
+            sleep 5
+          done
+          exit 1

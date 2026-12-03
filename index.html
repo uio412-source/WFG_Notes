@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>WFG_Notes</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- 로그인 -->
+  <div id="login" class="login">
+    <form id="loginForm" class="login-card" autocomplete="off">
+      <div class="logo">WFG<span>_Notes</span></div>
+      <p class="muted">접속 비밀번호를 입력하세요</p>
+      <input id="pw" type="password" inputmode="numeric" placeholder="비밀번호" autofocus>
+      <button type="submit" class="btn primary block">입장</button>
+      <p id="loginErr" class="err"></p>
+    </form>
+  </div>
+
+  <div id="app" class="hidden">
+    <header class="top">
+      <div class="brand">WFG<span>_Notes</span></div>
+      <nav id="nav">
+        <button data-view="cal" class="active">캘린더</button>
+        <button data-view="todo">To-Do-List</button>
+        <button data-view="players">후원선수 성적</button>
+        <button data-view="news">관련뉴스</button>
+        <button data-view="info">기타정보</button>
+      </nav>
+      <div class="top-right">
+        <span id="syncBadge" class="badge"></span>
+        <button id="logoutBtn" class="btn ghost sm" title="로그아웃">⎋</button>
+      </div>
+    </header>
+    <div id="alertBar" class="alert-bar hidden"></div>
+    <main>
+      <section id="view-cal" class="view"></section>
+      <section id="view-todo" class="view hidden"></section>
+      <section id="view-players" class="view hidden"></section>
+      <section id="view-news" class="view hidden"></section>
+      <section id="view-info" class="view hidden"></section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-x" data-close>×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-03T05:09:54.030Z",
+  "events": [
+    {
+      "id": "eur-401921632",
+      "league": "eur",
+      "tour": "DP World Tour",
+      "name": "Capital.com Australian Open",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "state": "pre",
+      "detail": "Scheduled",
+      "round": 0,
+      "fieldSize": 156,
+      "leaders": [
+        {
+          "name": "Peter Lonard",
+          "total": "E"
+        },
+        {
+          "name": "Marc Warren",
+          "total": "E"
+        },
+        {
+          "name": "Stephen Allan",
+          "total": "E"
+        },
+        {
+          "name": "Daniel Gale",
+          "total": "E"
+        },
+        {
+          "name": "Jannik De Bruyn",
+          "total": "E"
+        }
+      ],
+      "players": [
+        {
+          "playerId": "lee-junghwan",
+          "name": "이정환",
+          "espnName": "Junghwan Lee",
+          "position": null,
+          "positionText": "-",
+          "total": "E",
+          "today": "-",
+          "thru": "-",
+          "rounds": [],
+          "top10": false
+        }
+      ],
+      "updated": "2026-12-03T05:09:54.030Z"
+    }
+  ]
+}
