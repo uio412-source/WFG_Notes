@@ -1054,6 +1054,28 @@
       "earningsClass": "qualifier",
       "earningsStatus": "official",
       "sourceUrl": "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions"
+     },
+     {
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "pos": "CUT",
+      "resultDetail": "2라운드 탈락",
+      "toPar": "+1",
+      "strokes": 71,
+      "scoreScope": "exemptRound2OnlyAfterReset",
+      "earnings": null,
+      "currency": "USD",
+      "earningsClass": "qualifier",
+      "earningsStatus": "mediaCorroborated",
+      "reportedEarnings": 10000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated",
+      "auditSources": [
+       "https://www.livgolf.com/news/field-confirmed-liv-golf-promotions-2026-black-diamond-ranch-florida",
+       "https://www.livgolf.com/news/liv-golf-promotions-22-players-advance-to-compete-for-3-wild-card-spots-2026",
+       "https://thegolfnewsnet.com/golfnewsnetteam/2026/01/11/2026-liv-golf-promotions-final-results-prize-money-payout-leaderboard-and-how-much-each-golfer-won-140059/",
+       "https://golfdigestme.com/heres-the-prize-money-breakdown-for-each-golfer-at-the-2026-liv-golf-promotions/"
+      ]
      }
     ]
    },
@@ -1074,10 +1096,15 @@
       "strokes": 273,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.golfmonthly.com/news/liv-golf-riyadh-prize-money-payout-2026",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-riyadh-saudi-arabia"
+      ],
+      "reportedEarnings": 311250,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1103,10 +1130,15 @@
       "strokes": 282,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.si.com/golf/liv-golf-adelaide-final-payouts-prize-money-australia",
+       "https://sports.yahoo.com/articles/2026-liv-golf-adelaide-prize-064748097.html"
+      ],
+      "reportedEarnings": 137500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1132,10 +1164,15 @@
       "strokes": 269,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.si.com/golf/2026-liv-golf-hong-kong-final-payouts-prize-money",
+       "https://www.golfmonthly.com/news/liv-golf-hong-kong-prize-money-payout-2026"
+      ],
+      "reportedEarnings": 235000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1168,7 +1205,8 @@
       "auditSources": [
        "https://www.livgolf.com/news/bryson-dechambeau-wins-playoff-aramco-liv-golf-singapore-4aces-gc-top-team-2026",
        "https://www.si.com/golf/liv-golf-singapore-final-payouts-prize-money-results",
-       "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026"
+       "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026",
+       "https://www.golfcanada.ca/articles/richard-t-lee-falls-in-playoff-after-late-charge-at-liv-golf-singapore/"
       ]
      }
     ],
@@ -1195,10 +1233,15 @@
       "strokes": 272,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.si.com/golf/liv-golf-south-africa-final-payouts-prize-money-winnings",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-south-africa"
+      ],
+      "reportedEarnings": 153750,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1224,10 +1267,15 @@
       "strokes": 276,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.si.com/golf/2026-liv-golf-mexico-city-final-payouts-prize-money-winnings",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-mexico-city"
+      ],
+      "reportedEarnings": 292500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1253,10 +1301,15 @@
       "strokes": 282,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.si.com/golf/2026-liv-golf-virginia-final-payouts-winnings-prize-money",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-virginia"
+      ],
+      "reportedEarnings": 160000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1282,10 +1335,15 @@
       "strokes": 282,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-korea-event",
+       "https://sports.yahoo.com/articles/2026-liv-golf-korea-prize-134518826.html"
+      ],
+      "reportedEarnings": 129875,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1311,10 +1369,15 @@
       "strokes": 288,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-2026-liv-golf-andalucia-valderrama",
+       "https://sports.yahoo.com/articles/2026-liv-golf-andalucia-prize-161621279.html"
+      ],
+      "reportedEarnings": 177500,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1392,10 +1455,15 @@
       "strokes": 281,
       "earnings": null,
       "currency": "USD",
-      "earningsStatus": "unverified",
+      "earningsStatus": "mediaCorroborated",
       "auditSources": [
-       "https://www.livgolf.com/players/richard-t-lee"
-      ]
+       "https://www.livgolf.com/players/richard-t-lee",
+       "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-new-york",
+       "https://www.foxsports.com/golf/richard-t-lee-player-results?category=standard&groupId=12&season=2026"
+      ],
+      "reportedEarnings": 360000,
+      "reportedCurrency": "USD",
+      "earningsSourceStatus": "mediaCorroborated"
      }
     ],
     "source": "ESPN",
@@ -1428,7 +1496,8 @@
       "auditSources": [
        "https://www.livgolf.com/players/richard-t-lee",
        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-indianapolis",
-       "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html"
+       "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html",
+       "https://www.livgolf.com/news/liv-golf-indianapolis-2026-results-final-recap"
       ]
      }
     ],
@@ -1494,15 +1563,26 @@
       "earnings": 18562.05,
       "currency": "EUR",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-dubai-invitational/"
-      ]
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-dubai-invitational/",
+       "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026105/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ],
+      "earningsClass": "tourEquivalent"
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822677",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results",
     "noPrize": true,
     "venue": "Dubai Creek Resort",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 2750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026105/Round/4"
+    ]
    },
    {
     "id": "eur-401822678",
@@ -1520,14 +1600,27 @@
       "toPar": "+6",
       "strokes": 150,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026106/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822678",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results",
     "noPrize": true,
     "venue": "Emirates Golf Club",
-    "purse": 9000000
+    "purse": 9000000,
+    "purseCurrency": "USD",
+    "purseAmount": 9000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026106/Round/4"
+    ]
    },
    {
     "id": "eur-401822681",
@@ -1547,15 +1640,26 @@
       "earnings": 6345.74,
       "currency": "EUR",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-bapco-energies-bahrain-championship/"
-      ]
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-bapco-energies-bahrain-championship/",
+       "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026107/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ],
+      "earningsClass": "tourEquivalent"
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822681",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results",
     "noPrize": true,
     "venue": "Royal GC",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 2750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026107/Round/4"
+    ]
    },
    {
     "id": "eur-401822682",
@@ -1575,15 +1679,26 @@
       "earnings": 10256.43,
       "currency": "EUR",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-2026-qatar-masters/"
-      ]
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-2026-qatar-masters/",
+       "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026145/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ],
+      "earningsClass": "tourEquivalent"
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822682",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results",
     "noPrize": true,
     "venue": "Doha GC",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 2750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026145/Round/4"
+    ]
    },
    {
     "id": "eur-401822684",
@@ -1646,14 +1761,27 @@
       "toPar": "+1",
       "strokes": 145,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026112/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822687",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results",
     "noPrize": true,
     "venue": "Mission Hills Resort Haikou (Blackstone Course)",
-    "purse": 2550000
+    "purse": 2550000,
+    "purseCurrency": "USD",
+    "purseAmount": 2550000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026112/Round/4"
+    ]
    },
    {
     "id": "eur-401822688",
@@ -1673,15 +1801,26 @@
       "earnings": 22327.63,
       "currency": "EUR",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-2026-hero-indian-open/"
-      ]
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-2026-hero-indian-open/",
+       "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026113/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ],
+      "earningsClass": "tourEquivalent"
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822688",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results",
     "noPrize": true,
     "venue": "DLF Golf and Country Club",
-    "purse": 2550000
+    "purse": 2550000,
+    "purseCurrency": "USD",
+    "purseAmount": 2550000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026113/Round/4"
+    ]
    },
    {
     "id": "eur-401822689",
@@ -1729,14 +1868,27 @@
       "toPar": "E",
       "strokes": 144,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026117/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822691",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results",
     "noPrize": true,
     "venue": "Real Club de Golf El Prat",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 2750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026117/Round/4"
+    ]
    },
    {
     "id": "eur-401822692",
@@ -1769,14 +1921,27 @@
       "toPar": "+1",
       "strokes": 141,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026120/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822693",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results",
     "noPrize": true,
     "venue": "Golfclub Kitzbühel-Schwarzsee-Reith",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 2750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026120/Round/4"
+    ]
    },
    {
     "id": "eur-401822694",
@@ -1809,14 +1974,27 @@
       "toPar": "E",
       "strokes": 142,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026123/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822695",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results",
     "noPrize": true,
     "venue": "Circolo Golf Torino",
-    "purse": 3000000
+    "purse": 3000000,
+    "purseCurrency": "USD",
+    "purseAmount": 3000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026123/Round/4"
+    ]
    },
    {
     "id": "eur-401822696",
@@ -1834,14 +2012,27 @@
       "toPar": "-1",
       "strokes": 143,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026124/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822696",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results",
     "noPrize": true,
     "venue": "Golfclub München Eichenried",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 3000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026124/Round/4"
+    ]
    },
    {
     "id": "eur-401822697",
@@ -1859,14 +2050,27 @@
       "toPar": "+4",
       "strokes": 148,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026131/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822697",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results",
     "noPrize": true,
     "venue": "Great Northern",
-    "purse": 2750000
+    "purse": 2750000,
+    "purseCurrency": "USD",
+    "purseAmount": 3000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026131/Round/4"
+    ]
    },
    {
     "id": "eur-401822698",
@@ -1883,15 +2087,28 @@
       "pos": "67",
       "toPar": "+12",
       "strokes": 300,
-      "earnings": null,
-      "currency": "USD"
+      "earnings": 5898.06,
+      "currency": "EUR",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026132/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822698",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results",
     "noPrize": true,
     "venue": "Trump International Golf Links",
-    "purse": 3000000
+    "purse": 3000000,
+    "purseCurrency": "USD",
+    "purseAmount": 3000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026132/Round/4"
+    ]
    },
    {
     "id": "eur-401822699",
@@ -1909,14 +2126,27 @@
       "toPar": "+6",
       "strokes": 150,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026133/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822699",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results",
     "noPrize": true,
     "venue": "The Belfry",
-    "purse": 3500000
+    "purse": 3500000,
+    "purseCurrency": "USD",
+    "purseAmount": 3500000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026133/Round/4"
+    ]
    },
    {
     "id": "eur-401822700",
@@ -1934,14 +2164,27 @@
       "toPar": "E",
       "strokes": 140,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026134/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822700",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results",
     "noPrize": true,
     "venue": "Crans-sur-Sierre Golf Club",
-    "purse": 3250000
+    "purse": 3250000,
+    "purseCurrency": "USD",
+    "purseAmount": 3750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026134/Round/4"
+    ]
    },
    {
     "id": "eur-401822701",
@@ -1959,14 +2202,27 @@
       "toPar": "+5",
       "strokes": 145,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026135/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822701",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results",
     "noPrize": true,
     "venue": "Trump International Golf Links & Hotel",
-    "purse": 6000000
+    "purse": 6000000,
+    "purseCurrency": "USD",
+    "purseAmount": 6000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026135/Round/4"
+    ]
    },
    {
     "id": "eur-401822702",
@@ -1983,15 +2239,32 @@
       "pos": "T68",
       "toPar": "-3",
       "strokes": 285,
-      "earnings": null,
-      "currency": "USD"
+      "earnings": 18450,
+      "currency": "USD",
+      "earningsClass": "native",
+      "officialMoney": 16072.85,
+      "officialMoneyCurrency": "EUR",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026136/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/what-is-the-breakdown-for-race-to-dubai-points-and-prize-fund-at-the-bmw-pga-championship/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822702",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results",
     "noPrize": true,
     "venue": "Wentworth Golf Club",
-    "purse": 9000000
+    "purse": 9000000,
+    "purseCurrency": "USD",
+    "purseAmount": 9000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026136/Round/4"
+    ]
    },
    {
     "id": "eur-401822703",
@@ -2008,15 +2281,28 @@
       "pos": "T56",
       "toPar": "-2",
       "strokes": 282,
-      "earnings": null,
-      "currency": "USD"
+      "earnings": 10384.43,
+      "currency": "EUR",
+      "earningsClass": "tourEquivalent",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026137/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822703",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results",
     "noPrize": true,
     "venue": "Le Golf National",
-    "purse": 3250000
+    "purse": 3250000,
+    "purseCurrency": "USD",
+    "purseAmount": 3750000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026137/Round/4"
+    ]
    },
    {
     "id": "eur-401822704",
@@ -2064,14 +2350,27 @@
       "toPar": "+4",
       "strokes": 148,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026140/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822706",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results",
     "noPrize": true,
     "venue": "Delhi GC",
-    "purse": 4000000
+    "purse": 4000000,
+    "purseCurrency": "USD",
+    "purseAmount": 4000000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026140/Round/4"
+    ]
    },
    {
     "id": "eur-401822707",
@@ -2092,7 +2391,11 @@
       "currency": "EUR",
       "earningsClass": "tourEquivalent",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/",
+       "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+       "https://www.europeantour.com/api/v1/players/42694/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
       ]
      },
      {
@@ -2105,7 +2408,11 @@
       "currency": "EUR",
       "earningsClass": "tourEquivalent",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/",
+       "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+       "https://www.europeantour.com/api/v1/players/101814/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
       ]
      },
      {
@@ -2118,7 +2425,11 @@
       "currency": "EUR",
       "earningsClass": "tourEquivalent",
       "auditSources": [
-       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+       "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/",
+       "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+       "https://www.europeantour.com/api/v1/players/40987/results/2026/",
+       "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
       ]
      },
      {
@@ -2128,7 +2439,14 @@
       "toPar": "+3",
       "strokes": 145,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
      },
      {
       "playerId": "moon-donghyun",
@@ -2137,18 +2455,29 @@
       "toPar": "+4",
       "strokes": 146,
       "earnings": 0,
-      "currency": "USD"
+      "currency": "USD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+       "https://www.europeantour.com/api/v1/players/110489/results/2026/"
+      ]
      }
     ],
-    "source": "ESPN",
-    "resultUrl": "https://www.espn.com/golf/leaderboard/_/tournamentId/401822707",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
     "noPrize": true,
     "venue": "Woo Jeong Hills Country Club",
     "purse": 4000000,
     "canonicalEventId": "2026-genesis-championship",
     "auditSources": [
-     "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
-    ]
+     "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/",
+     "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4"
+    ],
+    "purseCurrency": "USD",
+    "purseAmount": 4000000
    },
    {
     "id": "eur-401822708",
@@ -2179,6 +2508,41 @@
     "noPrize": true,
     "venue": "Jumeirah Golf Estates (Earth Course)",
     "purse": 10000000
+   },
+   {
+    "id": "dpwt-2027100",
+    "name": "BMW Australian PGA Championship",
+    "tour": "DP World Tour",
+    "start": "2026-11-26",
+    "end": "2026-11-29",
+    "state": "post",
+    "source": "DP World Tour 공식",
+    "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+    "venue": "The Lakes GC, Sydney, Australia",
+    "purseCurrency": "AUD",
+    "purseAmount": 2500000,
+    "auditSources": [
+     "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+     "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2027100/Round/4"
+    ],
+    "results": [
+     {
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "pos": "CUT",
+      "strokes": 146,
+      "toPar": "+2",
+      "earnings": 0,
+      "currency": "AUD",
+      "earningsClass": "confirmedZero",
+      "earningsStatus": "official",
+      "auditSources": [
+       "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+       "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2027100/Round/4",
+       "https://www.europeantour.com/api/v1/players/39251/results/2027/"
+      ]
+     }
+    ]
    }
   ],
   "KPGA": [
@@ -4416,6 +4780,369 @@
       ]
      }
     ]
+   }
+  ],
+  "KPGA 2부": [
+   {
+    "id": "kpga-202612000023M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 챌린지투어 1회 대회",
+    "start": "2026-03-24",
+    "end": "2026-03-25",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "박정훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000023M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000024M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 챌린지투어 2회 대회",
+    "start": "2026-03-26",
+    "end": "2026-03-27",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "정재현 2575",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000024M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000025M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 챌린지투어 3회 대회",
+    "start": "2026-04-07",
+    "end": "2026-04-08",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "권성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000025M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000026M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 챌린지투어 4회 대회",
+    "start": "2026-04-09",
+    "end": "2026-04-10",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "고유승",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000026M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000027M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 챌린지투어 5회 대회",
+    "start": "2026-04-16",
+    "end": "2026-04-17",
+    "state": "post",
+    "venue": "플라밍고CC",
+    "purse": "100,000,000원",
+    "winner": "이승형",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000027M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000028M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 6회 대회",
+    "start": "2026-05-19",
+    "end": "2026-05-20",
+    "state": "post",
+    "venue": "김천포도CC",
+    "purse": "100,000,000원",
+    "winner": "안승주",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000028M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000029M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 7회 대회",
+    "start": "2026-05-21",
+    "end": "2026-05-22",
+    "state": "post",
+    "venue": "김천포도CC",
+    "purse": "100,000,000원",
+    "winner": "이민규",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000029M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000030M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 8회 대회",
+    "start": "2026-06-16",
+    "end": "2026-06-17",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000030M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000031M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 9회 대회",
+    "start": "2026-06-18",
+    "end": "2026-06-19",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "100,000,000원",
+    "winner": "허성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000031M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000032M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 10회 대회",
+    "start": "2026-06-25",
+    "end": "2026-06-26",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "정재훈",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천(아마)",
+      "pos": "T30",
+      "toPar": "-3",
+      "strokes": 139,
+      "earnings": 0,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "earningsClass": "amateurNotApplicable",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000032M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000032M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000033M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 11회 대회",
+    "start": "2026-07-13",
+    "end": "2026-07-14",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "이승찬",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000033M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000034M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 12회 대회",
+    "start": "2026-07-15",
+    "end": "2026-07-16",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000034M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000035M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 13회 대회",
+    "start": "2026-07-28",
+    "end": "2026-07-29",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "변진재",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000035M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000036M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 14회 대회",
+    "start": "2026-07-30",
+    "end": "2026-07-31",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "Kevin CHUN",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000036M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000037M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 15회 대회",
+    "start": "2026-08-06",
+    "end": "2026-08-07",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "이민규",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T2",
+      "toPar": "-13",
+      "strokes": 129,
+      "earnings": 8000000,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000037M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000037M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000038M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 16회 대회",
+    "start": "2026-09-01",
+    "end": "2026-09-02",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "윤경식",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T24",
+      "toPar": "-5",
+      "strokes": 137,
+      "earnings": 806666,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000038M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000038M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000039M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 17회 대회",
+    "start": "2026-09-03",
+    "end": "2026-09-04",
+    "state": "post",
+    "venue": "솔라고 CC",
+    "purse": "100,000,000원",
+    "winner": "김연섭",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "T7",
+      "toPar": "-7",
+      "strokes": 135,
+      "earnings": 2892728,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000039M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000039M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000040M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 18회 대회",
+    "start": "2026-09-14",
+    "end": "2026-09-15",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "이승찬",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000040M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000041M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 19회 대회",
+    "start": "2026-09-16",
+    "end": "2026-09-17",
+    "state": "post",
+    "venue": "군산 CC",
+    "purse": "100,000,000원",
+    "winner": "권성훈",
+    "results": [],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000041M&type=result",
+    "davidResultsVerified": true
+   },
+   {
+    "id": "kpga-202612000042M",
+    "tour": "KPGA 2부",
+    "source": "KPGA 공식",
+    "name": "2026 KPGA 데이비드골프 투어 20회 대회",
+    "start": "2026-09-28",
+    "end": "2026-09-30",
+    "state": "post",
+    "venue": "솔라시도",
+    "purse": "200,000,000원",
+    "winner": "안해천",
+    "results": [
+     {
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "pos": "1",
+      "toPar": "-19",
+      "strokes": 197,
+      "earnings": 40000000,
+      "currency": "KRW",
+      "earningsStatus": "official",
+      "sourceUrl": "https://api.kpga.co.kr/game/player/prizePoint?gameId=202612000042M"
+     }
+    ],
+    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?tourId=12&year=2026&gameId=202612000042M&type=result",
+    "davidResultsVerified": true
    }
   ]
  }
