@@ -324,7 +324,7 @@
     const from = S.listRange === 'month' ? ds(m) : S.listRange === 'upcoming' ? today() : `${m.getFullYear()}-01-01`;
     const to = S.listRange === 'month' ? ds(new Date(m.getFullYear(), m.getMonth() + 1, 0)) : `${m.getFullYear()}-12-31`;
     const items = calendarItems().filter((it) => (it.end || it.start) >= from && it.start <= to)
-      .sort((a, b) => a.start.localeCompare(b.start) || (a.kind === 'player' ? -1 : 1));
+      .sort((a, b) => b.start.localeCompare(a.start) || (b.end || '').localeCompare(a.end || '') || (a.kind === 'player' ? -1 : 1)); // 최근 경기순(내림차순)
     let lastMonth = '';
     const rows = items.map((it, idx) => {
       const mon = it.start.slice(0, 7);
