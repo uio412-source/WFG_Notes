@@ -216,6 +216,8 @@ h3.sec { font-size: 15px; margin: 0 0 8px; }
 .sumtable .top10-money { border-left: 1px solid var(--line); }
 .sumtable td.top10-money { font-weight: 750; }
 .sum-payout-note { margin: 7px 3px 0; line-height: 1.45; }
+.fx-rate { display: block; margin-top: 2px; font-weight: 400; }
+.fx-detail b { color: var(--green); }
 .sumtable td.go { color: var(--muted); font-size: 18px; width: 20px; }
 .sumtable tr.click:hover td { background: var(--sky); }
 .sumtable tr.total td { background: #fafbfc; border-top: 2px solid var(--line); }
@@ -334,7 +336,11 @@ nav button .sm { display: none; }
   .stable td:nth-child(5) { grid-area: p; }
   .stable td:nth-child(6) { grid-area: s; }
   .stable td:nth-child(7) { grid-area: m; text-align: right; font-weight: 600; color: var(--green); }
-  .stable td:nth-child(8) { display: none; }
+  .stable .season-go { display: none; }
+  .stable tr:has(.fx-detail:not(:empty)) { grid-template-areas: "b d p" "e e e" "n s m" "fx fx fx"; }
+  .ptable tr:has(.fx-detail:not(:empty)) { grid-template-areas: "b d p" "e e e" "s s m" "fx fx fx"; }
+  .m-cards td.fx-detail { grid-area: fx; text-align: right; }
+  .fx-detail b::before { content: "원화 "; font-weight: 400; }
 
   /* 선수별 성적(팝업): [투어|기간|순위] / 대회 / [타수|상금] */
   .ptable tr { grid-template-columns: auto 1fr auto; grid-template-areas: "b d p" "e e e" "s s m"; }

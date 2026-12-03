@@ -1,0 +1,680 @@
+{
+  "year": 2026,
+  "events": [
+    {
+      "id": "eur-401822677",
+      "patch": {
+        "start": "2026-01-15",
+        "end": "2026-01-18",
+        "purseCurrency": "USD",
+        "purseAmount": 2750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026105/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822678",
+      "patch": {
+        "start": "2026-01-22",
+        "end": "2026-01-25",
+        "purseCurrency": "USD",
+        "purseAmount": 9000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026106/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822681",
+      "patch": {
+        "start": "2026-01-29",
+        "end": "2026-02-01",
+        "purseCurrency": "USD",
+        "purseAmount": 2750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026107/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822682",
+      "patch": {
+        "start": "2026-02-05",
+        "end": "2026-02-08",
+        "purseCurrency": "USD",
+        "purseAmount": 2750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026145/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822687",
+      "patch": {
+        "start": "2026-03-19",
+        "end": "2026-03-22",
+        "purseCurrency": "USD",
+        "purseAmount": 2550000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026112/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822688",
+      "patch": {
+        "start": "2026-03-26",
+        "end": "2026-03-29",
+        "purseCurrency": "USD",
+        "purseAmount": 2550000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026113/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822691",
+      "patch": {
+        "start": "2026-05-07",
+        "end": "2026-05-10",
+        "purseCurrency": "USD",
+        "purseAmount": 2750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026117/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822693",
+      "patch": {
+        "start": "2026-05-28",
+        "end": "2026-05-31",
+        "purseCurrency": "USD",
+        "purseAmount": 2750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026120/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822695",
+      "patch": {
+        "start": "2026-06-25",
+        "end": "2026-06-28",
+        "purseCurrency": "USD",
+        "purseAmount": 3000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026123/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822696",
+      "patch": {
+        "start": "2026-07-02",
+        "end": "2026-07-05",
+        "purseCurrency": "USD",
+        "purseAmount": 3000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026124/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822697",
+      "patch": {
+        "start": "2026-08-13",
+        "end": "2026-08-16",
+        "purseCurrency": "USD",
+        "purseAmount": 3000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026131/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822698",
+      "patch": {
+        "start": "2026-08-20",
+        "end": "2026-08-23",
+        "purseCurrency": "USD",
+        "purseAmount": 3000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026132/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822699",
+      "patch": {
+        "start": "2026-08-27",
+        "end": "2026-08-30",
+        "purseCurrency": "USD",
+        "purseAmount": 3500000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026133/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822700",
+      "patch": {
+        "start": "2026-09-03",
+        "end": "2026-09-06",
+        "purseCurrency": "USD",
+        "purseAmount": 3750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026134/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822701",
+      "patch": {
+        "start": "2026-09-10",
+        "end": "2026-09-13",
+        "purseCurrency": "USD",
+        "purseAmount": 6000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026135/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822702",
+      "patch": {
+        "start": "2026-09-17",
+        "end": "2026-09-20",
+        "purseCurrency": "USD",
+        "purseAmount": 9000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026136/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822703",
+      "patch": {
+        "start": "2026-09-24",
+        "end": "2026-09-27",
+        "purseCurrency": "USD",
+        "purseAmount": 3750000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026137/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822706",
+      "patch": {
+        "start": "2026-10-15",
+        "end": "2026-10-18",
+        "purseCurrency": "USD",
+        "purseAmount": 4000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026140/Round/4"
+      ]
+    },
+    {
+      "id": "eur-401822707",
+      "patch": {
+        "start": "2026-10-22",
+        "end": "2026-10-25",
+        "purseCurrency": "USD",
+        "purseAmount": 4000000.0,
+        "source": "DP World Tour 공식",
+        "resultUrl": "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "eventId": "eur-401822677",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 18562.05,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/dubai-invitational-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026105/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822678",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hero-dubai-desert-classic-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026106/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822681",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 6345.74,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bapco-energies-bahrain-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026107/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822682",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 10256.43,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/qatar-masters-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026145/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822687",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hainan-classic-presented-by-maextro-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026112/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822688",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 22327.63,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/hero-indian-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026113/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822691",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/estrella-damm-catalunya-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026117/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822693",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/austrian-alpine-open-presented-by-kitzbuhel-tirol-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026120/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822695",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/open-d-italia-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026123/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822696",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-international-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026124/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822697",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/danish-golf-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026131/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822698",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 5898.06,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/nexo-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026132/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822699",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/husqvarna-british-masters-hosted-by-sir-nick-faldo-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026133/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822700",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/omega-european-masters-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026134/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822701",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/amgen-irish-open-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026135/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822702",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 18450,
+        "currency": "USD",
+        "earningsClass": "native",
+        "officialMoney": 16072.85,
+        "officialMoneyCurrency": "EUR",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-pga-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026136/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/what-is-the-breakdown-for-race-to-dubai-points-and-prize-fund-at-the-bmw-pga-championship/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822703",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 10384.43,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/fedex-open-de-france-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026137/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822706",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/dp-world-india-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026140/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "im-sungjae",
+      "patch": {
+        "earnings": 11774.16,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+        "https://www.europeantour.com/api/v1/players/42694/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "cho-wooyoung",
+      "patch": {
+        "earnings": 10168.59,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+        "https://www.europeantour.com/api/v1/players/101814/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "lee-soomin",
+      "patch": {
+        "earnings": 7135.86,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+        "https://www.europeantour.com/api/v1/players/40987/results/2026/",
+        "https://www.europeantour.com/api/images/image/upload/PROD/tvi2joac9kzjlekpf8eg.pdf#page=12"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2026/"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "moon-donghyun",
+      "patch": {
+        "earnings": 0,
+        "currency": "USD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/genesis-championship-2026/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2026141/Round/4",
+        "https://www.europeantour.com/api/v1/players/110489/results/2026/"
+      ]
+    },
+    {
+      "eventId": "dpwt-2027100",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "name": "이정환",
+        "pos": "CUT",
+        "strokes": 146,
+        "toPar": "+2",
+        "earnings": 0,
+        "currency": "AUD",
+        "earningsClass": "confirmedZero",
+        "earningsStatus": "official"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2027100/Round/4",
+        "https://www.europeantour.com/api/v1/players/39251/results/2027/"
+      ]
+    }
+  ],
+  "newEvents": [
+    {
+      "id": "dpwt-2027100",
+      "name": "BMW Australian PGA Championship",
+      "tour": "DP World Tour",
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "state": "post",
+      "source": "DP World Tour 공식",
+      "resultUrl": "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+      "venue": "The Lakes GC, Sydney, Australia",
+      "purseCurrency": "AUD",
+      "purseAmount": 2500000.0,
+      "auditSources": [
+        "https://www.europeantour.com/dpworld-tour/bmw-australian-pga-championship-2027/results",
+        "https://www.europeantour.com/api/sportdata/Results/TourId/1/Event/2027100/Round/4"
+      ],
+      "results": []
+    }
+  ]
+}

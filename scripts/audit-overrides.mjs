@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
 const data = new URL('../data/', import.meta.url);
-const files = ['audit-core-overrides.json', 'audit-golf-overrides.json', 'audit-uipm-overrides.json'];
+const files = ['audit-core-overrides.json', 'audit-golf-overrides.json', 'audit-dpworld-overrides.json', 'audit-uipm-overrides.json'];
 export async function loadAudit() {
   return Promise.all(files.map(async (name) => JSON.parse(await fs.readFile(new URL(name, data), 'utf8'))));
 }

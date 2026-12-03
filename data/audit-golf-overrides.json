@@ -124,6 +124,7 @@
       },
       "sources": [
         "https://www.livgolf.com/news/bryson-dechambeau-wins-playoff-aramco-liv-golf-singapore-4aces-gc-top-team-2026",
+        "https://www.golfcanada.ca/articles/richard-t-lee-falls-in-playoff-after-late-charge-at-liv-golf-singapore/",
         "https://www.si.com/golf/liv-golf-singapore-final-payouts-prize-money-results",
         "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026"
       ]
@@ -133,10 +134,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 311250,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.golfmonthly.com/news/liv-golf-riyadh-prize-money-payout-2026",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-riyadh-saudi-arabia"
       ]
     },
     {
@@ -144,10 +151,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 137500,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.si.com/golf/liv-golf-adelaide-final-payouts-prize-money-australia",
+        "https://sports.yahoo.com/articles/2026-liv-golf-adelaide-prize-064748097.html"
       ]
     },
     {
@@ -155,10 +168,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 235000,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.si.com/golf/2026-liv-golf-hong-kong-final-payouts-prize-money",
+        "https://www.golfmonthly.com/news/liv-golf-hong-kong-prize-money-payout-2026"
       ]
     },
     {
@@ -166,10 +185,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 153750,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.si.com/golf/liv-golf-south-africa-final-payouts-prize-money-winnings",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-south-africa"
       ]
     },
     {
@@ -177,10 +202,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 292500,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.si.com/golf/2026-liv-golf-mexico-city-final-payouts-prize-money-winnings",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-mexico-city"
       ]
     },
     {
@@ -188,10 +219,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 160000,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.si.com/golf/2026-liv-golf-virginia-final-payouts-winnings-prize-money",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-virginia"
       ]
     },
     {
@@ -199,10 +236,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 129875,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-korea-event",
+        "https://sports.yahoo.com/articles/2026-liv-golf-korea-prize-134518826.html"
       ]
     },
     {
@@ -210,10 +253,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 177500,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-2026-liv-golf-andalucia-valderrama",
+        "https://sports.yahoo.com/articles/2026-liv-golf-andalucia-prize-161621279.html"
       ]
     },
     {
@@ -238,10 +287,16 @@
       "playerId": "lee-taehoon",
       "patch": {
         "earnings": null,
-        "earningsStatus": "unverified"
+        "earningsStatus": "mediaCorroborated",
+        "currency": "USD",
+        "reportedEarnings": 360000,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
       },
       "sources": [
-        "https://www.livgolf.com/players/richard-t-lee"
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-for-each-golfer-at-2026-liv-golf-new-york",
+        "https://www.foxsports.com/golf/richard-t-lee-player-results?category=standard&groupId=12&season=2026"
       ]
     },
     {
@@ -257,8 +312,41 @@
       },
       "sources": [
         "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.livgolf.com/news/liv-golf-indianapolis-2026-results-final-recap",
         "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-indianapolis",
         "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html"
+      ]
+    },
+    {
+      "eventId": "liv-promotions-2026",
+      "playerId": "lee-soomin",
+      "patch": {
+        "playerId": "lee-soomin",
+        "name": "이수민",
+        "pos": "CUT",
+        "resultDetail": "2라운드 탈락",
+        "toPar": "+1",
+        "strokes": 71,
+        "scoreScope": "exemptRound2OnlyAfterReset",
+        "earnings": null,
+        "currency": "USD",
+        "earningsClass": "qualifier",
+        "earningsStatus": "mediaCorroborated",
+        "reportedEarnings": 10000,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated",
+        "auditSources": [
+          "https://www.livgolf.com/news/field-confirmed-liv-golf-promotions-2026-black-diamond-ranch-florida",
+          "https://www.livgolf.com/news/liv-golf-promotions-22-players-advance-to-compete-for-3-wild-card-spots-2026",
+          "https://thegolfnewsnet.com/golfnewsnetteam/2026/01/11/2026-liv-golf-promotions-final-results-prize-money-payout-leaderboard-and-how-much-each-golfer-won-140059/",
+          "https://golfdigestme.com/heres-the-prize-money-breakdown-for-each-golfer-at-the-2026-liv-golf-promotions/"
+        ]
+      },
+      "sources": [
+        "https://www.livgolf.com/news/field-confirmed-liv-golf-promotions-2026-black-diamond-ranch-florida",
+        "https://www.livgolf.com/news/liv-golf-promotions-22-players-advance-to-compete-for-3-wild-card-spots-2026",
+        "https://thegolfnewsnet.com/golfnewsnetteam/2026/01/11/2026-liv-golf-promotions-final-results-prize-money-payout-leaderboard-and-how-much-each-golfer-won-140059/",
+        "https://golfdigestme.com/heres-the-prize-money-breakdown-for-each-golfer-at-the-2026-liv-golf-promotions/"
       ]
     }
   ],
@@ -295,6 +383,28 @@
           "earningsClass": "qualifier",
           "earningsStatus": "official",
           "sourceUrl": "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions"
+        },
+        {
+          "playerId": "lee-soomin",
+          "name": "이수민",
+          "pos": "CUT",
+          "resultDetail": "2라운드 탈락",
+          "toPar": "+1",
+          "strokes": 71,
+          "scoreScope": "exemptRound2OnlyAfterReset",
+          "earnings": null,
+          "currency": "USD",
+          "earningsClass": "qualifier",
+          "earningsStatus": "mediaCorroborated",
+          "reportedEarnings": 10000,
+          "reportedCurrency": "USD",
+          "earningsSourceStatus": "mediaCorroborated",
+          "auditSources": [
+            "https://www.livgolf.com/news/field-confirmed-liv-golf-promotions-2026-black-diamond-ranch-florida",
+            "https://www.livgolf.com/news/liv-golf-promotions-22-players-advance-to-compete-for-3-wild-card-spots-2026",
+            "https://thegolfnewsnet.com/golfnewsnetteam/2026/01/11/2026-liv-golf-promotions-final-results-prize-money-payout-leaderboard-and-how-much-each-golfer-won-140059/",
+            "https://golfdigestme.com/heres-the-prize-money-breakdown-for-each-golfer-at-the-2026-liv-golf-promotions/"
+          ]
         }
       ]
     }

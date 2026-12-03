@@ -40,6 +40,14 @@
       "end": "2026-01-25"
     },
     {
+      "id": "eur-401822678",
+      "name": "Hero Dubai Desert Classic",
+      "tour": "DP World Tour",
+      "start": "2026-01-22",
+      "end": "2026-01-25",
+      "state": "post"
+    },
+    {
       "id": "pga-401811930",
       "tour": "PGA TOUR",
       "name": "Farmers Insurance Open",
@@ -167,6 +175,14 @@
       "state": "post"
     },
     {
+      "id": "eur-401822687",
+      "name": "Hainan Classic pres. by MAEXTRO",
+      "tour": "DP World Tour",
+      "start": "2026-03-19",
+      "end": "2026-03-22",
+      "state": "post"
+    },
+    {
       "id": "pga-401811939",
       "tour": "PGA TOUR",
       "name": "Texas Children's Houston Open",
@@ -266,6 +282,14 @@
       "state": "post"
     },
     {
+      "id": "eur-401822691",
+      "name": "Estrella Damm Catalunya Championship",
+      "tour": "DP World Tour",
+      "start": "2026-05-07",
+      "end": "2026-05-10",
+      "state": "post"
+    },
+    {
       "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
       "name": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
       "tour": "근대5종",
@@ -317,6 +341,14 @@
       "id": "liv-401863937",
       "name": "LIV Golf Korea",
       "tour": "LIV Golf",
+      "start": "2026-05-28",
+      "end": "2026-05-31",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822693",
+      "name": "Austrian Alpine Open pres. by Kitzbühel Tirol",
+      "tour": "DP World Tour",
       "start": "2026-05-28",
       "end": "2026-05-31",
       "state": "post"
@@ -374,6 +406,14 @@
       "state": "postponed"
     },
     {
+      "id": "eur-401822695",
+      "name": "DS Automobiles 83° Open d'Italia",
+      "tour": "DP World Tour",
+      "start": "2026-06-25",
+      "end": "2026-06-28",
+      "state": "post"
+    },
+    {
       "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
       "name": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
       "tour": "근대5종",
@@ -387,6 +427,14 @@
       "name": "John Deere Classic",
       "start": "2026-07-02",
       "end": "2026-07-05"
+    },
+    {
+      "id": "eur-401822696",
+      "name": "BMW International Open",
+      "tour": "DP World Tour",
+      "start": "2026-07-02",
+      "end": "2026-07-05",
+      "state": "post"
     },
     {
       "id": "pga-401811955",
@@ -463,6 +511,14 @@
       "end": "2026-08-16"
     },
     {
+      "id": "eur-401822697",
+      "name": "Danish Golf Championship",
+      "tour": "DP World Tour",
+      "start": "2026-08-13",
+      "end": "2026-08-16",
+      "state": "post"
+    },
+    {
       "id": "pga-401811963",
       "tour": "PGA TOUR",
       "name": "BMW Championship",
@@ -473,6 +529,14 @@
       "id": "liv-401811430",
       "name": "LIV Golf Indianapolis",
       "tour": "LIV Golf",
+      "start": "2026-08-20",
+      "end": "2026-08-23",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822698",
+      "name": "Nexo Championship",
+      "tour": "DP World Tour",
       "start": "2026-08-20",
       "end": "2026-08-23",
       "state": "post"
@@ -501,12 +565,28 @@
       "state": "cancelled"
     },
     {
+      "id": "eur-401822699",
+      "name": "Husqvarna British Masters hosted by Sir Nick Faldo",
+      "tour": "DP World Tour",
+      "start": "2026-08-27",
+      "end": "2026-08-30",
+      "state": "post"
+    },
+    {
       "id": "liv-401843582",
       "name": "LIV Golf Michigan - Stroke Play",
       "tour": "LIV Golf",
       "start": "2026-08-30",
       "end": "2026-08-30",
       "state": "cancelled"
+    },
+    {
+      "id": "eur-401822700",
+      "name": "Omega European Masters",
+      "tour": "DP World Tour",
+      "start": "2026-09-03",
+      "end": "2026-09-06",
+      "state": "post"
     },
     {
       "id": "kga-2026-korean-amateur",
@@ -535,6 +615,14 @@
       "canonicalEventId": "2026-shinhan-donghae-open"
     },
     {
+      "id": "eur-401822701",
+      "name": "Amgen Irish Open",
+      "tour": "DP World Tour",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "state": "post"
+    },
+    {
       "id": "uipm-asian-games-aichi-nagoya-japan-senior",
       "name": "Asian Games, Aichi-Nagoya, Japan",
       "tour": "근대5종",
@@ -550,9 +638,25 @@
       "end": "2026-09-20"
     },
     {
+      "id": "eur-401822702",
+      "name": "BMW PGA Championship",
+      "tour": "DP World Tour",
+      "start": "2026-09-17",
+      "end": "2026-09-20",
+      "state": "post"
+    },
+    {
       "id": "pga-401824815",
       "tour": "PGA TOUR",
       "name": "Presidents Cup",
+      "start": "2026-09-24",
+      "end": "2026-09-27",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822703",
+      "name": "FedEx Open de France",
+      "tour": "DP World Tour",
       "start": "2026-09-24",
       "end": "2026-09-27",
       "state": "post"
@@ -570,6 +674,14 @@
       "name": "Baycurrent Classic",
       "start": "2026-10-08",
       "end": "2026-10-11"
+    },
+    {
+      "id": "eur-401822706",
+      "name": "DP World India Championship",
+      "tour": "DP World Tour",
+      "start": "2026-10-15",
+      "end": "2026-10-18",
+      "state": "post"
     },
     {
       "id": "pga-401850917",
@@ -630,6 +742,14 @@
       "name": "BMW Australian PGA Championship",
       "start": "2026-11-26",
       "end": "2026-11-29"
+    },
+    {
+      "id": "dpwt-2027100",
+      "name": "BMW Australian PGA Championship",
+      "tour": "DP World Tour",
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "state": "post"
     },
     {
       "id": "pga-401850982",
@@ -892,6 +1012,18 @@
       "state": "post"
     },
     {
+      "id": "liv-promotions-2026:lee-soomin",
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Promotions",
+      "start": "2026-01-08",
+      "end": "2026-01-11",
+      "eventId": "liv-promotions-2026",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "eur-401822677:lee-junghwan",
       "playerId": "lee-junghwan",
       "name": "이정환",
@@ -900,6 +1032,18 @@
       "start": "2026-01-15",
       "end": "2026-01-18",
       "eventId": "eur-401822677",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822678:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Hero Dubai Desert Classic",
+      "start": "2026-01-22",
+      "end": "2026-01-25",
+      "eventId": "eur-401822678",
       "source": "audit",
       "state": "post"
     },
@@ -1012,6 +1156,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822687:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Hainan Classic pres. by MAEXTRO",
+      "start": "2026-03-19",
+      "end": "2026-03-22",
+      "eventId": "eur-401822687",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "eur-401822688:lee-junghwan",
       "playerId": "lee-junghwan",
       "name": "이정환",
@@ -1104,6 +1260,18 @@
       "start": "2026-05-07",
       "end": "2026-05-10",
       "eventId": "liv-401808353",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822691:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Estrella Damm Catalunya Championship",
+      "start": "2026-05-07",
+      "end": "2026-05-10",
+      "eventId": "eur-401822691",
       "source": "audit",
       "state": "post"
     },
@@ -1228,6 +1396,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822693:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Austrian Alpine Open pres. by Kitzbühel Tirol",
+      "start": "2026-05-28",
+      "end": "2026-05-31",
+      "eventId": "eur-401822693",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "liv-401809165:lee-taehoon",
       "playerId": "lee-taehoon",
       "name": "이태훈",
@@ -1276,6 +1456,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822695:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "DS Automobiles 83° Open d'Italia",
+      "start": "2026-06-25",
+      "end": "2026-06-28",
+      "eventId": "eur-401822695",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior:seong-seungmin",
       "playerId": "seong-seungmin",
       "name": "성승민",
@@ -1312,6 +1504,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822696:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "BMW International Open",
+      "start": "2026-07-02",
+      "end": "2026-07-05",
+      "eventId": "eur-401822696",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "liv-401804745:lee-taehoon",
       "playerId": "lee-taehoon",
       "name": "이태훈",
@@ -1336,6 +1540,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822697:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Danish Golf Championship",
+      "start": "2026-08-13",
+      "end": "2026-08-16",
+      "eventId": "eur-401822697",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "liv-401811430:lee-taehoon",
       "playerId": "lee-taehoon",
       "name": "이태훈",
@@ -1344,6 +1560,18 @@
       "start": "2026-08-20",
       "end": "2026-08-23",
       "eventId": "liv-401811430",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822698:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Nexo Championship",
+      "start": "2026-08-20",
+      "end": "2026-08-23",
+      "eventId": "eur-401822698",
       "source": "audit",
       "state": "post"
     },
@@ -1380,6 +1608,30 @@
       "start": "2026-08-24",
       "end": "2026-08-30",
       "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822699:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Husqvarna British Masters hosted by Sir Nick Faldo",
+      "start": "2026-08-27",
+      "end": "2026-08-30",
+      "eventId": "eur-401822699",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822700:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Omega European Masters",
+      "start": "2026-09-03",
+      "end": "2026-09-06",
+      "eventId": "eur-401822700",
       "source": "audit",
       "state": "post"
     },
@@ -1432,6 +1684,18 @@
       "state": "post"
     },
     {
+      "id": "eur-401822701:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Amgen Irish Open",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "eventId": "eur-401822701",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "uipm-asian-games-aichi-nagoya-japan-senior:seong-seungmin",
       "playerId": "seong-seungmin",
       "name": "성승민",
@@ -1464,6 +1728,42 @@
       "start": "2026-09-16",
       "end": "2026-09-20",
       "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822702:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "BMW PGA Championship",
+      "start": "2026-09-17",
+      "end": "2026-09-20",
+      "eventId": "eur-401822702",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822703:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "FedEx Open de France",
+      "start": "2026-09-24",
+      "end": "2026-09-27",
+      "eventId": "eur-401822703",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822706:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "DP World India Championship",
+      "start": "2026-10-15",
+      "end": "2026-10-18",
+      "eventId": "eur-401822706",
       "source": "audit",
       "state": "post"
     },
@@ -1524,6 +1824,18 @@
       "start": "2026-10-22",
       "end": "2026-10-25",
       "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "dpwt-2027100:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "BMW Australian PGA Championship",
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "eventId": "dpwt-2027100",
       "source": "audit",
       "state": "post"
     },

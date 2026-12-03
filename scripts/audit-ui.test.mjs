@@ -10,7 +10,7 @@ const context = vm.createContext({ window: {}, document, localStorage, sessionSt
 assert.match(source, /  \/\/ ---------- 시작 ----------/);
 vm.runInContext(source.replace('  // ---------- 시작 ----------', `  Object.assign(window, {
     S, money, payoutCell, eventKey, resultDiscipline, seasonRows, aggregatePayout, calendarItems,
-    isUpcoming, isDone, stateLabel, upcomingView, seasonView, summarizePlacements, summaryMoneyCells, summarizeKrwPayout, combineKrwPayout
+    isUpcoming, isDone, stateLabel, upcomingView, seasonView, summarizePlacements, summaryMoneyCells, summarizeKrwPayout, combineKrwPayout, playerExportSheets, prizeFxCell
   });
   // ---------- 시작 ----------`), context);
 const app = context.window;
@@ -87,7 +87,37 @@ assert.equal(app.combineKrwPayout([krw, krw]).top10.amount, 316368);
 assert.match(app.summaryMoneyCells(krw), /308,184원.*158,184원/);
 assert.match(app.summaryMoneyCells(krw), /상금 미확인 1건 · 환산 대기 1건/);
 assert.match(app.summaryMoneyCells(app.summarizeKrwPayout([{ ev: kr, r: r('10', 5, 'GBP') }], fx)), /—<small/);
+fx['2026-05'].date = '2026-05-29';
 app.S.wooriFx = fx;
+assert.match(app.prizeFxCell(kr, r('T10', 100, 'JPY')), /950원.*100 JPY = 950.00원 · 2026-05-29/);
+assert.equal(app.prizeFxCell(kr, r('T10', 100, 'KRW')), '');
+assert.equal(app.prizeFxCell(kr, r('T10', 100, 'USD', { earningsStatus:'unverified' })), '');
+assert.match(app.prizeFxCell(kr, r('10', 10, 'GBP')), /환산 대기/);
+assert.equal(app.prizeFxCell(qualifier, qualifier.results[0]), '');
+const [exportSummary, exportResults] = app.playerExportSheets('season');
+assert.equal(exportSummary.name, '선수별 시즌 요약');
+assert.equal(exportResults.name, '대회별 성적');
+assert.equal(exportSummary.rows[0]['총 상금액(KRW)'], 18504800);
+assert.equal(exportSummary.rows[0]['TOP 10 상금(KRW)'], 0);
+assert.equal(exportSummary.rows[0]['상금 미확인'], 1);
+const x = exportResults.rows.find((r) => r.대회 === 'Unrelated Open');
+assert.equal(x.획득상금, 3);
+assert.equal(x['지급 통화'], 'EUR');
+assert.equal(x['원화 환산액(KRW)'], 4800);
+assert.equal(x['매매기준율(KRW)'], 1600);
+assert.equal(x.고시일, '2026-05-29');
+assert.equal(exportResults.rows.find((r) => r.대회 === 'Unverified Result').획득상금, null);
+app.S.seasonTour = 'KPGA';
+const [filteredSummary, filteredDetails] = app.playerExportSheets('season');
+assert.equal(filteredSummary.rows[0]['총 상금액(KRW)'], 18504800);
+assert.equal(filteredDetails.rows.length, 1);
+assert.equal(filteredDetails.rows[0].투어, 'KPGA');
+app.S.seasonTour = 'all';
+app.S.sport = 'pentathlon';
+const [, pentExport] = app.playerExportSheets('season');
+assert.equal(pentExport.rows.length, 2);
+assert.ok(!pentExport.cols.includes('원화 환산액(KRW)'));
+app.S.sport = 'golf';
 const excludedMoney = app.aggregatePayout([
   { ev: kr, r: r('2', 100, 'USD', { earningsSourceStatus: 'mediaCorroborated' }) },
   { ev: kr, r: r('3', 200, 'EUR', { earningsStatus: 'estimated' }) },
@@ -116,6 +146,16 @@ assert.equal(verifiedFx['2026-10'].date, '2026-10-30');
 assert.equal(verifiedFx['2026-11'].rates.USD.rate, 1336.5);
 assert.equal(app.summarizeKrwPayout(actual.filter(({ ev }) => verifiedFx[(ev.end || ev.start || '').slice(0, 7)]), verifiedFx).total.pendingFx, 0);
 const players = JSON.parse(fs.readFileSync(new URL('../data/players.json', import.meta.url), 'utf8')).players;
+app.S.players = players;
+const [realSummary, realDetails] = app.playerExportSheets('season');
+const davidAhn = realSummary.rows.find((r) => r.선수 === '안해천');
+assert.deepEqual([davidAhn.출전횟수, davidAhn['1위'], davidAhn['총 상금액(KRW)'], davidAhn['TOP 10 상금(KRW)']], [7, 1, 51699394, 50892728]);
+assert.equal(realDetails.rows.filter((r) => r.선수.startsWith('안해천') && r.투어 === 'KPGA 2부').length, 5);
+const winner = realDetails.rows.find((r) => r.선수 === '안해천' && r.순위 === '1');
+assert.equal(winner.획득상금, 40000000);
+assert.equal(winner['원화 환산액(KRW)'], null);
+assert.match(realDetails.rows.find((r) => r.대회 === 'LIV Golf Singapore')['참고액(합계 제외)'], /2250000 USD/);
+
 for (const p of players.filter((p) => p.sport === 'golf')) {
   const b = app.summarizeKrwPayout(actual.filter(({r}) => r.playerId === p.id), verifiedFx);
   console.log(p.name, Math.round(b.total.amount), Math.round(b.top10.amount), b.total.unknown, b.top10.unknown);

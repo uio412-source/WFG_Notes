@@ -3,6 +3,7 @@
 // 결과: data/season_scraped.json  → season.mjs 가 ESPN 데이터와 병합
 import fs from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { DAVID_TOUR, fetchDavidSeason } from './kpga-david.mjs';
 
 const YEAR = Number(process.argv[2]) || new Date(Date.now() + 9 * 3600e3).getUTCFullYear();
 const DATA = new URL('../data/', import.meta.url);
@@ -308,7 +309,7 @@ async function uipm() {
   return [...byComp.values()].sort((a, b) => a.start.localeCompare(b.start));
 }
 
-for (const [tour, fn] of [['KPGA', kpga], ['Asian Tour', asian], ['JGTO', jgto], ['근대5종', uipm]]) {
+for (const [tour, fn] of [['KPGA', kpga], [DAVID_TOUR, () => fetchDavidSeason(YEAR, players, prev.year === YEAR ? prev.tours?.[DAVID_TOUR] : [])], ['Asian Tour', asian], ['JGTO', jgto], ['근대5종', uipm]]) {
   try {
     const ev = await fn();
     out.tours[tour] = ev.length ? ev : prev.tours?.[tour] || [];
