@@ -224,7 +224,8 @@ nav button i { display: none; font-style: normal; }
 nav button .sm { display: none; }
 .mnav { display: flex; align-items: center; gap: 8px; }
 .cal-head { justify-content: flex-start; }
-.cal-head .fab { margin-left: auto; }
+.cal-head .xls { margin-left: auto; color: #1d6f42; border-color: #b7dcc5; font-weight: 600; }
+.cal-head .xls:hover { background: #eef8f1; border-color: #1d6f42; }
 
 @media (max-width: 820px) {
   body { font-size: 14px; }
@@ -258,7 +259,8 @@ nav button .sm { display: none; }
   .cal-head { gap: 8px; margin-bottom: 10px; }
   .cal-head .seg { width: 100%; }
   .cal-head .seg button { flex: 1; padding: 8px 0; font-size: 14px; }
-  .mnav { width: 100%; justify-content: space-between; }
+  .mnav { flex: 1; min-width: 0; justify-content: space-between; gap: 6px; }
+  .cal-head .xls { margin-left: 0; height: 36px; padding: 0 10px; }
   .mnav h2 { flex: 1; text-align: center; min-width: 0; }
   .mnav .btn { min-width: 40px; height: 36px; }
   .fab { position: fixed; right: 16px; bottom: calc(78px + env(safe-area-inset-bottom)); z-index: 25; width: 54px !important; height: 54px !important; font-size: 28px !important;

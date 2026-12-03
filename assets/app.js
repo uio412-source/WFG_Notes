@@ -167,7 +167,10 @@
   // 시즌 전체 대회 (모든 투어) + 실시간 결과 병합
   function seasonEvents() {
     const out = [];
-    for (const t of TOUR_LIST) for (const e of S.season.tours?.[t] || []) out.push(e);
+    for (const t of TOUR_LIST) for (const e of S.season.tours?.[t] || []) {
+      if (e.winner) e.winner = e.winner.replace(/\s+\d{4}$/, ''); // KPGA 동명이인 번호 제거 ("정재현 2575")
+      out.push(e);
+    }
     // 실시간(results.json) 상태가 더 최신이면 반영
     for (const live of S.results.events || []) {
       const e = out.find((x) => x.id === live.id);
@@ -257,6 +260,7 @@
           <button class="btn sm" id="calNext" aria-label="다음 달">▶</button>
           <button class="btn sm" id="calToday">오늘</button>
         </div>
+        <button class="btn sm xls" id="calXlsx" title="현재 보고 있는 기간·필터 그대로 엑셀(.xlsx)로 저장">⬇ 엑셀</button>
         <button class="btn primary round fab" id="calAdd" title="일정 등록" aria-label="일정 등록">+</button>
       </div>
       <div class="row filters">
@@ -271,6 +275,7 @@
     $('#calNext').onclick = () => { S.month = new Date(m.getFullYear(), m.getMonth() + 1, 1); renderCal(); };
     $('#calToday').onclick = () => { S.month = firstOfMonth(new Date()); renderCal(); };
     $('#calAdd').onclick = () => eventForm({ start: today(), end: today() });
+    $('#calXlsx').onclick = exportExcel;
     $('#oursOnly').onchange = (e) => { S.oursOnly = e.target.checked; localStorage.setItem(LS.oursOnly, S.oursOnly ? '1' : '0'); renderCal(); };
     $$('.tchip', el).forEach((c) => c.onclick = () => {
       const t = c.dataset.t; S.toursOn.has(t) ? S.toursOn.delete(t) : S.toursOn.add(t);
@@ -318,13 +323,76 @@
       return `<span class="${cls}"><b>${esc(r.name)}</b> ${esc(r.pos)}${r.toPar && r.toPar !== '-' ? ` <span>${esc(r.toPar)}</span>` : ''}${r.earnings ? ` <span class="mn">${money(r, ev)}</span>` : ''}</span>`;
     }).join('');
   }
+  function listItems(range) {
+    const m = S.month;
+    const from = range === 'month' ? ds(m) : range === 'upcoming' ? today() : `${m.getFullYear()}-01-01`;
+    const to = range === 'month' ? ds(new Date(m.getFullYear(), m.getMonth() + 1, 0)) : `${m.getFullYear()}-12-31`;
+    return calendarItems().filter((it) => (it.end || it.start) >= from && it.start <= to)
+      .sort((a, b) => b.start.localeCompare(a.start) || (b.end || '').localeCompare(a.end || '') || (a.kind === 'player' ? -1 : 1)); // 최근 경기순(내림차순)
+  }
+
+  // ---------- 엑셀 내려받기 ----------
+  function loadXlsxLib() {
+    if (window.XLSX) return Promise.resolve(window.XLSX);
+    return new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = 'https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js';
+      s.onload = () => res(window.XLSX); s.onerror = () => rej(new Error('엑셀 모듈 로드 실패'));
+      document.head.appendChild(s);
+    });
+  }
+  function exportRows(items) {
+    const out = [];
+    for (const it of items) {
+      const ev = it.ref;
+      const base = { 시작일: it.start, 종료일: it.end || it.start };
+      if (it.season) {
+        const common = { ...base, 구분: ev.tour, '대회 / 일정': ev.name, 장소: ev.venue || '', 총상금: ev.purse || '', 우승자: ev.winner || '',
+          상태: ev.state === 'in' ? '진행중' : isDone(ev) ? '종료' : '예정', 결과링크: ev.resultUrl || '' };
+        if (!ev.results.length) { out.push({ ...common, 선수: '', 순위: '', 최종타수: '', 타수: '', 획득상금: '' }); continue; }
+        for (const r of ev.results) {
+          const mt = money(r, ev).replace(/<[^>]+>/g, '');
+          out.push({ ...common, 선수: r.name, 순위: r.pos, 최종타수: r.toPar || '', 타수: r.strokes || '', 획득상금: mt === '-' ? '' : mt });
+        }
+      } else if (it.kind === 'todo') {
+        out.push({ ...base, 구분: 'To-Do', '대회 / 일정': ev.text, 선수: '', 담당자: ev.owner, 상태: ev.done ? '완료' : '진행' });
+      } else if (it.kind === 'event') {
+        out.push({ ...base, 구분: '일정', '대회 / 일정': ev.title, 비고: ev.memo || '' });
+      } else {
+        out.push({ ...base, 구분: ev.tour || '', '대회 / 일정': ev.event || it.label, 선수: ev.name || playerName(ev.playerId), 순위: ev.result || '', 상태: '출전 확정' });
+      }
+    }
+    return out;
+  }
+  async function exportExcel() {
+    const range = S.calMode === 'list' ? S.listRange : 'month';
+    const m = S.month;
+    const label = range === 'month' ? `${m.getFullYear()}-${pad(m.getMonth() + 1)}` : range === 'upcoming' ? `${today()}_이후` : `${m.getFullYear()}_전체`;
+    const rows = exportRows(listItems(range));
+    if (!rows.length) return toast('내려받을 일정이 없습니다');
+    const cols = ['시작일', '종료일', '구분', '대회 / 일정', '장소', '선수', '순위', '최종타수', '타수', '획득상금', '총상금', '우승자', '담당자', '상태', '비고', '결과링크'];
+    const name = `WFG_일정_${label}`;
+    try {
+      const X = await loadXlsxLib();
+      const ws = X.utils.json_to_sheet(rows, { header: cols });
+      ws['!cols'] = cols.map((c) => ({ wch: { '대회 / 일정': 40, 장소: 26, 결과링크: 45, 획득상금: 14, 총상금: 16, 우승자: 18 }[c] || 10 }));
+      ws['!autofilter'] = { ref: ws['!ref'] };
+      const wb = X.utils.book_new();
+      X.utils.book_append_sheet(wb, ws, '일정');
+      X.writeFile(wb, `${name}.xlsx`);
+    } catch (e) { // 오프라인 등: CSV(엑셀에서 열림)로 대체
+      const csv = [cols.join(','), ...rows.map((r) => cols.map((c) => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))].join('\r\n');
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }));
+      a.download = `${name}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }
+    toast(`${rows.length}행 내려받기 완료`);
+  }
+
   function renderList() {
     const el = $('#view-cal');
     const m = S.month;
-    const from = S.listRange === 'month' ? ds(m) : S.listRange === 'upcoming' ? today() : `${m.getFullYear()}-01-01`;
-    const to = S.listRange === 'month' ? ds(new Date(m.getFullYear(), m.getMonth() + 1, 0)) : `${m.getFullYear()}-12-31`;
-    const items = calendarItems().filter((it) => (it.end || it.start) >= from && it.start <= to)
-      .sort((a, b) => b.start.localeCompare(a.start) || (b.end || '').localeCompare(a.end || '') || (a.kind === 'player' ? -1 : 1)); // 최근 경기순(내림차순)
+    const items = listItems(S.listRange);
     let lastMonth = '';
     const rows = items.map((it, idx) => {
       const mon = it.start.slice(0, 7);
