@@ -894,7 +894,7 @@
         </div>
       </div>
       <div class="tabs">
-        <button data-t="season" class="${tab === 'season' ? 'on' : ''}">${year} 시즌 성적</button>
+        <button data-t="season" class="${tab === 'season' ? 'on' : ''}">${year} 시즌 성적 요약</button>
         <button data-t="live" class="${tab === 'live' ? 'on' : ''}">실시간 성적</button>
         <button data-t="upcoming" class="${tab === 'upcoming' ? 'on' : ''}">다가오는 일정</button>
       </div>
