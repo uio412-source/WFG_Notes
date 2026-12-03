@@ -157,7 +157,7 @@ function atDates(s) { // "Feb 26th - Mar 1st"
 async function asian() {
   await go('https://www.asiantour.com/schedule', 4000);
   try { await page.click('text=Reject All', { timeout: 3000 }); } catch {}
-  try { await page.selectOption('select', String(YEAR)); } catch (e) { console.warn('[asian] year select', e.message); }
+  try { await page.selectOption('select', String(YEAR), { timeout: 20000 }); } catch (e) { console.warn('[asian] year select 실패:', e.message.split('\n')[0], '| title:', await page.title().catch(() => '?')); }
   await sleep(3500);
   const rows = await page.evaluate((yr) => {
     const seen = new Set(); const res = [];
@@ -172,12 +172,21 @@ async function asian() {
     return res;
   }, YEAR);
   console.log('Asian schedule', rows.length);
+  const todayK = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  if (!rows.length) {
+    // 일정 페이지가 안 열리면(해외 서버 IP 등) 이전에 수집한 대회 목록으로 각 대회 결과 페이지를 직접 갱신
+    for (const e of prev.tours?.['Asian Tour'] || []) {
+      if (!e.resultUrl) continue;
+      rows.push({ href: e.resultUrl.replace('https://www.asiantour.com', ''), cols: [null, e.name, e.venue, e.purse, e.winner || ''], prevEv: e });
+    }
+    console.log('Asian fallback (이전 목록 사용)', rows.length);
+  }
   const events = [];
-  for (const { href, cols } of rows) {
+  for (const { href, cols, prevEv } of rows) {
     if (/US Open|The \d+\w* Open$|Masters Tournament|PGA Championship/i.test(cols[1] || '')) continue; // 메이저는 PGA TOUR 쪽에서 표시
-    const [start, end] = atDates(cols[0] || '');
+    const [start, end] = prevEv ? [prevEv.start, prevEv.end] : atDates(cols[0] || '');
     const ev = { id: `at-${href.split('/')[2]}`, tour: 'Asian Tour', name: cols[1], venue: cols[2], purse: cols[3] || null, winner: (cols[4] || '').trim() || null, start, end, results: [], resultUrl: `https://www.asiantour.com${href}` };
-    ev.state = ev.winner ? 'post' : 'pre';
+    ev.state = ev.winner || (prevEv && end && end < todayK) ? 'post' : 'pre';
     if (ev.state === 'post') {
       await go(ev.resultUrl, 3500);
       const res = await page.evaluate(async () => {
@@ -206,6 +215,7 @@ async function asian() {
         ev.results.push({ playerId: p.id, name: p.name, pos: wd ? par.toUpperCase().replace('WDN', 'WD') : cut ? 'CUT' : pos, toPar: wd ? '-' : toPar(par), strokes: total ? +total : null, earnings: money(win), currency: 'USD' });
       }
     }
+    if (prevEv && !ev.results.length && prevEv.results?.length) ev.results = prevEv.results; // 결과 페이지도 실패 시 이전 값 유지
     events.push(ev);
   }
   return events;
