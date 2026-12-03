@@ -1,0 +1,312 @@
+{
+  "year": 2026,
+  "events": [
+    {
+      "id": "kpga-202611000006M",
+      "patch": {
+        "canonicalEventId": "2026-maekyung-open"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/MK26/2026"
+      ]
+    },
+    {
+      "id": "at-MK26",
+      "patch": {
+        "canonicalEventId": "2026-maekyung-open"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/MK26/2026"
+      ]
+    },
+    {
+      "id": "kpga-202611000011M",
+      "patch": {
+        "canonicalEventId": "2026-korea-open"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/KK26/2026"
+      ]
+    },
+    {
+      "id": "at-KK26",
+      "patch": {
+        "canonicalEventId": "2026-korea-open"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/KK26/2026"
+      ]
+    },
+    {
+      "id": "kpga-202611000005M",
+      "patch": {
+        "canonicalEventId": "2026-genesis-championship"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
+    },
+    {
+      "id": "eur-401822707",
+      "patch": {
+        "canonicalEventId": "2026-genesis-championship"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
+    },
+    {
+      "id": "kpga-202611000018M",
+      "patch": {
+        "canonicalEventId": "2026-shinhan-donghae-open"
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+    },
+    {
+      "id": "jgto-3037",
+      "patch": {
+        "canonicalEventId": "2026-shinhan-donghae-open"
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+    },
+    {
+      "id": "jgto-3035",
+      "patch": {
+        "knownLiveOn": "2026-12-03"
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3035/leaderboard"
+      ]
+    },
+    {
+      "id": "pga-401811955",
+      "patch": {
+        "canonicalEventId": "2026-genesis-scottish-open",
+        "coSanctionedTours": [
+          "DP World Tour"
+        ]
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/dp-world-tour-announces-its-2026-global-tournament-schedule/"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "eventId": "eur-401822677",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 18562.05,
+        "currency": "EUR"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-dubai-invitational/"
+      ]
+    },
+    {
+      "eventId": "eur-401822681",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 6345.74,
+        "currency": "EUR"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-bapco-energies-bahrain-championship/"
+      ]
+    },
+    {
+      "eventId": "eur-401822682",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 10256.43,
+        "currency": "EUR"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-the-2026-qatar-masters/"
+      ]
+    },
+    {
+      "eventId": "eur-401822688",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "earnings": 22327.63,
+        "currency": "EUR"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-earned-at-2026-hero-indian-open/"
+      ]
+    },
+    {
+      "eventId": "at-MK26",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "pos": "T14",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/MK26/2026"
+      ]
+    },
+    {
+      "eventId": "at-MK26",
+      "playerId": "hwang-junggon",
+      "patch": {
+        "pos": "T31",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/MK26/2026"
+      ]
+    },
+    {
+      "eventId": "at-MK26",
+      "playerId": "lee-soomin",
+      "patch": {
+        "pos": "T44",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/MK26/2026"
+      ]
+    },
+    {
+      "eventId": "at-KK26",
+      "playerId": "lee-junghwan",
+      "patch": {
+        "pos": "T10",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/KK26/2026"
+      ]
+    },
+    {
+      "eventId": "at-KK26",
+      "playerId": "lee-soomin",
+      "patch": {
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.asiantour.com/tournament/KK26/2026"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "im-sungjae",
+      "patch": {
+        "earnings": 11774.16,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "cho-wooyoung",
+      "patch": {
+        "earnings": 10168.59,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
+    },
+    {
+      "eventId": "eur-401822707",
+      "playerId": "lee-soomin",
+      "patch": {
+        "earnings": 7135.86,
+        "currency": "EUR",
+        "earningsClass": "tourEquivalent"
+      },
+      "sources": [
+        "https://www.europeantour.com/dpworld-tour/news/articles/detail/points-and-prize-money-see-what-every-player-won-at-the-2026-genesis-championship/"
+      ]
+    },
+    {
+      "eventId": "jgto-3037",
+      "playerId": "moon-donghyun",
+      "patch": {
+        "name": "문동현",
+        "pos": "T12",
+        "toPar": "-10",
+        "strokes": 278,
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+    },
+    {
+      "eventId": "jgto-3037",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "name": "이태훈",
+        "pos": "T17",
+        "toPar": "-9",
+        "strokes": 279,
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+    },
+    {
+      "eventId": "jgto-3037",
+      "playerId": "hwang-junggon",
+      "patch": {
+        "name": "황중곤",
+        "pos": "T40",
+        "toPar": "-4",
+        "strokes": 284,
+        "earnings": null,
+        "currency": null
+      },
+      "sources": [
+        "https://www.jgto.org/tournament/3037/leaderboard"
+      ]
+    }
+  ],
+  "newEvents": [
+    {
+      "id": "kga-2026-korean-amateur",
+      "tour": "KGA (아마추어)",
+      "eventType": "amateur",
+      "name": "허정구배 제72회 한국아마추어골프선수권대회",
+      "start": "2026-09-08",
+      "end": "2026-09-11",
+      "state": "post",
+      "winner": "손제이",
+      "venue": "남서울 컨트리클럽",
+      "resultUrl": "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585",
+      "auditSources": [
+        "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585",
+        "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7064&partCode=1585"
+      ],
+      "results": [
+        {
+          "playerId": "son-jay",
+          "name": "손제이(아마)",
+          "pos": "1",
+          "toPar": "-12",
+          "strokes": 272,
+          "earnings": null,
+          "currency": null,
+          "earningsClass": "amateurNotApplicable",
+          "auditSources": [
+            "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585"
+          ]
+        }
+      ]
+    }
+  ]
+}

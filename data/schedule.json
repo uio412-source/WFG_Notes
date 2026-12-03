@@ -6,7 +6,16 @@
       "tour": "PGA TOUR",
       "name": "The Sentry",
       "start": "2026-01-08",
-      "end": "2026-01-11"
+      "end": "2026-01-11",
+      "state": "cancelled"
+    },
+    {
+      "id": "liv-promotions-2026",
+      "name": "LIV Golf Promotions",
+      "tour": "LIV Golf",
+      "start": "2026-01-08",
+      "end": "2026-01-11",
+      "state": "post"
     },
     {
       "id": "pga-401811928",
@@ -14,6 +23,14 @@
       "name": "Sony Open in Hawaii",
       "start": "2026-01-15",
       "end": "2026-01-18"
+    },
+    {
+      "id": "eur-401822677",
+      "name": "Dubai Invitational",
+      "tour": "DP World Tour",
+      "start": "2026-01-15",
+      "end": "2026-01-18",
+      "state": "post"
     },
     {
       "id": "pga-401811929",
@@ -30,6 +47,22 @@
       "end": "2026-02-01"
     },
     {
+      "id": "eur-401822681",
+      "name": "Bahrain Championship",
+      "tour": "DP World Tour",
+      "start": "2026-01-29",
+      "end": "2026-02-01",
+      "state": "post"
+    },
+    {
+      "id": "liv-401807532",
+      "name": "LIV Golf Riyadh",
+      "tour": "LIV Golf",
+      "start": "2026-02-04",
+      "end": "2026-02-07",
+      "state": "post"
+    },
+    {
       "id": "pga-401811931",
       "tour": "PGA TOUR",
       "name": "WM Phoenix Open",
@@ -37,11 +70,35 @@
       "end": "2026-02-08"
     },
     {
+      "id": "eur-401822682",
+      "name": "Qatar Masters",
+      "tour": "DP World Tour",
+      "start": "2026-02-05",
+      "end": "2026-02-08",
+      "state": "post"
+    },
+    {
+      "id": "at-PT26",
+      "name": "Philippine Golf Championship presented by Philippine Sports Commission",
+      "tour": "Asian Tour",
+      "start": "2026-02-05",
+      "end": "2026-02-08",
+      "state": "post"
+    },
+    {
       "id": "pga-401811932",
       "tour": "PGA TOUR",
       "name": "AT&T Pebble Beach Pro-Am",
       "start": "2026-02-12",
       "end": "2026-02-15"
+    },
+    {
+      "id": "liv-401804701",
+      "name": "LIV Golf Adelaide",
+      "tour": "LIV Golf",
+      "start": "2026-02-12",
+      "end": "2026-02-15",
+      "state": "post"
     },
     {
       "id": "pga-401811933",
@@ -72,11 +129,27 @@
       "end": "2026-03-08"
     },
     {
+      "id": "liv-401824806",
+      "name": "LIV Golf Hong Kong",
+      "tour": "LIV Golf",
+      "start": "2026-03-05",
+      "end": "2026-03-08",
+      "state": "post"
+    },
+    {
       "id": "pga-401811937",
       "tour": "PGA TOUR",
       "name": "THE PLAYERS Championship",
       "start": "2026-03-12",
       "end": "2026-03-15"
+    },
+    {
+      "id": "liv-401806356",
+      "name": "LIV Golf Singapore",
+      "tour": "LIV Golf",
+      "start": "2026-03-12",
+      "end": "2026-03-15",
+      "state": "post"
     },
     {
       "id": "pga-401811938",
@@ -86,11 +159,27 @@
       "end": "2026-03-22"
     },
     {
+      "id": "liv-401805587",
+      "name": "LIV Golf South Africa",
+      "tour": "LIV Golf",
+      "start": "2026-03-19",
+      "end": "2026-03-22",
+      "state": "post"
+    },
+    {
       "id": "pga-401811939",
       "tour": "PGA TOUR",
       "name": "Texas Children's Houston Open",
       "start": "2026-03-26",
       "end": "2026-03-29"
+    },
+    {
+      "id": "eur-401822688",
+      "name": "Hero Indian Open",
+      "tour": "DP World Tour",
+      "start": "2026-03-26",
+      "end": "2026-03-29",
+      "state": "post"
     },
     {
       "id": "pga-401811940",
@@ -114,11 +203,20 @@
       "end": "2026-04-19"
     },
     {
+      "id": "liv-401805795",
+      "name": "LIV Golf Mexico City",
+      "tour": "LIV Golf",
+      "start": "2026-04-16",
+      "end": "2026-04-19",
+      "state": "post"
+    },
+    {
       "id": "pga-401811943",
       "tour": "PGA TOUR",
       "name": "Zurich Classic of New Orleans",
       "start": "2026-04-23",
-      "end": "2026-04-26"
+      "end": "2026-04-26",
+      "state": "post"
     },
     {
       "id": "pga-401811944",
@@ -126,6 +224,24 @@
       "name": "Cadillac Championship",
       "start": "2026-04-30",
       "end": "2026-05-03"
+    },
+    {
+      "id": "kpga-202611000006M",
+      "name": "제45회 GS칼텍스 매경오픈",
+      "tour": "KPGA",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "state": "post",
+      "canonicalEventId": "2026-maekyung-open"
+    },
+    {
+      "id": "at-MK26",
+      "name": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "tour": "Asian Tour",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "state": "post",
+      "canonicalEventId": "2026-maekyung-open"
     },
     {
       "id": "pga-401811945",
@@ -142,11 +258,28 @@
       "end": "2026-05-10"
     },
     {
+      "id": "liv-401808353",
+      "name": "LIV Golf Virginia",
+      "tour": "LIV Golf",
+      "start": "2026-05-07",
+      "end": "2026-05-10",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "name": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
+      "tour": "근대5종",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "state": "post"
+    },
+    {
       "id": "pga-401811947",
       "tour": "PGA TOUR",
       "name": "PGA Championship",
       "start": "2026-05-14",
-      "end": "2026-05-17"
+      "end": "2026-05-17",
+      "state": "post"
     },
     {
       "id": "pga-401811948",
@@ -156,6 +289,24 @@
       "end": "2026-05-24"
     },
     {
+      "id": "kpga-202611000011M",
+      "name": "코오롱 제68회 한국오픈",
+      "tour": "KPGA",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "state": "post",
+      "canonicalEventId": "2026-korea-open"
+    },
+    {
+      "id": "at-KK26",
+      "name": "KOLON The 68th KOREA Open Golf Championship",
+      "tour": "Asian Tour",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "state": "post",
+      "canonicalEventId": "2026-korea-open"
+    },
+    {
       "id": "pga-401811949",
       "tour": "PGA TOUR",
       "name": "Charles Schwab Challenge",
@@ -163,11 +314,35 @@
       "end": "2026-05-31"
     },
     {
+      "id": "liv-401863937",
+      "name": "LIV Golf Korea",
+      "tour": "LIV Golf",
+      "start": "2026-05-28",
+      "end": "2026-05-31",
+      "state": "post"
+    },
+    {
       "id": "pga-401811950",
       "tour": "PGA TOUR",
       "name": "the Memorial Tournament pres. by Workday",
       "start": "2026-06-04",
       "end": "2026-06-07"
+    },
+    {
+      "id": "liv-401809165",
+      "name": "LIV Golf Andalucía",
+      "tour": "LIV Golf",
+      "start": "2026-06-04",
+      "end": "2026-06-07",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "name": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
+      "tour": "근대5종",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "state": "post"
     },
     {
       "id": "pga-401811951",
@@ -191,6 +366,22 @@
       "end": "2026-06-29"
     },
     {
+      "id": "liv-401817380",
+      "name": "LIV Golf Louisiana",
+      "tour": "LIV Golf",
+      "start": "2026-06-25",
+      "end": "2026-06-28",
+      "state": "postponed"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "name": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
+      "tour": "근대5종",
+      "start": "2026-06-26",
+      "end": "2026-06-28",
+      "state": "post"
+    },
+    {
       "id": "pga-401811954",
       "tour": "PGA TOUR",
       "name": "John Deere Classic",
@@ -202,7 +393,9 @@
       "tour": "PGA TOUR",
       "name": "Genesis Scottish Open",
       "start": "2026-07-09",
-      "end": "2026-07-12"
+      "end": "2026-07-12",
+      "state": "post",
+      "canonicalEventId": "2026-genesis-scottish-open"
     },
     {
       "id": "pga-401811956",
@@ -233,6 +426,14 @@
       "end": "2026-07-26"
     },
     {
+      "id": "liv-401804745",
+      "name": "LIV Golf United Kingdom",
+      "tour": "LIV Golf",
+      "start": "2026-07-23",
+      "end": "2026-07-26",
+      "state": "post"
+    },
+    {
       "id": "pga-401811960",
       "tour": "PGA TOUR",
       "name": "Rocket Classic",
@@ -245,6 +446,14 @@
       "name": "Wyndham Championship",
       "start": "2026-08-06",
       "end": "2026-08-09"
+    },
+    {
+      "id": "liv-401858200",
+      "name": "LIV Golf New York",
+      "tour": "LIV Golf",
+      "start": "2026-08-06",
+      "end": "2026-08-09",
+      "state": "post"
     },
     {
       "id": "pga-401811962",
@@ -261,11 +470,77 @@
       "end": "2026-08-23"
     },
     {
+      "id": "liv-401811430",
+      "name": "LIV Golf Indianapolis",
+      "tour": "LIV Golf",
+      "start": "2026-08-20",
+      "end": "2026-08-23",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "name": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
+      "tour": "근대5종",
+      "start": "2026-08-24",
+      "end": "2026-08-30",
+      "state": "post"
+    },
+    {
       "id": "pga-401811964",
       "tour": "PGA TOUR",
       "name": "TOUR Championship",
       "start": "2026-08-27",
       "end": "2026-08-30"
+    },
+    {
+      "id": "liv-401843581",
+      "name": "LIV Golf Michigan - Match Play",
+      "tour": "LIV Golf",
+      "start": "2026-08-27",
+      "end": "2026-08-29",
+      "state": "cancelled"
+    },
+    {
+      "id": "liv-401843582",
+      "name": "LIV Golf Michigan - Stroke Play",
+      "tour": "LIV Golf",
+      "start": "2026-08-30",
+      "end": "2026-08-30",
+      "state": "cancelled"
+    },
+    {
+      "id": "kga-2026-korean-amateur",
+      "name": "허정구배 제72회 한국아마추어골프선수권대회",
+      "tour": "KGA (아마추어)",
+      "start": "2026-09-08",
+      "end": "2026-09-11",
+      "state": "post"
+    },
+    {
+      "id": "kpga-202611000018M",
+      "name": "제42회 신한동해오픈",
+      "tour": "KPGA",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "state": "post",
+      "canonicalEventId": "2026-shinhan-donghae-open"
+    },
+    {
+      "id": "jgto-3037",
+      "name": "Shinhan Donghae Open",
+      "tour": "JGTO",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "state": "post",
+      "canonicalEventId": "2026-shinhan-donghae-open"
+    },
+    {
+      "id": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "name": "Asian Games, Aichi-Nagoya, Japan",
+      "tour": "근대5종",
+      "start": "2026-09-16",
+      "end": "2026-09-20",
+      "state": "post"
     },
     {
       "id": "pga-401850914",
@@ -279,7 +554,8 @@
       "tour": "PGA TOUR",
       "name": "Presidents Cup",
       "start": "2026-09-24",
-      "end": "2026-09-27"
+      "end": "2026-09-27",
+      "state": "post"
     },
     {
       "id": "pga-401850915",
@@ -301,6 +577,24 @@
       "name": "Butterfield Bermuda Championship",
       "start": "2026-10-22",
       "end": "2026-10-26"
+    },
+    {
+      "id": "eur-401822707",
+      "name": "Genesis Championship",
+      "tour": "DP World Tour",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "state": "post",
+      "canonicalEventId": "2026-genesis-championship"
+    },
+    {
+      "id": "kpga-202611000005M",
+      "name": "제네시스 챔피언십",
+      "tour": "KPGA",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "state": "post",
+      "canonicalEventId": "2026-genesis-championship"
     },
     {
       "id": "pga-401850978",
@@ -331,25 +625,18 @@
       "end": "2026-11-23"
     },
     {
-      "id": "pga-401850982",
-      "tour": "PGA TOUR",
-      "name": "Hero World Challenge",
-      "start": "2026-12-03",
-      "end": "2026-12-06"
-    },
-    {
-      "id": "pga-401909147",
-      "tour": "PGA TOUR",
-      "name": "PGA TOUR Q-School presented by Korn Ferry",
-      "start": "2026-12-10",
-      "end": "2026-12-13"
-    },
-    {
       "id": "eur-401921631",
       "tour": "DP World Tour",
       "name": "BMW Australian PGA Championship",
       "start": "2026-11-26",
       "end": "2026-11-29"
+    },
+    {
+      "id": "pga-401850982",
+      "tour": "PGA TOUR",
+      "name": "Hero World Challenge",
+      "start": "2026-12-03",
+      "end": "2026-12-06"
     },
     {
       "id": "eur-401921632",
@@ -364,6 +651,21 @@
       "name": "Nedbank Golf Challenge",
       "start": "2026-12-03",
       "end": "2026-12-06"
+    },
+    {
+      "id": "jgto-3035",
+      "name": "ゴルフ日本シリーズJTカップ",
+      "tour": "JGTO",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "state": "in"
+    },
+    {
+      "id": "pga-401909147",
+      "tour": "PGA TOUR",
+      "name": "PGA TOUR Q-School presented by Korn Ferry",
+      "start": "2026-12-10",
+      "end": "2026-12-13"
     },
     {
       "id": "eur-401921634",
@@ -577,6 +879,654 @@
     }
   ],
   "entries": [
+    {
+      "id": "liv-promotions-2026:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Promotions",
+      "start": "2026-01-08",
+      "end": "2026-01-11",
+      "eventId": "liv-promotions-2026",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822677:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Dubai Invitational",
+      "start": "2026-01-15",
+      "end": "2026-01-18",
+      "eventId": "eur-401822677",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822681:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Bahrain Championship",
+      "start": "2026-01-29",
+      "end": "2026-02-01",
+      "eventId": "eur-401822681",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401807532:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Riyadh",
+      "start": "2026-02-04",
+      "end": "2026-02-07",
+      "eventId": "liv-401807532",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822682:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Qatar Masters",
+      "start": "2026-02-05",
+      "end": "2026-02-08",
+      "eventId": "eur-401822682",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-PT26:cho-wooyoung",
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "tour": "Asian Tour",
+      "event": "Philippine Golf Championship presented by Philippine Sports Commission",
+      "start": "2026-02-05",
+      "end": "2026-02-08",
+      "eventId": "at-PT26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-PT26:lee-soomin",
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "tour": "Asian Tour",
+      "event": "Philippine Golf Championship presented by Philippine Sports Commission",
+      "start": "2026-02-05",
+      "end": "2026-02-08",
+      "eventId": "at-PT26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401804701:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Adelaide",
+      "start": "2026-02-12",
+      "end": "2026-02-15",
+      "eventId": "liv-401804701",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401824806:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Hong Kong",
+      "start": "2026-03-05",
+      "end": "2026-03-08",
+      "eventId": "liv-401824806",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401806356:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Singapore",
+      "start": "2026-03-12",
+      "end": "2026-03-15",
+      "eventId": "liv-401806356",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401805587:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf South Africa",
+      "start": "2026-03-19",
+      "end": "2026-03-22",
+      "eventId": "liv-401805587",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822688:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Hero Indian Open",
+      "start": "2026-03-26",
+      "end": "2026-03-29",
+      "eventId": "eur-401822688",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401805795:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Mexico City",
+      "start": "2026-04-16",
+      "end": "2026-04-19",
+      "eventId": "liv-401805795",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-MK26:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "Asian Tour",
+      "event": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "eventId": "at-MK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-MK26:hwang-junggon",
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "tour": "Asian Tour",
+      "event": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "eventId": "at-MK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-MK26:lee-soomin",
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "tour": "Asian Tour",
+      "event": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "eventId": "at-MK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-MK26:cho-wooyoung",
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "tour": "Asian Tour",
+      "event": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "eventId": "at-MK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-MK26:ahn-haecheon",
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "tour": "Asian Tour",
+      "event": "The 45th GS Caltex Maekyung Open Golf Championship",
+      "start": "2026-04-30",
+      "end": "2026-05-03",
+      "eventId": "at-MK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401808353:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Virginia",
+      "start": "2026-05-07",
+      "end": "2026-05-10",
+      "eventId": "liv-401808353",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior:shin-sumin",
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior:jun-woongtae",
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior:seong-seungmin",
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Pazardzhik, Bulgaria",
+      "start": "2026-05-13",
+      "end": "2026-05-17",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-pazardzhik-bulgaria-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "pga-401811947:im-sungjae",
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "tour": "PGA TOUR",
+      "event": "PGA Championship",
+      "start": "2026-05-14",
+      "end": "2026-05-17",
+      "eventId": "pga-401811947",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-KK26:lee-soomin",
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "tour": "Asian Tour",
+      "event": "KOLON The 68th KOREA Open Golf Championship",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "eventId": "at-KK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-KK26:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "Asian Tour",
+      "event": "KOLON The 68th KOREA Open Golf Championship",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "eventId": "at-KK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-KK26:ahn-haecheon",
+      "playerId": "ahn-haecheon",
+      "name": "안해천",
+      "tour": "Asian Tour",
+      "event": "KOLON The 68th KOREA Open Golf Championship",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "eventId": "at-KK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-KK26:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "Asian Tour",
+      "event": "KOLON The 68th KOREA Open Golf Championship",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "eventId": "at-KK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-KK26:cho-wooyoung",
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "tour": "Asian Tour",
+      "event": "KOLON The 68th KOREA Open Golf Championship",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "eventId": "at-KK26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401863937:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Korea",
+      "start": "2026-05-28",
+      "end": "2026-05-31",
+      "eventId": "liv-401863937",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401809165:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Andalucía",
+      "start": "2026-06-04",
+      "end": "2026-06-07",
+      "eventId": "liv-401809165",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior:seong-seungmin",
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior:jun-woongtae",
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior:shin-sumin",
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup, Budapest, Hungary",
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior:seong-seungmin",
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
+      "start": "2026-06-26",
+      "end": "2026-06-28",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior:jun-woongtae",
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
+      "start": "2026-06-26",
+      "end": "2026-06-28",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior:shin-sumin",
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Cup Final, Budapest, Hungary",
+      "start": "2026-06-26",
+      "end": "2026-06-28",
+      "eventId": "uipm-uipm-2026-pentathlon-world-cup-final-budapest-hungary-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401804745:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf United Kingdom",
+      "start": "2026-07-23",
+      "end": "2026-07-26",
+      "eventId": "liv-401804745",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401858200:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf New York",
+      "start": "2026-08-06",
+      "end": "2026-08-09",
+      "eventId": "liv-401858200",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "liv-401811430:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "LIV Golf",
+      "event": "LIV Golf Indianapolis",
+      "start": "2026-08-20",
+      "end": "2026-08-23",
+      "eventId": "liv-401811430",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio:seong-seungmin",
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
+      "start": "2026-08-24",
+      "end": "2026-08-30",
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio:jun-woongtae",
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
+      "start": "2026-08-24",
+      "end": "2026-08-30",
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio:shin-sumin",
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "tour": "근대5종",
+      "event": "UIPM 2026 Pentathlon World Championships, Guiyang, China",
+      "start": "2026-08-24",
+      "end": "2026-08-30",
+      "eventId": "uipm-uipm-2026-pentathlon-world-championships-guiyang-china-senio",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "kga-2026-korean-amateur:son-jay",
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "tour": "KGA (아마추어)",
+      "event": "허정구배 제72회 한국아마추어골프선수권대회",
+      "start": "2026-09-08",
+      "end": "2026-09-11",
+      "eventId": "kga-2026-korean-amateur",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "jgto-3037:hwang-junggon",
+      "playerId": "hwang-junggon",
+      "name": "황중곤",
+      "tour": "JGTO",
+      "event": "Shinhan Donghae Open",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "eventId": "jgto-3037",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "jgto-3037:moon-donghyun",
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "tour": "JGTO",
+      "event": "Shinhan Donghae Open",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "eventId": "jgto-3037",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "jgto-3037:lee-taehoon",
+      "playerId": "lee-taehoon",
+      "name": "이태훈",
+      "tour": "JGTO",
+      "event": "Shinhan Donghae Open",
+      "start": "2026-09-10",
+      "end": "2026-09-13",
+      "eventId": "jgto-3037",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-asian-games-aichi-nagoya-japan-senior:seong-seungmin",
+      "playerId": "seong-seungmin",
+      "name": "성승민",
+      "tour": "근대5종",
+      "event": "Asian Games, Aichi-Nagoya, Japan",
+      "start": "2026-09-16",
+      "end": "2026-09-20",
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-asian-games-aichi-nagoya-japan-senior:jun-woongtae",
+      "playerId": "jun-woongtae",
+      "name": "전웅태",
+      "tour": "근대5종",
+      "event": "Asian Games, Aichi-Nagoya, Japan",
+      "start": "2026-09-16",
+      "end": "2026-09-20",
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "uipm-asian-games-aichi-nagoya-japan-senior:shin-sumin",
+      "playerId": "shin-sumin",
+      "name": "신수민",
+      "tour": "근대5종",
+      "event": "Asian Games, Aichi-Nagoya, Japan",
+      "start": "2026-09-16",
+      "end": "2026-09-20",
+      "eventId": "uipm-asian-games-aichi-nagoya-japan-senior",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822707:im-sungjae",
+      "playerId": "im-sungjae",
+      "name": "임성재",
+      "tour": "DP World Tour",
+      "event": "Genesis Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822707:cho-wooyoung",
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "tour": "DP World Tour",
+      "event": "Genesis Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822707:lee-soomin",
+      "playerId": "lee-soomin",
+      "name": "이수민",
+      "tour": "DP World Tour",
+      "event": "Genesis Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822707:lee-junghwan",
+      "playerId": "lee-junghwan",
+      "name": "이정환",
+      "tour": "DP World Tour",
+      "event": "Genesis Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "eur-401822707:moon-donghyun",
+      "playerId": "moon-donghyun",
+      "name": "문동현",
+      "tour": "DP World Tour",
+      "event": "Genesis Championship",
+      "start": "2026-10-22",
+      "end": "2026-10-25",
+      "eventId": "eur-401822707",
+      "source": "audit",
+      "state": "post"
+    },
     {
       "id": "eur-401921632:lee-junghwan",
       "playerId": "lee-junghwan",

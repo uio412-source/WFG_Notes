@@ -1,0 +1,303 @@
+{
+  "events": [
+    {
+      "id": "pga-401811927",
+      "patch": {
+        "state": "cancelled",
+        "winner": null
+      },
+      "sources": [
+        "https://www.pgatour.com/article/news/latest/2025/10/22/pga-tour-announces-the-sentry-will-not-be-contested-in-2026-kapalua-hawaii"
+      ]
+    },
+    {
+      "id": "pga-401811943",
+      "patch": {
+        "winner": "Matt Fitzpatrick / Alex Fitzpatrick",
+        "eventType": "team"
+      },
+      "sources": [
+        "https://www.pgatour.com/tournaments/2026/zurich-classic-of-new-orleans/R2026018"
+      ]
+    },
+    {
+      "id": "pga-401824815",
+      "patch": {
+        "winner": "United States (17–13)",
+        "eventType": "teamMatchPlay",
+        "noPrize": true,
+        "results": [
+          {
+            "playerId": "im-sungjae",
+            "name": "임성재",
+            "pos": "출전",
+            "toPar": null,
+            "strokes": null,
+            "earnings": null,
+            "currency": "USD",
+            "earningsClass": "notApplicable",
+            "matchResult": "싱글: 샘 번스에 3&1 승",
+            "team": "International",
+            "sourceUrl": "https://www.pgatour.com/article/news/latest/2026/09/27/session-5-recap-presidents-cup-2026"
+          }
+        ]
+      },
+      "sources": [
+        "https://www.pgatour.com/article/news/latest/2026/09/27/session-5-recap-presidents-cup-2026",
+        "https://www.presidentscup.com/history"
+      ]
+    },
+    {
+      "id": "liv-401817380",
+      "patch": {
+        "state": "postponed",
+        "winner": null,
+        "dateStatus": "original"
+      },
+      "sources": [
+        "https://www.livgolf.com/news/statement-from-liv-golf-on-liv-golf-louisiana-2026"
+      ]
+    },
+    {
+      "id": "liv-401843581",
+      "patch": {
+        "state": "cancelled",
+        "winner": null
+      },
+      "sources": [
+        "https://www.livgolf.com/news/liv-golf-individual-and-team-winners-to-be-crowned-in-indianapolis"
+      ]
+    },
+    {
+      "id": "liv-401843582",
+      "patch": {
+        "state": "cancelled",
+        "winner": null
+      },
+      "sources": [
+        "https://www.livgolf.com/news/liv-golf-individual-and-team-winners-to-be-crowned-in-indianapolis"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "eventId": "pga-401811947",
+      "playerId": "im-sungjae",
+      "patch": {
+        "earnings": 0,
+        "bonusEarnings": 4300,
+        "bonusEarningsClass": "cutStipend",
+        "earningsClass": "cutStipend",
+        "earningsStatus": "official",
+        "officialEarnings": 0,
+        "bonusLabel": "컷 탈락 지급금"
+      },
+      "sources": [
+        "https://www.pgachampionship.com/news-media/articles/2026-pga-championship-prize-money-full-payout-breakdown",
+        "https://www.pgatour.com/tournaments/2026/pga-championship/R2026033/leaderboard"
+      ]
+    },
+    {
+      "eventId": "at-PT26",
+      "playerId": "cho-wooyoung",
+      "patch": {
+        "earnings": 90000,
+        "bonusEarnings": 10000,
+        "bonusEarningsClass": "clubLowRoundBonus",
+        "earningsStatus": "official",
+        "bonusLabel": "최저타 보너스"
+      },
+      "sources": [
+        "https://asiantour.com/blog/cho-shows-his-quality-with-breakthrough-victory-on-asian-tour"
+      ]
+    },
+    {
+      "eventId": "liv-401806356",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "currency": "USD",
+        "earningsStatus": "mediaCorroborated",
+        "reportedEarnings": 2250000,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
+      },
+      "sources": [
+        "https://www.livgolf.com/news/bryson-dechambeau-wins-playoff-aramco-liv-golf-singapore-4aces-gc-top-team-2026",
+        "https://www.si.com/golf/liv-golf-singapore-final-payouts-prize-money-results",
+        "https://www.golfmonthly.com/news/liv-golf-singapore-prize-money-payout-2026"
+      ]
+    },
+    {
+      "eventId": "liv-401807532",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401804701",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401824806",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401805587",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401805795",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401808353",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401863937",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401809165",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401804745",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified",
+        "strokes": null,
+        "toPar": null,
+        "completedRoundStrokes": 214,
+        "completedRoundToPar": "-2",
+        "partialRoundStrokes": 40
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.livgolf.com/leaderboard/2026/uk/player/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401858200",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "earningsStatus": "unverified"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee"
+      ]
+    },
+    {
+      "eventId": "liv-401811430",
+      "playerId": "lee-taehoon",
+      "patch": {
+        "earnings": null,
+        "currency": "USD",
+        "earningsStatus": "mediaCorroborated",
+        "reportedEarnings": 353500,
+        "reportedCurrency": "USD",
+        "earningsSourceStatus": "mediaCorroborated"
+      },
+      "sources": [
+        "https://www.livgolf.com/players/richard-t-lee",
+        "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-liv-golf-indianapolis",
+        "https://sports.yahoo.com/articles/liv-golf-indianapolis-2026-prize-001954492.html"
+      ]
+    }
+  ],
+  "newEvents": [
+    {
+      "id": "liv-promotions-2026",
+      "tour": "LIV Golf",
+      "name": "LIV Golf Promotions",
+      "start": "2026-01-08",
+      "end": "2026-01-11",
+      "state": "post",
+      "winner": "Richard T. Lee",
+      "source": "LIV Golf",
+      "resultUrl": "https://www.livgolf.com/news/liv-golf-promotions-lee-hellgren-kim-earn-wild-card-spots-for-2026?appview=true",
+      "venue": "Black Diamond Ranch",
+      "purse": "USD 1,500,000",
+      "eventType": "qualifier",
+      "noPrize": false,
+      "excludeFromOfficialMoney": true,
+      "sources": [
+        "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions",
+        "https://www.livgolf.com/news/liv-golf-promotions-lee-hellgren-kim-earn-wild-card-spots-for-2026?appview=true"
+      ],
+      "results": [
+        {
+          "playerId": "lee-taehoon",
+          "name": "이태훈",
+          "pos": "1",
+          "toPar": "-11",
+          "strokes": null,
+          "scoreScope": "final36HolesAfterReset",
+          "earnings": 200000,
+          "currency": "USD",
+          "earningsClass": "qualifier",
+          "earningsStatus": "official",
+          "sourceUrl": "https://www.livgolf.com/news/first-look-2026-liv-golf-promotions"
+        }
+      ]
+    }
+  ],
+  "year": 2026
+}
