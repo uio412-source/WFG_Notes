@@ -500,7 +500,14 @@
   // ---------- 후원선수 ----------
   function seasonRows() {
     const rows = [];
-    for (const ev of seasonEvents()) for (const r of ev.results || []) rows.push({ ev, r });
+    // 공동주관 대회(예: 제네시스=KPGA+DP월드, 신한동해=KPGA+JGTO)는 같은 선수·같은 시작일·같은 순위면 1건으로 (상금 있는 쪽 우선)
+    const key = new Map();
+    for (const ev of seasonEvents()) for (const r of ev.results || []) {
+      const k = `${r.playerId}|${ev.start}|${r.pos}`;
+      const prev = key.get(k);
+      if (!prev) { key.set(k, rows.length); rows.push({ ev, r }); continue; }
+      if (!rows[prev].r.earnings && r.earnings) rows[prev] = { ev, r };
+    }
     for (const x of S.notes.playerSchedules) if (x.result) rows.push({ ev: { id: x.id, tour: x.tour, name: x.event, start: x.start, end: x.end, state: 'post', manual: true }, r: { playerId: x.playerId, name: playerName(x.playerId), pos: x.result, toPar: '-', earnings: 0 } });
     return rows;
   }
@@ -519,12 +526,13 @@
         <button data-t="season" class="${tab === 'season' ? 'on' : ''}">${year} 시즌 성적</button>
         <button data-t="live" class="${tab === 'live' ? 'on' : ''}">실시간 성적</button>
         <button data-t="upcoming" class="${tab === 'upcoming' ? 'on' : ''}">다가오는 일정</button>
-        <button data-t="alerts" class="${tab === 'alerts' ? 'on' : ''}">Top10 알림 기록</button>
       </div>
       <div id="pBody"></div>`;
     $$('.tabs button', el).forEach((b) => b.onclick = () => { S.playerTab = b.dataset.t; renderPlayers(); });
     const body = $('#pBody');
-    body.innerHTML = tab === 'season' ? seasonView() : tab === 'live' ? liveView() : tab === 'upcoming' ? upcomingView() : alertsView();
+    if (!['season', 'live', 'upcoming'].includes(tab)) S.playerTab = 'season';
+    body.innerHTML = S.playerTab === 'live' ? liveView() : S.playerTab === 'upcoming' ? upcomingView() : seasonView();
+    $$('[data-pc]', body).forEach((c) => c.onclick = () => playerModal(c.dataset.pc));
     $$('[data-ps]', body).forEach((r) => r.onclick = (e) => { e.stopPropagation(); playerScheduleForm(S.notes.playerSchedules.find((x) => x.id === r.dataset.ps)); });
     $$('[data-url]', body).forEach((r) => r.onclick = () => window.open(r.dataset.url, '_blank', 'noopener'));
     $$('[data-sp]', body).forEach((c) => c.onclick = () => { S.seasonPlayer = c.dataset.sp; renderPlayers(); });
@@ -543,11 +551,12 @@
       return { p, n: played.length, win: played.filter((x) => isWin(x.r.pos)).length, top10: played.filter((x) => isTop10(x.r.pos)).length, cut: played.filter((x) => /CUT/.test(x.r.pos)).length, krw, usd, best: best.length ? Math.min(...best) : null };
     });
     const cards = sum.map((s) => `
-      <div class="pcard ${S.seasonPlayer === s.p.id ? 'sel' : ''}" data-sp="${S.seasonPlayer === s.p.id ? 'all' : s.p.id}">
+      <div class="pcard" data-pc="${s.p.id}" title="눌러서 출전 대회별 성적 보기">
         <div class="nm">${s.p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(s.p.name)}</div>
         <div class="tr">${esc(s.p.tours.join(' · '))}</div>
         <div class="stats"><span><b>${s.n}</b>출전</span><span><b>${s.win}</b>우승</span><span><b>${s.top10}</b>Top10</span>${s.p.sport === 'golf' ? `<span><b>${s.cut}</b>컷탈락</span>` : `<span><b>${s.best ?? '-'}</b>최고순위</span>`}</div>
         ${s.krw || s.usd ? `<div class="ln">상금 ${s.krw ? money({ earnings: s.krw, currency: 'KRW' }) : ''}${s.krw && s.usd ? ' + ' : ''}${s.usd ? money({ earnings: s.usd, currency: 'USD' }) : ''}</div>` : ''}
+        <div class="go" style="margin-top:6px">출전 대회별 성적 보기 ›</div>
       </div>`).join('');
     let rows = all.filter((x) => isDone(x.ev) || x.ev.state === 'in');
     if (S.seasonPlayer !== 'all') rows = rows.filter((x) => x.r.playerId === S.seasonPlayer);
@@ -558,7 +567,7 @@
       <div class="pgrid" style="margin-bottom:14px">${cards}</div>
       <div class="row between" style="margin-bottom:8px">
         <div class="chips">${tours.map((t) => `<button class="chip ${S.seasonTour === t ? 'on' : ''}" data-st="${esc(t)}">${t === 'all' ? '전체 투어' : esc(t)}</button>`).join('')}</div>
-        <span class="sub">${rows.length}경기 · 행을 누르면 공식 결과 페이지 ↗ ${S.seasonPlayer !== 'all' ? `· <a href="#" data-sp="all">선수 필터 해제</a>` : '· 선수 카드를 누르면 해당 선수만 보기'}</span>
+        <span class="sub">${rows.length}경기 · 행을 누르면 공식 결과 페이지 ↗ · 선수 카드를 누르면 출전 대회별 성적</span>
       </div>
       <div class="card tbl-wrap" style="padding:0"><table class="stable">
         <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>선수</th><th>순위</th><th>최종타수</th><th>획득상금</th><th></th></tr></thead>
@@ -613,11 +622,35 @@
       <thead><tr><th>기간</th><th>선수</th><th>투어</th><th>대회</th><th>구분</th></tr></thead>
       <tbody>${list.map((x) => `<tr ${x.id ? `data-ps="${x.id}" class="click"` : ''}><td class="nowrap">${fmtRange(x.start, x.end)}</td><td><b>${esc(x.name)}</b></td><td>${tourBadge(x.tour)}</td><td>${esc(x.event)}</td><td><span class="tag ${x.src === '자동' ? 'auto' : 'manual'}">${x.src}</span></td></tr>`).join('') || '<tr><td colspan="5" class="empty">예정된 출전 일정이 없습니다.</td></tr>'}</tbody></table></div>`;
   }
-  function alertsView() {
-    const a = S.alerts.alerts || [];
-    return `<div class="row between" style="margin-bottom:10px"><span class="sub">알림은 GitHub 알림(메일) · ntfy · 텔레그램 중 설정된 채널로 발송됩니다. 설정 방법은 README 참고.</span>
-      <button class="btn sm" id="notifBtn">🔔 브라우저 알림 켜기</button></div>
-      <div class="card">${a.length ? a.map((x) => `<div class="memo"><div class="sub">${fmtFull(x.time)}</div><div>${esc(x.message)}</div></div>`).join('') : '<div class="empty">아직 발송된 알림이 없습니다.</div>'}</div>`;
+  // 선수 카드 클릭 → 출전 대회별 성적 · 상금
+  function playerModal(pid) {
+    const p = S.players.find((x) => x.id === pid);
+    if (!p) return;
+    const rows = seasonRows().filter((x) => x.r.playerId === pid && (isDone(x.ev) || x.ev.state === 'in'))
+      .sort((a, b) => (b.ev.start || '').localeCompare(a.ev.start || ''));
+    const upcoming = seasonRows().filter((x) => x.r.playerId === pid && !isDone(x.ev) && x.ev.state !== 'in');
+    const tot = {};
+    rows.forEach(({ r }) => { if (r.earnings) tot[r.currency] = (tot[r.currency] || 0) + r.earnings; });
+    const totTxt = Object.entries(tot).map(([c, n]) => money({ earnings: n, currency: c })).join(' + ') || '-';
+    const body = rows.map(({ ev, r }) => `
+      <tr class="${isWin(r.pos) ? 'win' : isTop10(r.pos) ? 'top10' : ''} ${ev.resultUrl ? 'click' : ''}" ${ev.resultUrl ? `data-url="${esc(ev.resultUrl)}"` : ''}>
+        <td class="nowrap">${fmtRange(ev.start, ev.end)}</td><td>${tourBadge(ev.tour)}</td>
+        <td>${esc(ev.name)}${ev.state === 'in' ? ' <span class="tag live">LIVE</span>' : ''}</td>
+        <td class="pos">${esc(r.pos)}${isWin(r.pos) ? ' 🏆' : ''}</td>
+        <td class="nowrap">${esc(r.toPar)}${r.strokes ? ` <span class="sub">(${r.strokes})</span>` : ''}</td>
+        <td class="nowrap">${money(r, ev)}</td>
+      </tr>`).join('');
+    openModal(`
+      <h3>${p.sport === 'pentathlon' ? '🤺' : '⛳'} ${esc(p.name)} <span class="sub">${esc(p.tours.join(' · '))}</span></h3>
+      <p class="sub">${S.season.year || ''} 시즌 ${rows.length}개 대회 · 획득상금 합계 <b>${totTxt}</b>${upcoming.length ? ` · 예정 ${upcoming.map((x) => esc(x.ev.name)).join(', ')}` : ''}</p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>기간</th><th>투어</th><th>대회</th><th>순위</th><th>${p.sport === 'pentathlon' ? '점수' : '최종타수'}</th><th>상금</th></tr></thead>
+        <tbody>${body || '<tr><td colspan="6" class="empty">출전 기록이 없습니다.</td></tr>'}</tbody>
+      </table></div>
+      <p class="sub">행을 누르면 해당 대회 공식 결과 페이지가 열립니다.</p>
+      <div class="modal-actions"><button class="btn" data-close>닫기</button></div>`, (b) => {
+      $$('[data-url]', b).forEach((tr) => tr.onclick = () => window.open(tr.dataset.url, '_blank', 'noopener'));
+    }, true);
   }
   function playerScheduleForm(x) {
     const isNew = !x.id;
