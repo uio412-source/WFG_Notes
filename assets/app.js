@@ -13,7 +13,7 @@
     KPGA: { c: '#1a8a4c', s: 'KPGA' },
     'PGA TOUR': { c: '#0b2a63', s: 'PGA' },
     'LIV Golf': { c: '#222', s: 'LIV' },
-    'DP World Tour': { c: '#0f7c8c', s: 'DPWT' },
+    'DP World Tour': { c: '#0f7c8c', s: 'DP' },
     'Asian Tour': { c: '#c8102e', s: 'ASIA' },
     JGTO: { c: '#e07b00', s: 'JGTO' },
     '근대5종': { c: '#7b48a8', s: '근대5종' },
