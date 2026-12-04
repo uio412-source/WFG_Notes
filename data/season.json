@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-03T23:42:31.322Z",
+ "updated": "2026-12-04T22:54:59.983Z",
  "tours": {
   "PGA TOUR": [
    {
@@ -1008,7 +1008,7 @@
    {
     "id": "pga-401909147",
     "tour": "PGA TOUR",
-    "name": "PGA TOUR Q-School presented by Korn Ferry",
+    "name": "PGA Tour Q-School presented by Korn Ferry",
     "start": "2026-12-10",
     "end": "2026-12-13",
     "state": "pre",
