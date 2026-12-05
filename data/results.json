@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:54:07.060Z",
+  "updated": "2026-12-05T20:49:12.829Z",
   "events": [
     {
       "id": "eur-401921632",
@@ -10,7 +10,7 @@
       "end": "2026-12-06",
       "state": "in",
       "detail": "In Progress",
-      "round": 2,
+      "round": 3,
       "fieldSize": 156,
       "leaders": [
         {
@@ -46,12 +46,13 @@
           "thru": "-",
           "rounds": [
             69,
-            72
+            72,
+            0
           ],
           "top10": false
         }
       ],
-      "updated": "2026-12-05T19:54:07.056Z"
+      "updated": "2026-12-05T20:49:12.826Z"
     }
   ]
 }
