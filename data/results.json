@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:58:02.646Z",
+  "updated": "2026-12-06T14:49:13.701Z",
   "events": [
     {
       "id": "eur-401921632",
@@ -8,17 +8,17 @@
       "name": "Capital.com Australian Open",
       "start": "2026-12-03",
       "end": "2026-12-06",
-      "state": "in",
-      "detail": "In Progress",
-      "round": 4,
+      "state": "post",
+      "detail": "Final",
+      "round": 5,
       "fieldSize": 156,
       "leaders": [
         {
-          "name": "Ryo Hisatsune",
+          "name": "Joaquín Niemann",
           "total": "-14"
         },
         {
-          "name": "Joaquín Niemann",
+          "name": "Ryo Hisatsune",
           "total": "-14"
         },
         {
@@ -39,11 +39,11 @@
           "playerId": "lee-junghwan",
           "name": "이정환",
           "espnName": "Junghwan Lee",
-          "position": 28,
-          "positionText": "T28",
+          "position": 29,
+          "positionText": "T29",
           "total": "-3",
           "today": "-1",
-          "thru": "-",
+          "thru": "F",
           "rounds": [
             69,
             72,
@@ -53,7 +53,7 @@
           "top10": false
         }
       ],
-      "updated": "2026-12-06T13:58:02.644Z"
+      "updated": "2026-12-06T14:49:13.698Z"
     }
   ]
 }
