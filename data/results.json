@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:50:54.190Z",
+  "updated": "2026-12-06T13:58:02.646Z",
   "events": [
     {
       "id": "eur-401921632",
@@ -14,24 +14,24 @@
       "fieldSize": 156,
       "leaders": [
         {
+          "name": "Ryo Hisatsune",
+          "total": "-14"
+        },
+        {
           "name": "Joaquín Niemann",
+          "total": "-14"
+        },
+        {
+          "name": "Min Woo Lee",
           "total": "-13"
         },
         {
-          "name": "Elvis Smylie",
-          "total": "-9"
-        },
-        {
-          "name": "Byeong Hun An",
-          "total": "-9"
-        },
-        {
           "name": "Marc Leishman",
-          "total": "-9"
+          "total": "-12"
         },
         {
-          "name": "Kiradech Aphibarnrat",
-          "total": "-8"
+          "name": "Elvis Smylie",
+          "total": "-11"
         }
       ],
       "players": [
@@ -39,21 +39,21 @@
           "playerId": "lee-junghwan",
           "name": "이정환",
           "espnName": "Junghwan Lee",
-          "position": 30,
-          "positionText": "T30",
-          "total": "-2",
-          "today": "-",
+          "position": 28,
+          "positionText": "T28",
+          "total": "-3",
+          "today": "-1",
           "thru": "-",
           "rounds": [
             69,
             72,
             70,
-            0
+            70
           ],
           "top10": false
         }
       ],
-      "updated": "2026-12-06T12:50:54.188Z"
+      "updated": "2026-12-06T13:58:02.644Z"
     }
   ]
 }
