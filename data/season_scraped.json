@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-05T22:41:36.739Z",
+ "updated": "2026-12-07T22:57:05.689Z",
  "tours": {
   "KPGA": [
    {
@@ -1774,19 +1774,6 @@
   ],
   "JGTO": [
    {
-    "id": "jgto-3035",
-    "tour": "JGTO",
-    "name": "ゴルフ日本シリーズJTカップ",
-    "venue": "東京よみうりカントリークラブ （東京都）",
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "winner": null,
-    "purse": "¥130,000,000",
-    "state": "pre",
-    "results": [],
-    "resultUrl": "https://www.jgto.org/tournament/3035/leaderboard"
-   },
-   {
     "id": "jgto-3068",
     "tour": "JGTO",
     "name": "ISPS HANDA Japan-Australasia Championship",
@@ -2082,6 +2069,19 @@
     "state": "post",
     "results": [],
     "resultUrl": "https://www.jgto.org/tournament/3030/leaderboard"
+   },
+   {
+    "id": "jgto-3035",
+    "tour": "JGTO",
+    "name": "ゴルフ日本シリーズJTカップ",
+    "venue": "東京よみうりカントリークラブ （東京都）",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "winner": "勝俣　陵",
+    "purse": "¥130,000,000",
+    "state": "post",
+    "results": [],
+    "resultUrl": "https://www.jgto.org/tournament/3035/leaderboard"
    }
   ],
   "근대5종": [
