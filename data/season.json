@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "updated": "2026-12-09T23:09:59.919Z",
+ "updated": "2026-12-10T23:15:29.623Z",
  "tours": {
   "PGA TOUR": [
    {
@@ -1011,7 +1011,7 @@
     "name": "PGA Tour Q-School presented by Korn Ferry",
     "start": "2026-12-10",
     "end": "2026-12-13",
-    "state": "pre",
+    "state": "in",
     "winner": null,
     "results": [],
     "source": "ESPN",
