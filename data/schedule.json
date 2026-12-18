@@ -716,6 +716,14 @@
       "end": "2026-11-01"
     },
     {
+      "id": "aac-2026-asia-pacific-amateur",
+      "name": "2026 아시아·태평양 아마추어 선수권대회",
+      "tour": "KGA (아마추어)",
+      "start": "2026-10-29",
+      "end": "2026-11-01",
+      "state": "post"
+    },
+    {
       "id": "pga-401850979",
       "tour": "PGA TOUR",
       "name": "World Wide Technology Championship",
@@ -728,6 +736,14 @@
       "name": "Austin Championship pres. by Compliance Solutions",
       "start": "2026-11-12",
       "end": "2026-11-16"
+    },
+    {
+      "id": "at-PH26",
+      "name": "Philippine Open presented by Philippine Sports Commission",
+      "tour": "Asian Tour",
+      "start": "2026-11-12",
+      "end": "2026-11-15",
+      "state": "post"
     },
     {
       "id": "pga-401850981",
@@ -778,6 +794,22 @@
       "tour": "JGTO",
       "start": "2026-12-03",
       "end": "2026-12-06",
+      "state": "post"
+    },
+    {
+      "id": "mga-2026-malaysian-amateur",
+      "name": "제122회 말레이시아 아마추어 오픈",
+      "tour": "KGA (아마추어)",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "state": "post"
+    },
+    {
+      "id": "mga-2026-saujana-amateur",
+      "name": "제36회 사우자나 아마추어 챔피언십",
+      "tour": "KGA (아마추어)",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
       "state": "post"
     },
     {
@@ -1828,6 +1860,30 @@
       "state": "post"
     },
     {
+      "id": "aac-2026-asia-pacific-amateur:son-jay",
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "tour": "KGA (아마추어)",
+      "event": "2026 아시아·태평양 아마추어 선수권대회",
+      "start": "2026-10-29",
+      "end": "2026-11-01",
+      "eventId": "aac-2026-asia-pacific-amateur",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "at-PH26:cho-wooyoung",
+      "playerId": "cho-wooyoung",
+      "name": "조우영",
+      "tour": "Asian Tour",
+      "event": "Philippine Open presented by Philippine Sports Commission",
+      "start": "2026-11-12",
+      "end": "2026-11-15",
+      "eventId": "at-PH26",
+      "source": "audit",
+      "state": "post"
+    },
+    {
       "id": "dpwt-2027100:lee-junghwan",
       "playerId": "lee-junghwan",
       "name": "이정환",
@@ -1849,6 +1905,30 @@
       "end": "2026-12-06",
       "eventId": "eur-401921632",
       "source": "auto"
+    },
+    {
+      "id": "mga-2026-malaysian-amateur:son-jay",
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "tour": "KGA (아마추어)",
+      "event": "제122회 말레이시아 아마추어 오픈",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "eventId": "mga-2026-malaysian-amateur",
+      "source": "audit",
+      "state": "post"
+    },
+    {
+      "id": "mga-2026-saujana-amateur:son-jay",
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "tour": "KGA (아마추어)",
+      "event": "제36회 사우자나 아마추어 챔피언십",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "eventId": "mga-2026-saujana-amateur",
+      "source": "audit",
+      "state": "post"
     }
   ]
 }

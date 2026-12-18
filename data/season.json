@@ -4388,11 +4388,14 @@
      {
       "playerId": "cho-wooyoung",
       "name": "조우영",
-      "pos": "18",
+      "pos": "T18",
       "toPar": "-4",
       "strokes": 276,
       "earnings": 10781.25,
-      "currency": "USD"
+      "currency": "USD",
+      "auditSources": [
+       "https://www.owgr.com/events/philippine-open-presented-by-philippine-sports-commission-11661"
+      ]
      }
     ],
     "resultUrl": "https://www.asiantour.com/tournament/PH26/2026",
@@ -5140,6 +5143,107 @@
       "earningsClass": "amateurNotApplicable",
       "auditSources": [
        "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7071&partCode=1585"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aac-2026-asia-pacific-amateur",
+    "tour": "KGA (아마추어)",
+    "eventType": "amateur",
+    "name": "2026 아시아·태평양 아마추어 선수권대회",
+    "start": "2026-10-29",
+    "end": "2026-11-01",
+    "state": "post",
+    "winner": null,
+    "venue": "테 아라이 링크스 사우스 코스",
+    "resultUrl": "https://www.aacgolf.com/leaderboard/2026",
+    "auditSources": [
+     "https://www.aacgolf.com/leaderboard/2026",
+     "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7123&partCode=1585",
+     "https://www.yna.co.kr/view/AKR20261101024500007"
+    ],
+    "results": [
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "T20",
+      "toPar": "+8",
+      "strokes": 292,
+      "earnings": null,
+      "currency": null,
+      "earningsClass": "amateurNotApplicable",
+      "sourceUrl": "https://www.aacgolf.com/leaderboard/2026",
+      "auditSources": [
+       "https://www.aacgolf.com/leaderboard/2026",
+       "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7123&partCode=1585",
+       "https://www.yna.co.kr/view/AKR20261101024500007"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mga-2026-malaysian-amateur",
+    "tour": "KGA (아마추어)",
+    "eventType": "amateur",
+    "name": "제122회 말레이시아 아마추어 오픈",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "state": "post",
+    "winner": null,
+    "venue": "이스트우드 밸리 골프 앤드 컨트리클럽",
+    "resultUrl": "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7145&partCode=1585",
+    "auditSources": [
+     "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7145&partCode=1585",
+     "https://mgaonline.com.my/112nd-malaysian-amateur-open/"
+    ],
+    "results": [
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "8",
+      "toPar": "+3",
+      "strokes": 291,
+      "earnings": null,
+      "currency": null,
+      "earningsClass": "amateurNotApplicable",
+      "sourceUrl": "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7145&partCode=1585",
+      "auditSources": [
+       "https://www.kgagolf.or.kr/web/media/newsDetail?boardCode=7145&partCode=1585",
+       "https://mgaonline.com.my/112nd-malaysian-amateur-open/"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mga-2026-saujana-amateur",
+    "tour": "KGA (아마추어)",
+    "eventType": "amateur",
+    "name": "제36회 사우자나 아마추어 챔피언십",
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "state": "post",
+    "winner": "손제이",
+    "venue": "사우자나 골프 앤드 컨트리클럽 팜 코스",
+    "resultUrl": "https://www.thestar.com.my/sport/golf/2026/12/11/je-yi-keeps-south-korean-flag-flying-at-saujana",
+    "auditSources": [
+     "https://www.thestar.com.my/sport/golf/2026/12/11/je-yi-keeps-south-korean-flag-flying-at-saujana",
+     "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7146&partCode=1585"
+    ],
+    "results": [
+     {
+      "playerId": "son-jay",
+      "name": "손제이(아마)",
+      "pos": "1",
+      "toPar": "-6",
+      "strokes": 210,
+      "earnings": null,
+      "currency": null,
+      "earningsClass": "amateurNotApplicable",
+      "sourceUrl": "https://www.thestar.com.my/sport/golf/2026/12/11/je-yi-keeps-south-korean-flag-flying-at-saujana",
+      "auditSources": [
+       "https://www.thestar.com.my/sport/golf/2026/12/11/je-yi-keeps-south-korean-flag-flying-at-saujana",
+       "https://kgagolf.or.kr/web/media/newsDetail?boardCode=7146&partCode=1585"
       ]
      }
     ]
