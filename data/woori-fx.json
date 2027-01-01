@@ -2147,6 +2147,201 @@
           "unit": 1
         }
       }
+    },
+    "2026-12": {
+      "date": "2026-12-31",
+      "announcedAt": "2026.12.31 08:34:20",
+      "source": "https://spot.wooribank.com/pot/jcc?withyou=FXXRT0011&__ID=c008329&NTC_DIS=B&BAS_DT=20261231",
+      "rates": {
+        "USD": {
+          "rate": 1335,
+          "unit": 1
+        },
+        "JPY": {
+          "rate": 821.99,
+          "unit": 100
+        },
+        "EUR": {
+          "rate": 1414.76,
+          "unit": 1
+        },
+        "GBP": {
+          "rate": 1695.58,
+          "unit": 1
+        },
+        "CAD": {
+          "rate": 925.51,
+          "unit": 1
+        },
+        "CHF": {
+          "rate": 1536.43,
+          "unit": 1
+        },
+        "HKD": {
+          "rate": 170.25,
+          "unit": 1
+        },
+        "CNY": {
+          "rate": 200.54,
+          "unit": 1
+        },
+        "THB": {
+          "rate": 39.26,
+          "unit": 1
+        },
+        "IDR": {
+          "rate": 7.22,
+          "unit": 100
+        },
+        "SEK": {
+          "rate": 125.99,
+          "unit": 1
+        },
+        "AUD": {
+          "rate": 863.81,
+          "unit": 1
+        },
+        "DKK": {
+          "rate": 189.26,
+          "unit": 1
+        },
+        "NOK": {
+          "rate": 133.43,
+          "unit": 1
+        },
+        "SAR": {
+          "rate": 355.62,
+          "unit": 1
+        },
+        "KWD": {
+          "rate": 4301.59,
+          "unit": 1
+        },
+        "BHD": {
+          "rate": 3540.17,
+          "unit": 1
+        },
+        "AED": {
+          "rate": 363.5,
+          "unit": 1
+        },
+        "SGD": {
+          "rate": 1024.67,
+          "unit": 1
+        },
+        "MYR": {
+          "rate": 320.34,
+          "unit": 1
+        },
+        "NZD": {
+          "rate": 713.76,
+          "unit": 1
+        },
+        "TWD": {
+          "rate": 40.37,
+          "unit": 1
+        },
+        "PHP": {
+          "rate": 20.81,
+          "unit": 1
+        },
+        "VND": {
+          "rate": 5.14,
+          "unit": 100
+        },
+        "PLN": {
+          "rate": 318.4,
+          "unit": 1
+        },
+        "RUB": {
+          "rate": 16.01,
+          "unit": 1
+        },
+        "ZAR": {
+          "rate": 74.23,
+          "unit": 1
+        },
+        "INR": {
+          "rate": 14.25,
+          "unit": 1
+        },
+        "PKR": {
+          "rate": 4.83,
+          "unit": 1
+        },
+        "BDT": {
+          "rate": 10.66,
+          "unit": 1
+        },
+        "EGP": {
+          "rate": 25.01,
+          "unit": 1
+        },
+        "MXN": {
+          "rate": 66.69,
+          "unit": 1
+        },
+        "BRL": {
+          "rate": 233.48,
+          "unit": 1
+        },
+        "BND": {
+          "rate": 1024.67,
+          "unit": 1
+        },
+        "ILS": {
+          "rate": 400.54,
+          "unit": 1
+        },
+        "JOD": {
+          "rate": 1882.93,
+          "unit": 1
+        },
+        "CZK": {
+          "rate": 57.8,
+          "unit": 1
+        },
+        "MNT": {
+          "rate": 0.37,
+          "unit": 1
+        },
+        "FJD": {
+          "rate": 573.99,
+          "unit": 1
+        },
+        "KHR": {
+          "rate": 32.7,
+          "unit": 100
+        },
+        "TRY": {
+          "rate": 25.77,
+          "unit": 1
+        },
+        "HUF": {
+          "rate": 3.89,
+          "unit": 1
+        },
+        "QAR": {
+          "rate": 366.09,
+          "unit": 1
+        },
+        "KZT": {
+          "rate": 2.95,
+          "unit": 1
+        },
+        "NPR": {
+          "rate": 8.91,
+          "unit": 1
+        },
+        "XAU": {
+          "rate": 151211.34,
+          "unit": 1
+        },
+        "XAG": {
+          "rate": 1736.11,
+          "unit": 1
+        }
+      }
     }
   }
 }

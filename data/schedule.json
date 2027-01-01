@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:18:38.244Z",
+  "updated": "2027-01-01T02:33:30.807Z",
   "tourEvents": [
     {
       "id": "pga-401811927",
@@ -242,15 +242,6 @@
       "end": "2026-05-03"
     },
     {
-      "id": "kpga-202611000006M",
-      "name": "제45회 GS칼텍스 매경오픈",
-      "tour": "KPGA",
-      "start": "2026-04-30",
-      "end": "2026-05-03",
-      "state": "post",
-      "canonicalEventId": "2026-maekyung-open"
-    },
-    {
       "id": "at-MK26",
       "name": "The 45th GS Caltex Maekyung Open Golf Championship",
       "tour": "Asian Tour",
@@ -311,15 +302,6 @@
       "name": "THE CJ CUP Byron Nelson",
       "start": "2026-05-21",
       "end": "2026-05-24"
-    },
-    {
-      "id": "kpga-202611000011M",
-      "name": "코오롱 제68회 한국오픈",
-      "tour": "KPGA",
-      "start": "2026-05-21",
-      "end": "2026-05-24",
-      "state": "post",
-      "canonicalEventId": "2026-korea-open"
     },
     {
       "id": "at-KK26",
@@ -605,15 +587,6 @@
       "state": "post"
     },
     {
-      "id": "kpga-202611000018M",
-      "name": "제42회 신한동해오픈",
-      "tour": "KPGA",
-      "start": "2026-09-10",
-      "end": "2026-09-13",
-      "state": "post",
-      "canonicalEventId": "2026-shinhan-donghae-open"
-    },
-    {
       "id": "jgto-3037",
       "name": "Shinhan Donghae Open",
       "tour": "JGTO",
@@ -694,15 +667,6 @@
       "id": "eur-401822707",
       "name": "Genesis Championship",
       "tour": "DP World Tour",
-      "start": "2026-10-22",
-      "end": "2026-10-25",
-      "state": "post",
-      "canonicalEventId": "2026-genesis-championship"
-    },
-    {
-      "id": "kpga-202611000005M",
-      "name": "제네시스 챔피언십",
-      "tour": "KPGA",
       "start": "2026-10-22",
       "end": "2026-10-25",
       "state": "post",

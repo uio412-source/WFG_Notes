@@ -1,6 +1,6 @@
 {
- "year": 2026,
- "updated": "2026-12-31T02:13:56.339Z",
+ "year": 2027,
+ "updated": "2027-01-01T02:30:19.441Z",
  "tours": {
   "KPGA": [
    {
@@ -8,8 +8,8 @@
     "name": "제21회 DB손해보험 프로미 오픈",
     "venue": "라비에벨 골프앤리조트",
     "purse": "1,000,000,000원",
-    "start": "2026-04-16",
-    "end": "2026-04-19",
+    "start": "2027-04-16",
+    "end": "2027-04-19",
     "winner": "이상엽",
     "results": [
      {
@@ -56,28 +56,19 @@
       "strokes": 280,
       "earnings": 8198165,
       "currency": "KRW"
-     },
-     {
-      "playerId": "son-jay",
-      "name": "손제이(아마)",
-      "pos": "T5",
-      "toPar": "-15",
-      "strokes": 273,
-      "earnings": 0,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000001M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000001M&type=result"
+    "id": "kpga-2027-1",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "2026 우리금융챔피언십",
     "venue": "서원밸리 CC",
     "purse": "1,500,000,000원",
-    "start": "2026-04-23",
-    "end": "2026-04-26",
+    "start": "2027-04-23",
+    "end": "2027-04-26",
     "winner": "최찬",
     "results": [
      {
@@ -124,37 +115,19 @@
       "strokes": 275,
       "earnings": 44466666,
       "currency": "KRW"
-     },
-     {
-      "playerId": "lee-taehoon",
-      "name": "이태훈",
-      "pos": "T4",
-      "toPar": "-9",
-      "strokes": 275,
-      "earnings": 44466666,
-      "currency": "KRW"
-     },
-     {
-      "playerId": "im-sungjae",
-      "name": "임성재",
-      "pos": "T39",
-      "toPar": "-2",
-      "strokes": 282,
-      "earnings": 7522500,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000004M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000004M&type=result"
+    "id": "kpga-2027-2",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "제45회 GS칼텍스 매경오픈",
     "venue": "남서울 CC",
     "purse": "1,300,000,000원",
-    "start": "2026-04-30",
-    "end": "2026-05-03",
+    "start": "2027-04-30",
+    "end": "2027-05-03",
     "winner": "송민혁",
     "results": [
      {
@@ -192,28 +165,19 @@
       "strokes": 284,
       "earnings": 10800000,
       "currency": "KRW"
-     },
-     {
-      "playerId": "son-jay",
-      "name": "손제이(아마)",
-      "pos": "68",
-      "toPar": "+16",
-      "strokes": 300,
-      "earnings": 0,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000006M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000006M&type=result"
+    "id": "kpga-2027-3",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "KPGA 파운더스컵",
     "venue": "골프존카운티 영암45",
     "purse": "700,000,000원",
-    "start": "2026-05-07",
-    "end": "2026-05-10",
+    "start": "2027-05-07",
+    "end": "2027-05-10",
     "winner": "오승택",
     "results": [
      {
@@ -254,16 +218,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000008M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000008M&type=result"
+    "id": "kpga-2027-4",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "KPGA 경북오픈",
     "venue": "골프존카운티 선산",
     "purse": "700,000,000원",
-    "start": "2026-05-14",
-    "end": "2026-05-17",
+    "start": "2027-05-14",
+    "end": "2027-05-17",
     "winner": "문도엽",
     "results": [
      {
@@ -304,16 +268,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000009M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000009M&type=result"
+    "id": "kpga-2027-5",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "코오롱 제68회 한국오픈",
     "venue": "우정힐스 CC",
     "purse": "1,400,000,000원",
-    "start": "2026-05-21",
-    "end": "2026-05-24",
+    "start": "2027-05-21",
+    "end": "2027-05-24",
     "winner": "양지호",
     "results": [
      {
@@ -345,16 +309,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000011M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000011M&type=result"
+    "id": "kpga-2027-6",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "제69회 KPGA 선수권대회 with A-ONE CC",
     "venue": "에이원 CC",
     "purse": "1,600,000,000원",
-    "start": "2026-06-04",
-    "end": "2026-06-07",
+    "start": "2027-06-04",
+    "end": "2027-06-07",
     "winner": "문동현",
     "results": [
      {
@@ -395,16 +359,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000013M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000013M&type=result"
+    "id": "kpga-2027-7",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "KPGA 클래식 with 아임비타",
     "venue": "사이프러스골프&리조트",
     "purse": "700,000,000원",
-    "start": "2026-06-11",
-    "end": "2026-06-14",
+    "start": "2027-06-11",
+    "end": "2027-06-14",
     "winner": "장유빈",
     "results": [
      {
@@ -445,16 +409,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000014M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000014M&type=result"
+    "id": "kpga-2027-8",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "하나은행 인비테이셔널",
     "venue": "남춘천CC",
     "purse": "1,300,000,000원",
-    "start": "2026-06-18",
-    "end": "2026-06-21",
+    "start": "2027-06-18",
+    "end": "2027-06-21",
     "winner": "장유빈",
     "results": [
      {
@@ -504,16 +468,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000015M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000015M&type=result"
+    "id": "kpga-2027-9",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "KPGA 군산CC 오픈",
     "venue": "군산 CC",
     "purse": "1,114,090,000원",
-    "start": "2026-06-25",
-    "end": "2026-06-28",
+    "start": "2027-06-25",
+    "end": "2027-06-28",
     "winner": "정한밀",
     "results": [
      {
@@ -554,16 +518,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000016M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000016M&type=result"
+    "id": "kpga-2027-10",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "동아회원권그룹 오픈",
     "venue": "솔라고 CC",
     "purse": "700,000,000원",
-    "start": "2026-08-20",
-    "end": "2026-08-23",
+    "start": "2027-08-20",
+    "end": "2027-08-23",
     "winner": "최찬",
     "results": [
      {
@@ -604,16 +568,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000020M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000020M&type=result"
+    "id": "kpga-2027-11",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "제42회 신한동해오픈",
     "venue": "잭 니클라우스 골프클럽 코리아",
     "purse": "1,500,000,000원",
-    "start": "2026-09-10",
-    "end": "2026-09-13",
+    "start": "2027-09-10",
+    "end": "2027-09-13",
     "winner": "Kosuke SUNAGAWA",
     "results": [
      {
@@ -651,28 +615,19 @@
       "strokes": 278,
       "earnings": 24720000,
       "currency": "KRW"
-     },
-     {
-      "playerId": "lee-taehoon",
-      "name": "이태훈",
-      "pos": "T17",
-      "toPar": "-9",
-      "strokes": 279,
-      "earnings": 16950000,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000018M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000018M&type=result"
+    "id": "kpga-2027-12",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "골프존 오픈",
     "venue": "골프존카운티 선산",
     "purse": "1,000,000,000원",
-    "start": "2026-09-17",
-    "end": "2026-09-20",
+    "start": "2027-09-17",
+    "end": "2027-09-20",
     "winner": "신상훈",
     "results": [
      {
@@ -704,16 +659,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000017M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000017M&type=result"
+    "id": "kpga-2027-13",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "현대해상 최경주 인비테이셔널",
     "venue": "페럼클럽",
     "purse": "1,250,000,000원",
-    "start": "2026-10-01",
-    "end": "2026-10-04",
+    "start": "2027-10-01",
+    "end": "2027-10-04",
     "winner": "왕정훈",
     "results": [
      {
@@ -751,28 +706,19 @@
       "strokes": 300,
       "earnings": 3461538,
       "currency": "KRW"
-     },
-     {
-      "playerId": "son-jay",
-      "name": "손제이(아마)",
-      "pos": "T59",
-      "toPar": "+11",
-      "strokes": 299,
-      "earnings": 0,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000012M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000012M&type=result"
+    "id": "kpga-2027-14",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "어메이징크리 오픈",
     "venue": "플라밍고CC",
     "purse": "700,000,000원",
-    "start": "2026-10-08",
-    "end": "2026-10-11",
+    "start": "2027-10-08",
+    "end": "2027-10-11",
     "winner": "이대한",
     "results": [
      {
@@ -813,16 +759,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000019M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000019M&type=result"
+    "id": "kpga-2027-15",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "더채리티클래식 2026",
     "venue": "서원밸리 CC",
     "purse": "1,000,000,000원",
-    "start": "2026-10-15",
-    "end": "2026-10-18",
+    "start": "2027-10-15",
+    "end": "2027-10-18",
     "winner": "정찬민",
     "results": [
      {
@@ -863,16 +809,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000007M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000007M&type=result"
+    "id": "kpga-2027-16",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "제네시스 챔피언십",
     "venue": "우정힐스 CC",
     "purse": "4,000,000달러",
-    "start": "2026-10-22",
-    "end": "2026-10-25",
+    "start": "2027-10-22",
+    "end": "2027-10-25",
     "winner": "Yuto KATSURAGAWA",
     "results": [
      {
@@ -910,28 +856,19 @@
       "strokes": 146,
       "earnings": 0,
       "currency": "KRW"
-     },
-     {
-      "playerId": "im-sungjae",
-      "name": "임성재",
-      "pos": "T54",
-      "toPar": "E",
-      "strokes": 284,
-      "earnings": 17503200,
-      "currency": "KRW"
      }
     ],
     "state": "post",
-    "id": "kpga-202611000005M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000005M&type=result"
+    "id": "kpga-2027-17",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "2026 렉서스 마스터즈",
     "venue": "클럽72CC",
     "purse": "1,000,000,000원",
-    "start": "2026-10-29",
-    "end": "2026-11-01",
+    "start": "2027-10-29",
+    "end": "2027-11-01",
     "winner": "배용준",
     "results": [
      {
@@ -972,16 +909,16 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000003M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000003M&type=result"
+    "id": "kpga-2027-18",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    },
    {
     "tour": "KPGA",
     "name": "KPGA 투어챔피언십 in Jeju",
     "venue": "테디밸리 골프앤리조트",
     "purse": "1,100,000,000원",
-    "start": "2026-11-05",
-    "end": "2026-11-08",
+    "start": "2027-11-05",
+    "end": "2027-11-08",
     "winner": "정재현 2575",
     "results": [
      {
@@ -995,8 +932,8 @@
      }
     ],
     "state": "post",
-    "id": "kpga-202611000002M",
-    "resultUrl": "https://www.kpga.co.kr/tours/game/game/?&tourId=11&year=2026&gameId=202611000002M&type=result"
+    "id": "kpga-2027-19",
+    "resultUrl": "https://www.kpga.co.kr/tours/schedule/schedule/?tourId=11"
    }
   ],
   "KPGA 2부": [
